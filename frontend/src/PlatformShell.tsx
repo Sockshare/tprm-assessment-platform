@@ -1,0 +1,154 @@
+import React, { useEffect, useState } from "react";
+import App from "./App";
+import AdminHub from "./AdminHub";
+import ModuleLauncher, { type PlatformModule } from "./ModuleLauncher";
+
+type ShellView = "launcher" | "admin" | "module";
+
+const API_BASE = "http://127.0.0.1:8000";
+
+export const PlatformShell: React.FC = () => {
+  const [view, setView] = useState<ShellView>("launcher");
+  const [activeModuleKey, setActiveModuleKey] = useState<string | null>(null);
+  const [catalog, setCatalog] = useState<PlatformModule[]>([]);
+
+  useEffect(() => {
+    fetch(`${API_BASE}/api/admin/modules`)
+      .then((res) => (res.ok ? res.json() : { modules: [] }))
+      .then((data) => setCatalog(data.modules || []))
+      .catch(() => setCatalog([]));
+  }, []);
+
+  const handleSelectModule = (moduleKey: string) => {
+    setActiveModuleKey(moduleKey);
+    setView("module");
+  };
+
+  const handleOpenAdmin = () => {
+    setView("admin");
+  };
+
+  const handleBackToHub = () => {
+    setActiveModuleKey(null);
+    setView("launcher");
+  };
+
+  if (view === "launcher") {
+    return (
+      <ModuleLauncher
+        apiBase={API_BASE}
+        onSelectModule={handleSelectModule}
+        onOpenAdmin={handleOpenAdmin}
+      />
+    );
+  }
+
+  if (view === "admin") {
+    return (
+      <AdminHub
+        apiBase={API_BASE}
+        onBackToHub={handleBackToHub}
+        onOpenModule={handleSelectModule}
+      />
+    );
+  }
+
+  // Active TPRA Module (wraps existing App.tsx untouched)
+  if (activeModuleKey === "tpra") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        <div className="h-11 px-4 bg-slate-900 border-b border-slate-800 flex items-center justify-between shrink-0">
+          <div className="flex items-center gap-3">
+            <button
+              onClick={handleBackToHub}
+              className="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-slate-200 transition cursor-pointer"
+            >
+              &lt;- Back to Main Screen
+            </button>
+            <span className="text-xs font-mono px-2 py-0.5 rounded bg-cyan-950 text-cyan-300 border border-cyan-800">
+              TPRA
+            </span>
+            <span className="text-xs font-semibold text-slate-300">
+              Third-Party Risk Assessments
+            </span>
+          </div>
+          <button
+            onClick={handleOpenAdmin}
+            className="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-amber-300 transition cursor-pointer"
+          >
+            Admin Panel
+          </button>
+        </div>
+        <div className="flex-1 min-h-0">
+          <App />
+        </div>
+      </div>
+    );
+  }
+
+  // Planned Module Scaffold View
+  const mod = catalog.find((m) => m.key === activeModuleKey);
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col">
+      <header className="h-14 px-6 bg-slate-900/70 border-b border-slate-800 flex items-center justify-between">
+        <div className="flex items-center gap-3">
+          <button
+            onClick={handleBackToHub}
+            className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-slate-200 transition cursor-pointer"
+          >
+            &lt;- Back to Main Screen
+          </button>
+          <span className="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-cyan-300 border border-slate-700">
+            {mod?.prefix || activeModuleKey?.toUpperCase()}
+          </span>
+          <span className="text-sm font-semibold text-white">
+            {mod?.name || "Planned Module"}
+          </span>
+        </div>
+        <button
+          onClick={handleOpenAdmin}
+          className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-amber-300 transition cursor-pointer"
+        >
+          Admin Panel
+        </button>
+      </header>
+
+      <main className="flex-1 flex items-center justify-center p-6">
+        <div className="max-w-xl w-full rounded-2xl bg-slate-900 border border-slate-800 p-8 space-y-4">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-mono text-cyan-400">
+              {mod?.layer || "Platform Module"}
+            </span>
+            <span className="text-xs px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+              Planned
+            </span>
+          </div>
+          <h1 className="text-2xl font-bold text-white">
+            {mod?.name || activeModuleKey}
+          </h1>
+          <p className="text-sm text-slate-400 leading-relaxed">
+            {mod?.description ||
+              "This module is registered in the 16-module platform catalog and ready for its build phase."}
+          </p>
+          <div className="pt-4 border-t border-slate-800 flex items-center gap-3">
+            <button
+              onClick={handleBackToHub}
+              className="px-4 py-2 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-xs font-semibold text-white transition cursor-pointer"
+            >
+              Return to Module Launcher
+            </button>
+            <button
+              onClick={handleOpenAdmin}
+              className="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-slate-200 transition cursor-pointer"
+            >
+              Inspect in Admin Panel
+            </button>
+          </div>
+        </div>
+      </main>
+    </div>
+  );
+};
+
+export default PlatformShell;

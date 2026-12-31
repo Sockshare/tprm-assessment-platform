@@ -24,6 +24,8 @@ app = FastAPI(title="TPRM Assessment Platform API", version="1.0.0")
 
 from workbench_ext import router as workbench_ext_router
 app.include_router(workbench_ext_router)
+from admin_metrics_ext import router as admin_metrics_router
+app.include_router(admin_metrics_router)
 
 
 from questionnaires_ext import router as questionnaires_ext_router
