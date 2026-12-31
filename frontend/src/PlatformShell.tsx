@@ -3,6 +3,13 @@ import App from "./App";
 import AdminHub from "./AdminHub";
 import ContractsWorkspace from "./ContractsWorkspace";
 import {
+  AppSecurityWorkspace,
+  ChangeMgmtWorkspace,
+  FirewallWorkspace,
+  IamWorkspace,
+  PrivacyWorkspace,
+} from "./InternalOpsModules";
+import {
   CmdbWorkspace,
   IntakeWorkspace,
   NotesWorkspace,
@@ -150,6 +157,48 @@ export const PlatformShell: React.FC = () => {
         <div className="flex-1">
           <ContractsWorkspace apiBase={API_BASE} />
         </div>
+      </div>
+    );
+  }
+
+  // Active Layer 3: Internal Security & Operations Queues
+  if (activeModuleKey === "app") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("APP", "Internal App & Data Security Reviews")}
+        <div className="flex-1"><AppSecurityWorkspace apiBase={API_BASE} /></div>
+      </div>
+    );
+  }
+  if (activeModuleKey === "priv") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("PRIV", "Privacy & Data Protection")}
+        <div className="flex-1"><PrivacyWorkspace apiBase={API_BASE} /></div>
+      </div>
+    );
+  }
+  if (activeModuleKey === "chg") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("CHG", "Change Management")}
+        <div className="flex-1"><ChangeMgmtWorkspace apiBase={API_BASE} /></div>
+      </div>
+    );
+  }
+  if (activeModuleKey === "fw") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("FW", "Network & Firewall Requests")}
+        <div className="flex-1"><FirewallWorkspace apiBase={API_BASE} /></div>
+      </div>
+    );
+  }
+  if (activeModuleKey === "iam") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("IAM", "User Access & Identity (IAM)")}
+        <div className="flex-1"><IamWorkspace apiBase={API_BASE} /></div>
       </div>
     );
   }

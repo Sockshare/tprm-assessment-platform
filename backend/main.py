@@ -30,6 +30,8 @@ from platform_core_ext import router as platform_core_router
 app.include_router(platform_core_router)
 from contracts_ext import router as contracts_router
 app.include_router(contracts_router)
+from internal_ops_ext import router as internal_ops_router
+app.include_router(internal_ops_router)
 
 
 from questionnaires_ext import router as questionnaires_ext_router

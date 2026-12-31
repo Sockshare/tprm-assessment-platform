@@ -69,7 +69,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "APP",
         "name": "Internal App & Data Security Reviews",
         "layer": "Layer 3: Internal Security & Ops",
-        "status": "planned",
+        "status": "active",
         "description": "Architecture reviews, API/DB integrations, data-flow docs, and SOC 2/NIST/ISO readiness.",
     },
     {
@@ -77,7 +77,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "PRIV",
         "name": "Privacy & Data Protection",
         "layer": "Layer 3: Internal Security & Ops",
-        "status": "planned",
+        "status": "active",
         "description": "GDPR/CCPA/CPRA reviews, DPIAs, Record of Processing Activities (RoPA), and transfer approvals.",
     },
     {
@@ -85,7 +85,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "CHG",
         "name": "Change Management",
         "layer": "Layer 3: Internal Security & Ops",
-        "status": "planned",
+        "status": "active",
         "description": "Standard, Normal, and Emergency changes, maintenance windows, rollback plans, and blast radius.",
     },
     {
@@ -93,7 +93,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "FW",
         "name": "Network & Firewall Requests",
         "layer": "Layer 3: Internal Security & Ops",
-        "status": "planned",
+        "status": "active",
         "description": "Source/destination IPs, ports, protocols, NIST/CIS rule checks, and temporary rule expiration.",
     },
     {
@@ -101,7 +101,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "IAM",
         "name": "User Access & Identity (IAM)",
         "layer": "Layer 3: Internal Security & Ops",
-        "status": "planned",
+        "status": "active",
         "description": "Standard and privileged access requests, least-privilege justification, and recertification logs.",
     },
     # Layer 4: Governance, Risk, Resilience & Audit
@@ -333,6 +333,133 @@ def get_module_admin_metrics(module_key: str) -> dict[str, Any]:
                 "latest_backup": latest_backup,
             },
             "notes": "Live PostgreSQL and contract vault telemetry for Contract & Security Addendum Redlining.",
+        }
+
+    if mod["key"] == "app":
+        tables = ["app_security_reviews"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute(
+                "SELECT COUNT(*) AS cnt FROM app_security_reviews WHERE status NOT IN ('Approved', 'Closed', 'Rejected')"
+            )
+            counts["open_reviews"] = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["app_security_reviews"],
+                "radar_alerts_90d": 0,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for Internal App & Data Security Reviews.",
+        }
+
+    if mod["key"] == "priv":
+        tables = ["privacy_assessments"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM privacy_assessments WHERE cross_border_transfer = TRUE")
+            counts["cross_border_transfers"] = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["privacy_assessments"],
+                "radar_alerts_90d": 0,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for Privacy & Data Protection (DPIA/RoPA).",
+        }
+
+    if mod["key"] == "chg":
+        tables = ["change_requests"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM change_requests WHERE cab_approval = 'Pending'")
+            counts["pending_cab"] = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["change_requests"],
+                "radar_alerts_90d": 0,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for Change Management.",
+        }
+
+    if mod["key"] == "fw":
+        tables = ["firewall_requests"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM firewall_requests WHERE rule_check_status LIKE 'Flagged%%'")
+            counts["flagged_rules"] = int(cur.fetchone()["cnt"])
+            cur.execute(
+                """
+                SELECT COUNT(*) AS cnt FROM firewall_requests
+                WHERE expires_on IS NOT NULL
+                  AND expires_on <= %s
+                  AND status NOT IN ('Closed', 'Rejected')
+                """,
+                (cutoff,),
+            )
+            radar_fw = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["firewall_requests"],
+                "radar_alerts_90d": radar_fw,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for Network & Firewall Requests.",
+        }
+
+    if mod["key"] == "iam":
+        tables = ["iam_access_requests"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM iam_access_requests WHERE access_level IN ('Privileged', 'Break-Glass')")
+            counts["privileged_requests"] = int(cur.fetchone()["cnt"])
+            cur.execute(
+                """
+                SELECT COUNT(*) AS cnt FROM iam_access_requests
+                WHERE recert_due_date IS NOT NULL
+                  AND recert_due_date <= %s
+                  AND status NOT IN ('Closed', 'Rejected')
+                """,
+                (cutoff,),
+            )
+            radar_iam = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["iam_access_requests"],
+                "radar_alerts_90d": radar_iam,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for User Access & Identity (IAM).",
         }
 
     if mod["key"] != "tpra":
