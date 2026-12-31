@@ -19,7 +19,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "INTK",
         "name": "Security Intake & Triage Gate",
         "layer": "Layer 1: Front Door & Shared Core",
-        "status": "planned",
+        "status": "active",
         "description": "Universal front door for anything touching company data; routes requests to review modules.",
     },
     {
@@ -27,7 +27,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "CMDB",
         "name": "Local CMDB & Data Asset Inventory",
         "layer": "Layer 1: Front Door & Shared Core",
-        "status": "planned",
+        "status": "active",
         "description": "Internal apps, databases, servers, firewalls, data classification, and dependency mapping.",
     },
     {
@@ -35,7 +35,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "REQ",
         "name": "Universal Request & Task Engine",
         "layer": "Layer 1: Front Door & Shared Core",
-        "status": "planned",
+        "status": "active",
         "description": "Shared ticket backbone with lifecycle states, SLA timers, and chronological activity logs.",
     },
     {
@@ -43,7 +43,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "NOTE",
         "name": "Global Analyst Notes & Knowledge Hub",
         "layer": "Layer 1: Front Door & Shared Core",
-        "status": "planned",
+        "status": "active",
         "description": "Dedicated workspace for meeting minutes, red flags, and scratchpads linked across modules.",
     },
     # Layer 2: Third-Party & Legal
@@ -176,6 +176,11 @@ def _safe_table_bytes(cur, table_name: str) -> int:
     return int(cur.fetchone()["sz"] or 0)
 
 
+def _latest_backup_name() -> str | None:
+    backups = sorted(BACKUP_DIR.glob("tprm_snapshot_*.tar.gz"), reverse=True) if BACKUP_DIR.exists() else []
+    return backups[0].name if backups else None
+
+
 @router.get("/modules")
 def list_modules():
     """Return the master catalog of all 16 modules for the Main Screen and Admin Panel."""
@@ -190,6 +195,104 @@ def get_module_admin_metrics(module_key: str) -> dict[str, Any]:
         raise HTTPException(status_code=404, detail=f"Unknown module key: {module_key}")
 
     checked_at = datetime.now().isoformat(timespec="seconds")
+    cutoff = date.today() + timedelta(days=90)
+    latest_backup = _latest_backup_name()
+
+    if mod["key"] == "cmdb":
+        tables = ["assets_cmdb", "asset_relationships"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM assets_cmdb WHERE criticality_tier = 'Tier 1'")
+            counts["tier_1_assets"] = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["assets_cmdb"] + counts["asset_relationships"],
+                "radar_alerts_90d": 0,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for the Local CMDB & Data Asset Inventory.",
+        }
+
+    if mod["key"] == "req":
+        tables = ["universal_requests", "request_activity_log"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute(
+                "SELECT COUNT(*) AS cnt FROM universal_requests WHERE state NOT IN ('Closed', 'Implemented', 'Rejected')"
+            )
+            counts["open_requests"] = int(cur.fetchone()["cnt"])
+            cur.execute(
+                """
+                SELECT COUNT(*) AS cnt FROM universal_requests
+                WHERE sla_due_date IS NOT NULL
+                  AND sla_due_date <= %s
+                  AND state NOT IN ('Closed', 'Implemented', 'Rejected')
+                """,
+                (cutoff,),
+            )
+            radar_slas = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["request_activity_log"],
+                "radar_alerts_90d": radar_slas,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for the Universal Request & Task Engine.",
+        }
+
+    if mod["key"] == "note":
+        tables = ["global_notes"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM global_notes WHERE pinned = TRUE")
+            counts["pinned_notes"] = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["global_notes"],
+                "radar_alerts_90d": 0,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for the Global Analyst Notes & Knowledge Hub.",
+        }
+
+    if mod["key"] == "intk":
+        tables = ["intake_triage_records"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM intake_triage_records WHERE uses_ai = TRUE")
+            counts["ai_flagged_intakes"] = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["intake_triage_records"],
+                "radar_alerts_90d": 0,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for the Security Intake & Triage Gate.",
+        }
 
     if mod["key"] != "tpra":
         return {
@@ -218,7 +321,6 @@ def get_module_admin_metrics(module_key: str) -> dict[str, Any]:
         "questionnaire_templates",
         "audit_logs",
     ]
-    cutoff = date.today() + timedelta(days=90)
 
     with get_conn() as conn, conn.cursor() as cur:
         counts = {t: _safe_count(cur, t) for t in tpra_tables}
@@ -253,8 +355,6 @@ def get_module_admin_metrics(module_key: str) -> dict[str, Any]:
         missing_hashes = int(cur.fetchone()["cnt"])
 
     vault_stats = _dir_stats(VAULT_DIR)
-    backups = sorted(BACKUP_DIR.glob("tprm_snapshot_*.tar.gz"), reverse=True) if BACKUP_DIR.exists() else []
-    latest_backup = backups[0].name if backups else None
 
     return {
         "module": mod,

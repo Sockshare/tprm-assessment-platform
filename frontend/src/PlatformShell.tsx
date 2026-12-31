@@ -1,6 +1,12 @@
 import React, { useEffect, useState } from "react";
 import App from "./App";
 import AdminHub from "./AdminHub";
+import {
+  CmdbWorkspace,
+  IntakeWorkspace,
+  NotesWorkspace,
+  RequestsWorkspace,
+} from "./CoreModules";
 import ModuleLauncher, { type PlatformModule } from "./ModuleLauncher";
 
 type ShellView = "launcher" | "admin" | "module";
@@ -53,32 +59,36 @@ export const PlatformShell: React.FC = () => {
     );
   }
 
+  const mod = catalog.find((m) => m.key === activeModuleKey);
+
+  const renderTopBar = (prefix: string, name: string) => (
+    <div className="h-11 px-4 bg-slate-900 border-b border-slate-800 flex items-center justify-between shrink-0">
+      <div className="flex items-center gap-3">
+        <button
+          onClick={handleBackToHub}
+          className="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-slate-200 transition cursor-pointer"
+        >
+          &lt;- Back to Main Screen
+        </button>
+        <span className="text-xs font-mono px-2 py-0.5 rounded bg-cyan-950 text-cyan-300 border border-cyan-800">
+          {prefix}
+        </span>
+        <span className="text-xs font-semibold text-slate-300">{name}</span>
+      </div>
+      <button
+        onClick={handleOpenAdmin}
+        className="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-amber-300 transition cursor-pointer"
+      >
+        Admin Panel
+      </button>
+    </div>
+  );
+
   // Active TPRA Module (wraps existing App.tsx untouched)
   if (activeModuleKey === "tpra") {
     return (
       <div className="min-h-screen flex flex-col bg-slate-950">
-        <div className="h-11 px-4 bg-slate-900 border-b border-slate-800 flex items-center justify-between shrink-0">
-          <div className="flex items-center gap-3">
-            <button
-              onClick={handleBackToHub}
-              className="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-slate-200 transition cursor-pointer"
-            >
-              &lt;- Back to Main Screen
-            </button>
-            <span className="text-xs font-mono px-2 py-0.5 rounded bg-cyan-950 text-cyan-300 border border-cyan-800">
-              TPRA
-            </span>
-            <span className="text-xs font-semibold text-slate-300">
-              Third-Party Risk Assessments
-            </span>
-          </div>
-          <button
-            onClick={handleOpenAdmin}
-            className="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-amber-300 transition cursor-pointer"
-          >
-            Admin Panel
-          </button>
-        </div>
+        {renderTopBar("TPRA", "Third-Party Risk Assessments")}
         <div className="flex-1 min-h-0">
           <App />
         </div>
@@ -86,33 +96,55 @@ export const PlatformShell: React.FC = () => {
     );
   }
 
-  // Planned Module Scaffold View
-  const mod = catalog.find((m) => m.key === activeModuleKey);
+  // Active Layer 1 Core Modules
+  if (activeModuleKey === "intk") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("INTK", "Security Intake & Triage Gate")}
+        <div className="flex-1">
+          <IntakeWorkspace apiBase={API_BASE} />
+        </div>
+      </div>
+    );
+  }
 
+  if (activeModuleKey === "cmdb") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("CMDB", "Local CMDB & Data Asset Inventory")}
+        <div className="flex-1">
+          <CmdbWorkspace apiBase={API_BASE} />
+        </div>
+      </div>
+    );
+  }
+
+  if (activeModuleKey === "req") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("REQ", "Universal Request & Task Engine")}
+        <div className="flex-1">
+          <RequestsWorkspace apiBase={API_BASE} />
+        </div>
+      </div>
+    );
+  }
+
+  if (activeModuleKey === "note") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("NOTE", "Global Analyst Notes & Knowledge Hub")}
+        <div className="flex-1">
+          <NotesWorkspace apiBase={API_BASE} />
+        </div>
+      </div>
+    );
+  }
+
+  // Planned Module Scaffold View
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col">
-      <header className="h-14 px-6 bg-slate-900/70 border-b border-slate-800 flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <button
-            onClick={handleBackToHub}
-            className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-slate-200 transition cursor-pointer"
-          >
-            &lt;- Back to Main Screen
-          </button>
-          <span className="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-cyan-300 border border-slate-700">
-            {mod?.prefix || activeModuleKey?.toUpperCase()}
-          </span>
-          <span className="text-sm font-semibold text-white">
-            {mod?.name || "Planned Module"}
-          </span>
-        </div>
-        <button
-          onClick={handleOpenAdmin}
-          className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-amber-300 transition cursor-pointer"
-        >
-          Admin Panel
-        </button>
-      </header>
+      {renderTopBar(mod?.prefix || activeModuleKey?.toUpperCase() || "MOD", mod?.name || "Planned Module")}
 
       <main className="flex-1 flex items-center justify-center p-6">
         <div className="max-w-xl w-full rounded-2xl bg-slate-900 border border-slate-800 p-8 space-y-4">
