@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { formatBytes } from "./AdminHub";
 import { LEVELS, type Navigate, type Posture } from "./workspace/client";
+import { formatBytes } from "./workspace/format";
 import { BarList, DeadlineList, RiskBadge } from "./workspace/ui";
 import "./workspace/workspace.css";
 

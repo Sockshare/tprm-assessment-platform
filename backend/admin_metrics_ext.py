@@ -188,8 +188,27 @@ def _latest_backup_name() -> str | None:
 
 @router.get("/modules")
 def list_modules():
-    """Return the master catalog of all 16 modules for the Main Screen and Admin Panel."""
-    return {"total": len(MODULE_CATALOG), "modules": MODULE_CATALOG}
+    """Return the master catalog of all 16 modules, each with its live open-risk and compliance-gap counts."""
+    sweep_safely()
+    with get_conn() as conn, conn.cursor() as cur:
+        counts = _module_counts(_open_risk_rows(cur), compliance_gaps(cur))
+    return {"total": len(MODULE_CATALOG), "modules": [{**m, **counts[m["key"]]} for m in MODULE_CATALOG]}
+
+
+def _open_risk_rows(cur) -> list[dict]:
+    cur.execute(
+        "SELECT source_module, residual_risk, COUNT(*) AS n FROM risk_register_items WHERE status = ANY(%s) GROUP BY 1, 2",
+        (list(OPEN_STATUSES),),
+    )
+    return cur.fetchall()
+
+
+def _module_counts(risk_rows: list[dict], gaps: list[dict]) -> dict[str, dict[str, int]]:
+    """Open risks and compliance gaps per module. RISK is the hub, so it counts everything."""
+    return {m["key"]: {
+        "open_risks_count": sum(r["n"] for r in risk_rows if m["key"] in ("risk", r["source_module"])),
+        "compliance_gaps_count": sum(m["key"] in ("risk", g["module"]) for g in gaps),
+    } for m in MODULE_CATALOG}
 
 
 def _tpra_ledger_status() -> str:
@@ -240,11 +259,7 @@ def get_enterprise_posture() -> dict[str, Any]:
     """Platform-wide rollup for the top of the Admin Panel."""
     sweep_safely()
     with get_conn() as conn, conn.cursor() as cur:
-        cur.execute(
-            "SELECT source_module, residual_risk, COUNT(*) AS n FROM risk_register_items WHERE status = ANY(%s) GROUP BY 1, 2",
-            (list(OPEN_STATUSES),),
-        )
-        risk_rows = cur.fetchall()
+        risk_rows = _open_risk_rows(cur)
         cur.execute("SELECT COUNT(*) AS n FROM risk_register_items WHERE status = 'Accepted'")
         accepted = cur.fetchone()["n"]
         gaps, deadlines = compliance_gaps(cur), radar(cur)
@@ -264,6 +279,7 @@ def get_enterprise_posture() -> dict[str, Any]:
     for std, _ in {(g["standard_id"], g["control_ref"]) for g in gaps}:
         frameworks[std] = frameworks.get(std, 0) + 1
     vault = _dir_stats(VAULT_DIR)
+    counts = _module_counts(risk_rows, gaps)
     return {
         "checked_at": datetime.now().isoformat(timespec="seconds"),
         "open_risks": {"total": sum(severity.values()), **severity}, "accepted_risks": accepted,
@@ -274,8 +290,7 @@ def get_enterprise_posture() -> dict[str, Any]:
         "latest_backup": _latest_backup_name(),
         "modules": [{
             "key": m["key"], "prefix": m["prefix"], "name": m["name"], "records": records[m["key"]],
-            "open_risks_count": sum(r["n"] for r in risk_rows if m["key"] in ("risk", r["source_module"])),
-            "compliance_gaps_count": sum(m["key"] in ("risk", g["module"]) for g in gaps),
+            **counts[m["key"]],
             "radar_alerts_90d": sum(d["module"] == m["key"] for d in deadlines),
         } for m in MODULE_CATALOG],
     }

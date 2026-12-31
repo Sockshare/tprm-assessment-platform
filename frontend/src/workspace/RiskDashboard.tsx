@@ -1,5 +1,6 @@
 import { LEVELS, type Level, type Navigate, type RiskDashboardData } from './client';
-import { BarList, DueBadge, Kpi, MODULE_PREFIX, RiskBadge } from './ui';
+import { MODULE_PREFIX } from './format';
+import { BarList, DueBadge, Kpi, RiskBadge } from './ui';
 
 export interface HeatCell { impact: Level; likelihood: string }
 

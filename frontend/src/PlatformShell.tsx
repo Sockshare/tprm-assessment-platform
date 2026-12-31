@@ -1,11 +1,20 @@
-import React, { useEffect, useLayoutEffect, useState } from "react";
-import App from "./App";
-import AdminHub from "./AdminHub";
+import React, { lazy, Suspense, useEffect, useLayoutEffect, useState } from "react";
+import LoadBoundary from "./LoadBoundary";
 import ModuleLauncher, { type PlatformModule } from "./ModuleLauncher";
-import ModuleWorkspace from "./workspace/ModuleWorkspace";
 import type { Target } from "./workspace/client";
 import "./workspace/workspace.css";
-import { MODULE_PREFIX } from "./workspace/ui";
+import { MODULE_PREFIX } from "./workspace/format";
+
+// Each screen is its own download, so opening the launcher does not pull in TPRA and its charts.
+const App = lazy(() => import("./App"));
+const AdminHub = lazy(() => import("./AdminHub"));
+const ModuleWorkspace = lazy(() => import("./workspace/ModuleWorkspace"));
+
+const Screen = ({ children }: { children: React.ReactNode }) => (
+  <LoadBoundary>
+    <Suspense fallback={<div className="p-6 text-sm text-slate-400" role="status">Loading...</div>}>{children}</Suspense>
+  </LoadBoundary>
+);
 
 type View = { screen: "launcher" } | { screen: "admin" } | { screen: "module"; target: Target };
 
@@ -63,7 +72,11 @@ export const PlatformShell: React.FC = () => {
     return <ModuleLauncher apiBase={API_BASE} onSelectModule={openModule} onOpenAdmin={openAdmin} />;
   }
   if (view.screen === "admin") {
-    return <AdminHub apiBase={API_BASE} onBackToHub={goHome} onOpenModule={openModule} onNavigate={navigate} />;
+    return (
+      <Screen key="admin">
+        <AdminHub apiBase={API_BASE} onBackToHub={goHome} onOpenModule={openModule} onNavigate={navigate} />
+      </Screen>
+    );
   }
 
   const { target } = view;
@@ -101,19 +114,21 @@ export const PlatformShell: React.FC = () => {
         </button>
       </div>
       <div className={`flex-1 min-h-0 ${target.module === "tpra" ? "ws-tpra" : ""}`}>
-        {target.module === "tpra" ? (
-          <App initialVendorId={target.vendorId} />
-        ) : (
-          <ModuleWorkspace
-            key={target.module}
-            module={target.module}
-            title={mod?.name ?? ""}
-            description={mod?.description}
-            focus={target}
-            onNavigate={navigate}
-            onCloseRecord={() => setView({ screen: "module", target: { module: target.module } })}
-          />
-        )}
+        <Screen key={target.module}>
+          {target.module === "tpra" ? (
+            <App initialVendorId={target.vendorId} />
+          ) : (
+            <ModuleWorkspace
+              key={target.module}
+              module={target.module}
+              title={mod?.name ?? ""}
+              description={mod?.description}
+              focus={target}
+              onNavigate={navigate}
+              onCloseRecord={() => setView({ screen: "module", target: { module: target.module } })}
+            />
+          )}
+        </Screen>
       </div>
     </div>
   );

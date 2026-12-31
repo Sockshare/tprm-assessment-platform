@@ -30,13 +30,14 @@ python3 -m venv .venv
 .venv/bin/pip install -r backend/requirements.txt
 cd frontend && npm install && cd ..
 ```
-3. **Seed demo portfolio (optional):**
+3. **Seed demo data for all 16 modules (optional):** start PostgreSQL and apply migrations first (running `./start.sh` once does both). Re-running adds nothing twice.
 ```bash
-source .venv/bin/activate
-PYTHONPATH=backend python3 backend/seed_demo.py
+.venv/bin/python backend/seed_demo.py
 ```
 4. **Launch the full stack:**
 ```bash
 ./start.sh
 ```
+This starts PostgreSQL, applies any new migrations, then runs FastAPI and Vite. Ctrl+C stops both servers; PostgreSQL keeps running.
+
 Open **http://127.0.0.1:5174** (API docs at **http://127.0.0.1:8000/docs**).

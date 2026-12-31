@@ -1,10 +1,25 @@
 from datetime import date, timedelta
 from db import get_conn
+from risk_engine import run_sweep
+from seed_modules import seed_modules
 
 TODAY = date.today()
+SEED_LOCK = 7007009
 
 
 def seed():
+    """Seed TPRA, then the other 15 modules. Safe to re-run: existing records are kept as they are."""
+    with get_conn() as lock:
+        lock.execute("SELECT pg_advisory_lock(%s)", (SEED_LOCK,))  # two seeds at once would both see "not there yet"
+        vendors_added = seed_tpra()
+        added = seed_modules(vendors_recreated=vendors_added > 0)
+        risks = run_sweep(force=True)
+    print(f"✅ Demo seed complete ({vendors_added} new vendors added; existing records preserved).")
+    print(f"   Other modules: {sum(added.values())} new records" + (f" ({', '.join(f'{k} {n}' for k, n in added.items())})" if added else ""))
+    print(f"   Risk register: {risks['linked']} risks linked to a source record, {risks['total']} in total")
+
+
+def seed_tpra() -> int:
     with get_conn() as conn, conn.cursor() as cur:
         vendors = [
             {
@@ -252,7 +267,7 @@ def seed():
                 )
 
         conn.commit()
-        print(f"✅ Demo seed complete ({created_count} new vendors added; existing records preserved).")
+    return created_count
 
 
 if __name__ == "__main__":

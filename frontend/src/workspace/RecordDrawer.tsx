@@ -4,8 +4,9 @@ import {
   errorText, ws, type Framework, type ModuleSchema, type Navigate, type Options, type RecordDetail, type TypeSchema, type WorkspaceRecord,
 } from './client';
 import CreateRecord from './CreateRecord';
-import { FormFields, MappingPicker, toPayload, type Values } from './RecordForm';
-import { ComplianceBadge, ComplianceBadges, Drawer, DueBadge, lower, MODULE_PREFIX, RiskBadge, RiskPair, show } from './ui';
+import { lower, MODULE_PREFIX, show, sourceTarget, toPayload, type Values } from './format';
+import { FormFields, MappingPicker } from './RecordForm';
+import { ComplianceBadge, ComplianceBadges, Drawer, DueBadge, RiskBadge, RiskPair } from './ui';
 
 interface Props {
   type: string;
@@ -30,7 +31,8 @@ export default function RecordDrawer({ type, id, schema, options, frameworks, on
   const child = schema.types.find((t) => t.parent === type);
 
   const load = useCallback(() => ws.record(type, id).then(setRecord), [type, id]);
-  useEffect(() => { load().catch((e) => setError(errorText(e))); }, [load]);
+  const open = useCallback(() => { load().then(() => setError(null)).catch((e) => setError(errorText(e))); }, [load]);
+  useEffect(open, [open]);
 
   /** Run a change, then refresh this record and the list behind it. */
   const run: Run = async (action) => {
@@ -50,7 +52,7 @@ export default function RecordDrawer({ type, id, schema, options, frameworks, on
   };
 
   if (!record || !typeSchema) {
-    return <Drawer label="Record" onClose={onClose}>{error ? <div className="alert-banner" style={{ marginRight: '3rem' }}>{error}</div> : <div className="muted">Loading…</div>}</Drawer>;
+    return <Drawer label="Record" onClose={onClose}>{error ? <div className="alert-banner" role="alert" style={{ marginRight: '3rem' }}>{error} <button type="button" className="btn btn-sm" onClick={open}>Try again</button></div> : <div className="muted">Loading…</div>}</Drawer>;
   }
 
   const isRisk = type === 'risk';
@@ -130,13 +132,6 @@ export default function RecordDrawer({ type, id, schema, options, frameworks, on
   );
 }
 
-// eslint-disable-next-line react-refresh/only-export-components
-export function sourceTarget(record: WorkspaceRecord) {
-  const { source_module, source_record_type, source_record_id, linked_vendor_id } = record.data;
-  if (source_module === 'tpra') return { module: 'tpra', recordType: String(source_record_type), vendorId: linked_vendor_id == null ? undefined : Number(linked_vendor_id) };
-  return { module: String(source_module), recordType: String(source_record_type), recordId: Number(source_record_id) };
-}
-
 function Overview({ record, schema, effectiveness, options, busy, run, onNavigate }: {
   record: RecordDetail; schema: TypeSchema; effectiveness: string[]; options: Options | null; busy: boolean; run: Run; onNavigate: Navigate;
 }) {
@@ -145,11 +140,6 @@ function Overview({ record, schema, effectiveness, options, busy, run, onNavigat
   const fromSource = ['title', 'severity', 'likelihood', 'linked_asset_id', 'linked_vendor_id'];
   const editable = schema.fields.filter((f) => f.edit && !(linkedSource && fromSource.includes(f.name)));
   const [draft, setDraft] = useState<Values | null>(null);
-  const [controls, setControls] = useState(String(data.compensating_controls ?? ''));
-  const [rating, setRating] = useState(String(data.control_effectiveness ?? 'None'));
-  useEffect(() => { setControls(String(data.compensating_controls ?? '')); setRating(String(data.control_effectiveness ?? 'None')); },
-    [data.compensating_controls, data.control_effectiveness]);
-  const controlsChanged = controls !== String(data.compensating_controls ?? '') || rating !== String(data.control_effectiveness ?? 'None');
   // Read-only extras worth showing that are not form fields.
   const extras: [string, unknown][] = [
     ['routed_modules', 'Routed to'], ['spawned_tickets', 'Tickets created'], ['rule_check_status', 'NIST SC-7 check'], ['redline_count', 'Redlines'],
@@ -211,19 +201,31 @@ function Overview({ record, schema, effectiveness, options, busy, run, onNavigat
           </dl>
         )}
       </section>
-      <section className="card">
-        <h3 className="card-title">Compensating controls and residual risk</h3>
-        <p className="muted">Partial lowers inherent risk by one level and Effective by two. A rating only counts once the control is described.</p>
-        <form className="ws-form" onSubmit={(e) => { e.preventDefault(); run(() => ws.patch(record.record_type, record.id, { compensating_controls: controls, control_effectiveness: rating })); }}>
-          <div className="field ws-wide"><label htmlFor="ws-controls">Controls in place</label><textarea id="ws-controls" rows={2} value={controls} onChange={(e) => setControls(e.target.value)} /></div>
-          <div className="field"><label htmlFor="ws-eff">Effectiveness</label><select id="ws-eff" value={rating} onChange={(e) => setRating(e.target.value)}>{effectiveness.map((x) => <option key={x}>{x}</option>)}</select></div>
-          <div className="ws-inline" style={{ alignSelf: 'end' }}>
-            <span>Inherent <RiskBadge level={record.inherent_risk} /></span><span>Residual <RiskBadge level={record.residual_risk} /></span>
-            <button type="submit" className="btn btn-sm" disabled={busy || !controlsChanged}>Save controls</button>
-          </div>
-        </form>
-      </section>
+      {/* Keyed on the saved values, so a change from the linked risk replaces what is shown. */}
+      <ControlsForm key={`${data.compensating_controls}|${data.control_effectiveness}`} record={record} effectiveness={effectiveness} busy={busy} run={run} />
     </>
+  );
+}
+
+function ControlsForm({ record, effectiveness, busy, run }: { record: RecordDetail; effectiveness: string[]; busy: boolean; run: Run }) {
+  const savedControls = String(record.data.compensating_controls ?? '');
+  const savedRating = String(record.data.control_effectiveness ?? 'None');
+  const [controls, setControls] = useState(savedControls);
+  const [rating, setRating] = useState(savedRating);
+  const controlsChanged = controls !== savedControls || rating !== savedRating;
+  return (
+    <section className="card">
+      <h3 className="card-title">Compensating controls and residual risk</h3>
+      <p className="muted">Partial lowers inherent risk by one level and Effective by two. A rating only counts once the control is described.</p>
+      <form className="ws-form" onSubmit={(e) => { e.preventDefault(); run(() => ws.patch(record.record_type, record.id, { compensating_controls: controls, control_effectiveness: rating })); }}>
+        <div className="field ws-wide"><label htmlFor="ws-controls">Controls in place</label><textarea id="ws-controls" rows={2} value={controls} onChange={(e) => setControls(e.target.value)} /></div>
+        <div className="field"><label htmlFor="ws-eff">Effectiveness</label><select id="ws-eff" value={rating} onChange={(e) => setRating(e.target.value)}>{effectiveness.map((x) => <option key={x}>{x}</option>)}</select></div>
+        <div className="ws-inline" style={{ alignSelf: 'end' }}>
+          <span>Inherent <RiskBadge level={record.inherent_risk} /></span><span>Residual <RiskBadge level={record.residual_risk} /></span>
+          <button type="submit" className="btn btn-sm" disabled={busy || !controlsChanged}>Save controls</button>
+        </div>
+      </form>
+    </section>
   );
 }
 
@@ -232,9 +234,11 @@ function Children({ parent, schema, options, frameworks, run, onNavigate }: {
 }) {
   const [items, setItems] = useState<WorkspaceRecord[] | null>(null);
   const [adding, setAdding] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const { module, id } = parent;
   const load = useCallback(() => ws.records(module, { record_type: schema.key, parent_id: String(id) }).then((r) => setItems(r.records)), [module, schema.key, id]);
-  useEffect(() => { load().catch(() => setItems([])); }, [load]);
+  const open = useCallback(() => { load().then(() => setError(null)).catch((e) => setError(errorText(e))); }, [load]);
+  useEffect(open, [open]);
   return (
     <section className="card">
       <div className="card-header">
@@ -243,6 +247,8 @@ function Children({ parent, schema, options, frameworks, run, onNavigate }: {
       </div>
       {adding && <div className="ws-item"><CreateRecord schema={schema} parentId={id} options={options} frameworks={frameworks} onCancel={() => setAdding(false)}
         onCreated={() => { setAdding(false); run(load); }} /></div>}
+      {error && <div className="alert-banner" role="alert">{error} <button type="button" className="btn btn-sm" onClick={open}>Try again</button></div>}
+      {!items && !error && <div className="muted ws-empty">Loading…</div>}
       {items?.map((c) => (
         <div key={c.id} className="ws-item">
           <div className="ws-inline">

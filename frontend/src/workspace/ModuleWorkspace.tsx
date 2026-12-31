@@ -4,9 +4,10 @@ import {
   errorText, LEVELS, ws, type Framework, type ModuleSchema, type Navigate, type Options, type RiskDashboardData, type Summary, type Target, type WorkspaceRecord,
 } from './client';
 import CreateRecord from './CreateRecord';
-import RecordDrawer, { sourceTarget } from './RecordDrawer';
+import { lower, MODULE_PREFIX, show, sourceTarget } from './format';
+import RecordDrawer from './RecordDrawer';
 import RiskDashboard, { type HeatCell } from './RiskDashboard';
-import { BarList, ComplianceBadges, DeadlineList, Drawer, DueBadge, Kpi, lower, MODULE_PREFIX, RiskBadge, RiskPair, show } from './ui';
+import { BarList, ComplianceBadges, DeadlineList, Drawer, DueBadge, Kpi, RiskBadge, RiskPair } from './ui';
 import './workspace.css';
 
 interface Props {
@@ -33,6 +34,7 @@ export default function ModuleWorkspace({ module, title, description, focus, onN
   const [syncing, setSyncing] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const isRisk = module === 'risk';
+  const [listFailed, setListFailed] = useState(false);
   const listRequest = useRef<AbortController | null>(null);
 
   const loadList = useCallback(async () => {
@@ -42,27 +44,23 @@ export default function ModuleWorkspace({ module, title, description, focus, onN
     const { type, ...rest } = filters;
     try {
       const { records: rows } = await ws.records(module, { ...rest, record_type: type }, abort.signal);
-      if (!abort.signal.aborted) setRecords(rows);
+      if (!abort.signal.aborted) { setRecords(rows); setListFailed(false); }
     } catch (e) {
-      if (!abort.signal.aborted) setError(errorText(e));
+      if (!abort.signal.aborted) { setListFailed(true); setError(errorText(e)); }
     }
   }, [module, filters]);
 
-  const loadDashboard = useCallback(async () => {
-    try {
-      const [s, o, r] = await Promise.all([ws.summary(module), ws.options(), isRisk ? ws.riskDashboard() : null]);
-      setSummary(s);
-      setOptions(o);
-      setRiskData(r);
-    } catch (e) {
-      setError(errorText(e));
-    }
+  const loadDashboard = useCallback(() => {
+    Promise.all([ws.summary(module), ws.options(), isRisk ? ws.riskDashboard() : null])
+      .then(([s, o, r]) => { setSummary(s); setOptions(o); setRiskData(r); })
+      .catch((e) => setError(errorText(e)));
   }, [module, isRisk]);
 
-  useEffect(() => {
+  const loadSchema = useCallback(() => {
     Promise.all([ws.schema(module), ws.frameworks()]).then(([s, f]) => { setSchema(s); setFrameworks(f.frameworks); }).catch((e) => setError(errorText(e)));
   }, [module]);
-  useEffect(() => { loadDashboard(); }, [loadDashboard]);
+  useEffect(loadSchema, [loadSchema]);
+  useEffect(loadDashboard, [loadDashboard]);
   useEffect(() => {
     const timer = window.setTimeout(loadList, 150); // wait for a pause in typing
     return () => window.clearTimeout(timer);
@@ -79,7 +77,7 @@ export default function ModuleWorkspace({ module, title, description, focus, onN
     }
   };
 
-  if (!schema) return <div className="ws-page"><div className="main-content">{error ? <div className="alert-banner">{error}</div> : <div className="muted">Loading…</div>}</div></div>;
+  if (!schema) return <div className="ws-page"><div className="main-content">{error ? <div className="alert-banner" role="alert">{error} <button type="button" className="btn btn-sm" onClick={() => { loadSchema(); refresh(); }}>Try again</button></div> : <div className="muted">Loading…</div>}</div></div>;
 
   const topTypes = schema.types.filter((t) => !t.parent);
   const typeOf = (key: string) => schema.types.find((t) => t.key === key);
@@ -105,6 +103,7 @@ export default function ModuleWorkspace({ module, title, description, focus, onN
         </div>
         {error && <div className="alert-banner" role="alert">{error} <button type="button" className="btn btn-sm" onClick={() => setError(null)}>Dismiss</button></div>}
 
+        {!error && !(isRisk ? riskData : summary) && <div className="card muted">Loading summary…</div>}
         {isRisk && riskData && (
           <RiskDashboard data={riskData} cell={cell} onCell={setCell} sourceModule={filters.source_module} framework={filters.framework} risk={filters.risk}
             onModule={(v) => toggle('source_module', v)} onFramework={(v) => toggle('framework', v)} onRisk={(v) => toggle('risk', v)} onNavigate={onNavigate} />
@@ -171,7 +170,7 @@ export default function ModuleWorkspace({ module, title, description, focus, onN
                   );
                 })}
                 {records && !visible.length && <tr><td colSpan={columns.length + 5} className="muted">{filtered ? 'No records match these filters.' : isRisk ? 'No risks yet. High-risk records in other modules appear here automatically.' : 'No records yet. Create the first one above.'}</td></tr>}
-                {!records && <tr><td colSpan={columns.length + 5} className="muted">Loading…</td></tr>}
+                {!records && <tr><td colSpan={columns.length + 5} className="muted">{listFailed ? 'Could not load records. Use Refresh or change a filter to try again.' : 'Loading…'}</td></tr>}
               </tbody>
             </table>
           </div>

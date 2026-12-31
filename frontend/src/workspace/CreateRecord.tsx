@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { errorText, ws, type Framework, type MappingInput, type Options, type TypeSchema } from './client';
-import { blankValues, FormFields, MappingPicker, PendingMappings, toPayload } from './RecordForm';
-import { lower } from './ui';
+import { blankValues, lower, toPayload } from './format';
+import { FormFields, MappingPicker, PendingMappings } from './RecordForm';
 
 export default function CreateRecord({ schema, parentId, options, frameworks, onCreated, onCancel }: {
   schema: TypeSchema; parentId?: number; options: Options | null; frameworks: Framework[]; onCreated: (id: number) => void; onCancel?: () => void;

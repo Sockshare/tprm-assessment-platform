@@ -1,6 +1,7 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import type { PlatformModule } from "./ModuleLauncher";
 import PostureSummary from "./PostureSummary";
+import { formatBytes } from "./workspace/format";
 import type { Navigate, Posture } from "./workspace/client";
 
 interface ModuleMetricsResponse {
@@ -32,18 +33,6 @@ interface AdminHubProps {
   onNavigate: Navigate;
 }
 
-export function formatBytes(bytes: number): string {
-  if (!bytes) return "0 B";
-  const units = ["B", "KB", "MB", "GB"];
-  let val = bytes;
-  let idx = 0;
-  while (val >= 1024 && idx < units.length - 1) {
-    val /= 1024;
-    idx += 1;
-  }
-  return `${val.toFixed(idx === 0 ? 0 : 1)} ${units[idx]}`;
-}
-
 export const AdminHub: React.FC<AdminHubProps> = ({
   apiBase = "http://127.0.0.1:8000",
   onBackToHub,
@@ -60,7 +49,10 @@ export const AdminHub: React.FC<AdminHubProps> = ({
 
   useEffect(() => {
     fetch(`${apiBase}/api/admin/modules`)
-      .then((res) => res.json())
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
       .then((data) => setModules(data.modules || []))
       .catch((err) => setError(err.message || "Failed to load modules"));
   }, [apiBase]);
@@ -75,7 +67,11 @@ export const AdminHub: React.FC<AdminHubProps> = ({
       .catch((err) => setPostureError(err.message || "Failed to load posture"));
   }, [apiBase]);
 
+  // Only the latest click may fill the panel; slower earlier responses are dropped.
+  const metricsRequest = useRef(0);
   const handleSelectModule = (moduleKey: string) => {
+    const id = ++metricsRequest.current;
+    const latest = () => id === metricsRequest.current;
     setSelectedKey(moduleKey);
     setMetrics(null);
     setError(null);
@@ -86,9 +82,9 @@ export const AdminHub: React.FC<AdminHubProps> = ({
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
       })
-      .then((data: ModuleMetricsResponse) => setMetrics(data))
-      .catch((err) => setError(err.message || "Failed to load module metrics"))
-      .finally(() => setLoadingMetrics(false));
+      .then((data: ModuleMetricsResponse) => latest() && setMetrics(data))
+      .catch((err) => latest() && setError(err.message || "Failed to load module metrics"))
+      .finally(() => latest() && setLoadingMetrics(false));
   };
 
   return (
@@ -115,6 +111,9 @@ export const AdminHub: React.FC<AdminHubProps> = ({
         <div className="max-w-7xl w-full mx-auto mt-6 p-4 rounded-lg bg-red-950/60 border border-red-800 text-red-200 text-sm">
           Could not load the posture summary: {postureError}
         </div>
+      )}
+      {!posture && !postureError && (
+        <div className="max-w-7xl w-full mx-auto px-4 pt-6 text-sm text-slate-400">Loading posture summary...</div>
       )}
       {posture && <PostureSummary posture={posture} onNavigate={onNavigate} />}
 
@@ -216,7 +215,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                   </button>
                   <button
                     onClick={() => onOpenModule(metrics.module.key)}
-                    className="px-3 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-xs font-medium text-white cursor-pointer"
+                    className="px-3 py-1.5 rounded-lg bg-cyan-700 hover:bg-cyan-600 text-xs font-medium text-white cursor-pointer"
                   >
                     Open Module -&gt;
                   </button>
@@ -230,7 +229,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                   <div className={`text-lg font-bold mt-1 ${metrics.high_critical_risks_count ? "text-red-300" : "text-white"}`}>
                     {metrics.open_risks_count}
                   </div>
-                  <div className="text-xs text-slate-500 mt-1">{metrics.high_critical_risks_count} High or Critical</div>
+                  <div className="text-xs text-slate-400 mt-1">{metrics.high_critical_risks_count} High or Critical</div>
                 </div>
 
                 <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
@@ -238,7 +237,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                   <div className={`text-lg font-bold mt-1 ${metrics.compliance_gaps_count ? "text-amber-300" : "text-white"}`}>
                     {metrics.compliance_gaps_count}
                   </div>
-                  <div className="text-xs text-slate-500 mt-1">Mappings on open risks or failing controls</div>
+                  <div className="text-xs text-slate-400 mt-1">Mappings on open risks or failing controls</div>
                 </div>
 
                 <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
@@ -254,7 +253,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                   >
                     {metrics.health.audit_ledger_status.replace("_", " ")}
                   </div>
-                  <div className="text-xs text-slate-500 mt-1">
+                  <div className="text-xs text-slate-400 mt-1">
                     {metrics.health.audit_entries} entries logged
                   </div>
                 </div>
@@ -264,7 +263,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                   <div className="text-lg font-bold text-white mt-1">
                     {metrics.health.radar_alerts_90d}
                   </div>
-                  <div className="text-xs text-slate-500 mt-1">
+                  <div className="text-xs text-slate-400 mt-1">
                     Reviews, SLAs, renewals and evidence
                   </div>
                 </div>
@@ -274,7 +273,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                   <div className="text-lg font-bold text-white mt-1">
                     {formatBytes(metrics.storage.db_bytes)}
                   </div>
-                  <div className="text-xs text-slate-500 mt-1">
+                  <div className="text-xs text-slate-400 mt-1">
                     PostgreSQL tables
                   </div>
                 </div>
@@ -284,7 +283,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                   <div className="text-lg font-bold text-white mt-1">
                     {formatBytes(metrics.storage.vault_bytes)}
                   </div>
-                  <div className="text-xs text-slate-500 mt-1">
+                  <div className="text-xs text-slate-400 mt-1">
                     {metrics.storage.vault_files} raw files on disk
                   </div>
                 </div>
@@ -296,7 +295,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                   <h3 className="text-sm font-semibold text-white">
                     Module Record Counts
                   </h3>
-                  <span className="text-xs text-slate-500">
+                  <span className="text-xs text-slate-400">
                     Latest Backup: {metrics.health.latest_backup || "None yet"}
                   </span>
                 </div>

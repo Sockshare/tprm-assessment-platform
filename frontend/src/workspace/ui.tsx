@@ -1,14 +1,7 @@
 import { useEffect, useRef, type ReactNode } from 'react';
 import { X } from 'lucide-react';
 import type { Deadline, Level, Mapping, WorkspaceRecord } from './client';
-
-export const MODULE_PREFIX: Record<string, string> = {
-  intk: 'INTK', cmdb: 'CMDB', req: 'REQ', note: 'NOTE', tpra: 'TPRA', cont: 'CONT', app: 'APP', priv: 'PRIV', chg: 'CHG',
-  fw: 'FW', iam: 'IAM', risk: 'RISK', pol: 'POL', aud: 'AUD', bcdr: 'BCDR', inc_ai: 'INC/AI',
-};
-
-/** Lower-case a record label for use mid-sentence, leaving acronyms such as "AI" alone. */
-export const lower = (label: string) => label.replace(/\b[A-Z][a-z]+/g, (w) => w.toLowerCase());
+import { MODULE_PREFIX } from './format';
 
 export function RiskBadge({ level }: { level: Level | string }) {
   return <span className={`badge badge-${level.toLowerCase()}`}>{level}</span>;
@@ -120,13 +113,4 @@ export function Drawer({ label, onClose, children }: { label: string; onClose: (
       </div>
     </dialog>
   );
-}
-
-export function show(value: unknown): string {
-  if (value === null || value === undefined || value === '') return '—';
-  if (typeof value === 'boolean') return value ? 'Yes' : 'No';
-  if (Array.isArray(value)) return value.length ? value.map((v) => (typeof v === 'object' ? JSON.stringify(v) : String(v))).join(', ') : '—';
-  if (typeof value === 'object') return JSON.stringify(value);
-  const text = String(value);
-  return /^\d{4}-\d{2}-\d{2}T/.test(text) ? new Date(text).toLocaleString() : text;
 }

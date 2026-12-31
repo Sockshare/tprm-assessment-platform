@@ -114,41 +114,46 @@ class RecordType:
 
 # ---------- Rules ----------
 
-def _expiry(rule: str, what: str, due: Optional[date], today: date, expired: str, soon: str, later: str) -> list:
+def _expiry(rule: str, what: str, due: Optional[date], today: date, expired: str, soon: str, later: str,
+            refs: tuple = ()) -> list:
     if not due or due > today + timedelta(days=RADAR_DAYS):
         return []
     days = (due - today).days
     if days < 0:
-        return [Condition(rule, f"{what} expired {-days} days ago", expired)]
-    return [Condition(rule, f"{what} expires in {days} days", soon if days <= URGENT_DAYS else later)]
+        return [Condition(rule, f"{what} expired {-days} days ago", expired, refs=refs)]
+    return [Condition(rule, f"{what} expires in {days} days", soon if days <= URGENT_DAYS else later, refs=refs)]
 
 
 def _contract_rules(r: dict, today: date) -> list:
     if r["status"] == "Archived" or r["legal_signoff"] in ("Approved", "Waived"):
         return []
-    return _expiry("CONT_EXPIRING_UNSIGNED", "Contract without legal sign-off", r["renewal_date"], today, "High", "High", "Medium")
+    return _expiry("CONT_EXPIRING_UNSIGNED", "Contract without legal sign-off", r["renewal_date"], today, "High", "High", "Medium",
+                   (("NIST_800_53", "SA-9"),))
 
 
 def _redline_rules(r: dict, today: date) -> list:
     if r["contract_status"] == "Archived" or r["risk_level"] not in ("High", "Critical"):
         return []
-    return [Condition("CONT_OPEN_REDLINE", f"Open {r['risk_level']} redline: {r['clause_category']}", r["risk_level"])]
+    return [Condition("CONT_OPEN_REDLINE", f"Open {r['risk_level']} redline: {r['clause_category']}", r["risk_level"],
+                      refs=(("NIST_800_53", "SA-4"),))]
 
 
 def _app_rules(r: dict, today: date) -> list:
     out = []
     if r["risk_rating"] in ("High", "Critical") and r["status"] not in ("Approved", "Rejected", "Implemented", "Closed"):
-        out.append(Condition("APP_ARCH_GAP", f"Unresolved {r['risk_rating']} architecture review", r["risk_rating"]))
+        out.append(Condition("APP_ARCH_GAP", f"Unresolved {r['risk_rating']} architecture review", r["risk_rating"],
+                             refs=(("NIST_800_53", "PL-8"),)))
     if not r["data_flow_documented"] and r["status"] not in ("Rejected", "Closed"):
         impact = "High" if r["risk_rating"] in ("High", "Critical") else "Medium"
-        out.append(Condition("APP_NO_DATA_FLOW", "Data flow is not documented", impact))
+        out.append(Condition("APP_NO_DATA_FLOW", "Data flow is not documented", impact, refs=(("NIST_800_53", "AC-4"),)))
     return out
 
 
 def _privacy_rules(r: dict, today: date) -> list:
     out = []
     if r["risk_level"] in ("High", "Critical") and r["status"] not in ("Approved", "Rejected", "Implemented", "Closed"):
-        out.append(Condition("PRIV_HIGH_RISK", f"Unresolved {r['risk_level']} {r['assessment_type']}", r["risk_level"]))
+        out.append(Condition("PRIV_HIGH_RISK", f"Unresolved {r['risk_level']} {r['assessment_type']}", r["risk_level"],
+                             refs=(("NIST_800_53", "RA-8"),)))
     if r["cross_border_transfer"] and not r["transfer_approved"] and r["status"] not in ("Rejected", "Closed"):
         out.append(Condition("PRIV_TRANSFER", "Cross-border transfer is not approved", "High", refs=(("GDPR", "Art. 44"),)))
     return out
@@ -175,7 +180,8 @@ def _firewall_rules(r: dict, today: date) -> list:
     if (r["rule_check_status"] or "").startswith("Flagged"):
         out.append(Condition("FW_SC7", f"Internet-wide access to sensitive port ({r['source_cidr']} to {r['dest_cidr']} port {r['port']})",
                              "High", "High", (("NIST_800_53", "SC-7"),)))
-    return out + _expiry("FW_EXPIRING", "Temporary rule", r["expires_on"], today, "High", "Medium", "Low")
+    return out + _expiry("FW_EXPIRING", "Temporary rule", r["expires_on"], today, "High", "Medium", "Low",
+                         (("NIST_800_53", "SC-7"),))
 
 
 def _iam_rules(r: dict, today: date) -> list:
@@ -217,7 +223,8 @@ def _ai_rules(r: dict, today: date) -> list:
     if not r["in_use"] or r["approval_status"] not in ("In Review", "Restricted", "Rejected"):
         return []
     likelihood = "High" if r["approval_status"] == "Rejected" else "Medium"
-    return [Condition("AI_UNAPPROVED", f"AI model in use while {r['approval_status']} ({r['hosting_mode']})", _ai_impact(r), likelihood)]
+    return [Condition("AI_UNAPPROVED", f"AI model in use while {r['approval_status']} ({r['hosting_mode']})", _ai_impact(r), likelihood,
+                      (("AI_GOVERNANCE", "ISO42001-A.9.2"),))]
 
 
 # ---------- Inherent ratings that are not simply a stored field ----------

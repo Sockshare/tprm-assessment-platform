@@ -181,3 +181,60 @@ CREATE TABLE IF NOT EXISTS audit_logs (
     sha256_hash VARCHAR(64) NOT NULL,
     created_at TIMESTAMPTZ DEFAULT NOW()
 );
+
+-- 12. Company Questionnaires (migration 001 builds on these)
+CREATE TABLE IF NOT EXISTS questionnaire_templates (
+    id SERIAL PRIMARY KEY,
+    name TEXT NOT NULL,
+    client_org TEXT DEFAULT '',
+    questionnaire_type TEXT NOT NULL DEFAULT 'External Vendor',
+    mapped_standards TEXT[] NOT NULL DEFAULT '{}',
+    description TEXT DEFAULT '',
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS questionnaire_questions (
+    id SERIAL PRIMARY KEY,
+    template_id INTEGER NOT NULL REFERENCES questionnaire_templates(id) ON DELETE CASCADE,
+    section TEXT DEFAULT 'General',
+    question_number TEXT DEFAULT '',
+    question_text TEXT NOT NULL,
+    response_type TEXT NOT NULL DEFAULT 'Yes/No/Partial',
+    mapped_standard_id TEXT DEFAULT '',
+    mapped_control_id TEXT DEFAULT '',
+    expected_evidence TEXT DEFAULT '',
+    severity TEXT NOT NULL DEFAULT 'Medium',
+    sort_order INTEGER NOT NULL DEFAULT 0,
+    evidence_required BOOLEAN DEFAULT FALSE
+);
+
+CREATE TABLE IF NOT EXISTS questionnaire_responses (
+    id SERIAL PRIMARY KEY,
+    vendor_id INTEGER NOT NULL REFERENCES vendors(id) ON DELETE CASCADE,
+    template_id INTEGER NOT NULL REFERENCES questionnaire_templates(id) ON DELETE CASCADE,
+    question_id INTEGER NOT NULL REFERENCES questionnaire_questions(id) ON DELETE CASCADE,
+    assessment_id INTEGER REFERENCES assessments(id) ON DELETE SET NULL,
+    answer_status TEXT DEFAULT 'Pending',
+    answer_text TEXT DEFAULT '',
+    evidence_notes TEXT DEFAULT '',
+    responded_by TEXT DEFAULT '',
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    UNIQUE (vendor_id, template_id, question_id)
+);
+
+-- 13. Evidence Search Index (hybrid vector and full-text)
+CREATE EXTENSION IF NOT EXISTS vector;
+CREATE TABLE IF NOT EXISTS document_chunks (
+    id SERIAL PRIMARY KEY,
+    vendor_id INTEGER,
+    evidence_id INTEGER,
+    filename TEXT NOT NULL,
+    chunk_index INTEGER NOT NULL,
+    chunk_text TEXT NOT NULL,
+    embedding vector(768) NOT NULL,
+    created_at TIMESTAMPTZ DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_doc_chunks_embedding ON document_chunks USING hnsw (embedding vector_cosine_ops);
+CREATE INDEX IF NOT EXISTS idx_doc_chunks_fts ON document_chunks USING gin (to_tsvector('english', chunk_text));
+CREATE INDEX IF NOT EXISTS idx_doc_chunks_vendor ON document_chunks (vendor_id);

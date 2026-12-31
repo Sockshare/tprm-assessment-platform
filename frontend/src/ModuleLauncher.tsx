@@ -97,7 +97,7 @@ export const ModuleLauncher: React.FC<ModuleLauncherProps> = ({
                   <h2 className="text-sm font-semibold uppercase tracking-wider text-slate-300">
                     {layerName}
                   </h2>
-                  <span className="text-xs text-slate-500">
+                  <span className="text-xs text-slate-400">
                     {layerMods.length} modules
                   </span>
                 </div>
