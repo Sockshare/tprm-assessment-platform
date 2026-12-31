@@ -85,8 +85,9 @@ const BADGE_CLASS = (val?: string | null) => {
   return 'badge badge-info';
 };
 
-export default function App() {
-  const [tab, setTab] = useState<TabKey>('dashboard');
+/** initialVendorId opens straight on that vendor, for links from the risk register. */
+export default function App({ initialVendorId }: { initialVendorId?: number } = {}) {
+  const [tab, setTab] = useState<TabKey>(initialVendorId ? 'vendor' : 'dashboard');
   const [theme, setTheme] = useState<'dark' | 'light'>(() => (readPref('tprm-theme') === 'light' ? 'light' : 'dark'));
   const [collapsed, setCollapsed] = useState(() => readPref('tprm-sidebar') === 'collapsed' || window.matchMedia(NARROW_VIEWPORT).matches);
   const [paletteOpen, setPaletteOpen] = useState(false);
@@ -104,7 +105,7 @@ export default function App() {
   const [standardsIndex, setStandardsIndex] = useState<StandardSummary[]>([]);
   const [auditLogs, setAuditLogs] = useState<AuditLog[]>([]);
 
-  const [selectedVendorId, setSelectedVendorId] = useState<number | null>(null);
+  const [selectedVendorId, setSelectedVendorId] = useState<number | null>(initialVendorId ?? null);
   const [vendorDetail, setVendorDetail] = useState<VendorDetail | null>(null);
   const [selectedAssessmentId, setSelectedAssessmentId] = useState<number | null>(null);
   const [assessmentDetail, setAssessmentDetail] = useState<AssessmentDetail | null>(null);

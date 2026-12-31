@@ -4,7 +4,12 @@ from typing import Any
 
 from fastapi import APIRouter, HTTPException
 
+from activity import verify_activity_chain
+from audit_verify import verify_audit_ledger
+from compliance import short_name
 from db import get_conn
+from module_registry import LEVELS, module_types
+from risk_engine import OPEN_STATUSES, compliance_gaps, radar, sweep_safely
 
 router = APIRouter(prefix="/api/admin", tags=["admin-metrics"])
 
@@ -187,9 +192,96 @@ def list_modules():
     return {"total": len(MODULE_CATALOG), "modules": MODULE_CATALOG}
 
 
+def _tpra_ledger_status() -> str:
+    """TPRA keeps its own ledger (audit_logs); report what its verifier says rather than assuming it passes."""
+    result = verify_audit_ledger()
+    if not result["total_records"]:
+        return "NO_ENTRIES"
+    return "VERIFIED" if result["verified"] else "UNVERIFIED"
+
+
 @router.get("/modules/{module_key}/metrics")
 def get_module_admin_metrics(module_key: str) -> dict[str, Any]:
-    """Return deep admin telemetry strictly for the selected module."""
+    """Return deep admin telemetry for one module, with its share of open risks, compliance gaps and deadlines."""
+    metrics = _module_telemetry(module_key)
+    key = metrics["module"]["key"]
+    sweep_safely()
+    with get_conn() as conn, conn.cursor() as cur:
+        cur.execute(
+            """
+            SELECT COUNT(*) AS n, COUNT(*) FILTER (WHERE residual_risk IN ('High', 'Critical')) AS severe
+            FROM risk_register_items WHERE status = ANY(%s) AND (%s = 'risk' OR source_module = %s)
+            """,
+            (list(OPEN_STATUSES), key, key),
+        )
+        risks = cur.fetchone()
+        gaps = [g for g in compliance_gaps(cur) if key == "risk" or g["module"] == key]
+        deadlines = [d for d in radar(cur) if d["module"] == key]
+        cur.execute("SELECT COUNT(*) AS n, COALESCE(SUM(file_size_bytes), 0)::bigint AS b FROM module_evidence WHERE module_key = %s", (key,))
+        evidence = cur.fetchone()
+        chain = verify_activity_chain(cur)
+    metrics["open_risks_count"] = risks["n"]
+    metrics["high_critical_risks_count"] = risks["severe"]
+    metrics["compliance_gaps_count"] = len(gaps)
+    metrics["health"]["radar_alerts_90d"] = len(deadlines)
+    if key == "tpra":
+        metrics["health"]["audit_ledger_status"] = _tpra_ledger_status()
+        return metrics
+    entries = chain["by_module"].get(key, 0)
+    metrics["health"]["audit_entries"] = entries
+    metrics["health"]["audit_ledger_status"] = chain["status"] if entries or chain["status"] == "BROKEN" else "NO_ENTRIES"
+    metrics["storage"]["vault_files"] = evidence["n"]
+    metrics["storage"]["vault_bytes"] = evidence["b"]
+    return metrics
+
+
+@router.get("/posture")
+def get_enterprise_posture() -> dict[str, Any]:
+    """Platform-wide rollup for the top of the Admin Panel."""
+    sweep_safely()
+    with get_conn() as conn, conn.cursor() as cur:
+        cur.execute(
+            "SELECT source_module, residual_risk, COUNT(*) AS n FROM risk_register_items WHERE status = ANY(%s) GROUP BY 1, 2",
+            (list(OPEN_STATUSES),),
+        )
+        risk_rows = cur.fetchall()
+        cur.execute("SELECT COUNT(*) AS n FROM risk_register_items WHERE status = 'Accepted'")
+        accepted = cur.fetchone()["n"]
+        gaps, deadlines = compliance_gaps(cur), radar(cur)
+        chain = verify_activity_chain(cur)
+        cur.execute("SELECT pg_database_size(current_database()) AS b")
+        db_bytes = cur.fetchone()["b"]
+        cur.execute("SELECT (SELECT COUNT(*) FROM module_evidence) + (SELECT COUNT(*) FROM evidence_vault_files) AS n")
+        evidence_records = cur.fetchone()["n"]
+        records = {}
+        for m in MODULE_CATALOG:
+            if m["key"] == "tpra":
+                records["tpra"] = _safe_count(cur, "vendors")
+            else:
+                records[m["key"]] = sum(_safe_count(cur, t.table) for t in module_types(m["key"]))
+    severity = {lv: sum(r["n"] for r in risk_rows if r["residual_risk"] == lv) for lv in LEVELS[::-1]}
+    frameworks: dict[str, int] = {}
+    for std, _ in {(g["standard_id"], g["control_ref"]) for g in gaps}:
+        frameworks[std] = frameworks.get(std, 0) + 1
+    vault = _dir_stats(VAULT_DIR)
+    return {
+        "checked_at": datetime.now().isoformat(timespec="seconds"),
+        "open_risks": {"total": sum(severity.values()), **severity}, "accepted_risks": accepted,
+        "radar": {"total": len(deadlines), "overdue": sum(d["days_left"] < 0 for d in deadlines), "items": deadlines[:15]},
+        "framework_gaps": [{"standard_id": s, "name": short_name(s), "gaps": n} for s, n in sorted(frameworks.items(), key=lambda kv: -kv[1])],
+        "storage": {"db_bytes": db_bytes, "vault_files": vault["file_count"], "vault_bytes": vault["total_bytes"], "evidence_records": evidence_records},
+        "ledgers": {"platform": {"status": chain["status"], "entries": chain["entries"]}, "tpra": {"status": _tpra_ledger_status()}},
+        "latest_backup": _latest_backup_name(),
+        "modules": [{
+            "key": m["key"], "prefix": m["prefix"], "name": m["name"], "records": records[m["key"]],
+            "open_risks_count": sum(r["n"] for r in risk_rows if m["key"] in ("risk", r["source_module"])),
+            "compliance_gaps_count": sum(m["key"] in ("risk", g["module"]) for g in gaps),
+            "radar_alerts_90d": sum(d["module"] == m["key"] for d in deadlines),
+        } for m in MODULE_CATALOG],
+    }
+
+
+def _module_telemetry(module_key: str) -> dict[str, Any]:
     mod = MODULE_MAP.get(module_key.lower())
     if not mod:
         raise HTTPException(status_code=404, detail=f"Unknown module key: {module_key}")

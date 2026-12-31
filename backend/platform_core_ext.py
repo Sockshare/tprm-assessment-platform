@@ -5,8 +5,10 @@ from typing import Any, Optional
 from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from compliance import MappingIn
 from db import get_conn
 from platform_utils import next_ticket_code
+from workspace_ext import get_row, record_created, record_deleted, record_updated
 
 router = APIRouter(prefix="/api/core", tags=["platform-core"])
 
@@ -32,6 +34,8 @@ class AssetCreate(BaseModel):
     environment: str = "Production"
     description: str = ""
     status: str = "Active"
+    next_review_date: Optional[date] = None
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class AssetRelationshipCreate(BaseModel):
@@ -51,6 +55,7 @@ class RequestCreate(BaseModel):
     linked_vendor_id: Optional[int] = None
     sla_due_date: Optional[date] = None
     payload: dict[str, Any] = Field(default_factory=dict)
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class RequestStateUpdate(BaseModel):
@@ -72,6 +77,8 @@ class GlobalNoteCreate(BaseModel):
     entity_type: str = "standalone"
     entity_id: Optional[int] = None
     pinned: bool = False
+    risk_rating: str = "Low"
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class IntakeCreate(BaseModel):
@@ -82,6 +89,8 @@ class IntakeCreate(BaseModel):
     data_classifications: list[str] = Field(default_factory=list)
     uses_ai: bool = False
     summary: str = ""
+    linked_asset_id: Optional[int] = None
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 # ---------- Module 2: Local CMDB ----------
@@ -125,8 +134,8 @@ def create_asset(body: AssetCreate):
             """
             INSERT INTO assets_cmdb
                 (asset_code, name, asset_type, data_classification, criticality_tier,
-                 owner, environment, description, status)
-            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+                 owner, environment, description, status, next_review_date)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
             RETURNING *
             """,
             (
@@ -139,9 +148,11 @@ def create_asset(body: AssetCreate):
                 body.environment,
                 body.description,
                 body.status,
+                body.next_review_date,
             ),
         )
         row = cur.fetchone()
+        record_created(cur, "asset", row["id"], body.compliance_mappings)
         conn.commit()
     return row
 
@@ -232,6 +243,7 @@ def create_request(body: RequestCreate):
             """,
             (req_row["id"], body.requester or "Analyst", f"Created {ticket_code} in module {mod.upper()}"),
         )
+        record_created(cur, "request", req_row["id"], body.compliance_mappings)
         conn.commit()
     return req_row
 
@@ -244,6 +256,7 @@ def update_request_state(request_id: int, body: RequestStateUpdate):
             detail=f"Invalid state '{body.state}'. Allowed: {sorted(VALID_REQUEST_STATES)}",
         )
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "request", request_id)
         cur.execute("SELECT id, state, ticket_code FROM universal_requests WHERE id = %s", (request_id,))
         existing = cur.fetchone()
         if not existing:
@@ -270,6 +283,7 @@ def update_request_state(request_id: int, body: RequestStateUpdate):
                 f"{existing['state']} -> {body.state}" + (f": {body.details}" if body.details else ""),
             ),
         )
+        record_updated(cur, "request", request_id, before, body.actor)
         conn.commit()
     return updated
 
@@ -342,8 +356,8 @@ def create_note(body: GlobalNoteCreate):
         cur.execute(
             """
             INSERT INTO global_notes
-                (note_code, title, body, category, tags, entity_type, entity_id, pinned)
-            VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+                (note_code, title, body, category, tags, entity_type, entity_id, pinned, risk_rating)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
             RETURNING *
             """,
             (
@@ -355,9 +369,11 @@ def create_note(body: GlobalNoteCreate):
                 body.entity_type,
                 body.entity_id,
                 body.pinned,
+                body.risk_rating,
             ),
         )
         row = cur.fetchone()
+        record_created(cur, "note", row["id"], body.compliance_mappings)
         conn.commit()
     return row
 
@@ -365,6 +381,7 @@ def create_note(body: GlobalNoteCreate):
 @router.patch("/notes/{note_id}/pin")
 def toggle_note_pin(note_id: int):
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "note", note_id)
         cur.execute(
             "UPDATE global_notes SET pinned = NOT pinned, updated_at = NOW() WHERE id = %s RETURNING *",
             (note_id,),
@@ -372,6 +389,7 @@ def toggle_note_pin(note_id: int):
         row = cur.fetchone()
         if not row:
             raise HTTPException(status_code=404, detail="Note not found")
+        record_updated(cur, "note", note_id, before)
         conn.commit()
     return row
 
@@ -379,9 +397,11 @@ def toggle_note_pin(note_id: int):
 @router.delete("/notes/{note_id}")
 def delete_note(note_id: int):
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "note", note_id)
         cur.execute("DELETE FROM global_notes WHERE id = %s RETURNING id", (note_id,))
         if not cur.fetchone():
             raise HTTPException(status_code=404, detail="Note not found")
+        record_deleted(cur, "note", note_id, before)
         conn.commit()
     return {"deleted": note_id}
 
@@ -456,13 +476,14 @@ def create_intake(body: IntakeCreate):
                 """,
                 (req_id, "Intake Gate", f"Spawned automatically from {intake_code}"),
             )
+            record_created(cur, "request", req_id, actor="Intake Gate")
 
         cur.execute(
             """
             INSERT INTO intake_triage_records
                 (intake_code, title, requester, scope_type, touches_company_data,
-                 data_classifications, uses_ai, summary, routed_modules, spawned_tickets, status)
-            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, 'Triaged')
+                 data_classifications, uses_ai, summary, routed_modules, spawned_tickets, status, linked_asset_id)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, 'Triaged', %s)
             RETURNING *
             """,
             (
@@ -476,8 +497,10 @@ def create_intake(body: IntakeCreate):
                 body.summary,
                 routed_modules,
                 spawned_tickets,
+                body.linked_asset_id,
             ),
         )
         intake_row = cur.fetchone()
+        record_created(cur, "intake", intake_row["id"], body.compliance_mappings)
         conn.commit()
     return intake_row

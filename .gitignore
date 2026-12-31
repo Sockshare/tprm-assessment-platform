@@ -19,3 +19,5 @@ frontend/.vite/
 postgres_data/
 .DS_Store
 *.log
+evidence_vault/
+local_backups/

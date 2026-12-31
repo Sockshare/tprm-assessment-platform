@@ -19,9 +19,9 @@ cleanup() {
 }
 trap cleanup INT TERM
 
-echo "▶ Starting FastAPI backend on http://127.0.0.1:8010 ..."
+echo "▶ Starting FastAPI backend on http://127.0.0.1:8000 ..."
 source "$ROOT_DIR/.venv/bin/activate"
-uvicorn main:app --app-dir "$ROOT_DIR/backend" --host 127.0.0.1 --port 8010 --reload &
+uvicorn main:app --app-dir "$ROOT_DIR/backend" --host 127.0.0.1 --port 8000 --reload &
 BACKEND_PID=$!
 
 echo "▶ Starting Vite frontend on http://127.0.0.1:5174 ..."
@@ -31,7 +31,7 @@ FRONTEND_PID=$!
 echo ""
 echo "✅ Enterprise TPRM Workbench is running:"
 echo "   UI:      http://127.0.0.1:5174"
-echo "   API:     http://127.0.0.1:8010/docs"
+echo "   API:     http://127.0.0.1:8000/docs"
 echo "   Press Ctrl+C to stop both servers."
 echo ""
 

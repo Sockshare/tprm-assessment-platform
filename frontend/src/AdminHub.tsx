@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from "react";
 import type { PlatformModule } from "./ModuleLauncher";
+import PostureSummary from "./PostureSummary";
+import type { Navigate, Posture } from "./workspace/client";
 
 interface ModuleMetricsResponse {
   module: PlatformModule;
@@ -18,15 +20,19 @@ interface ModuleMetricsResponse {
     latest_backup: string | null;
   };
   notes: string;
+  open_risks_count: number;
+  high_critical_risks_count: number;
+  compliance_gaps_count: number;
 }
 
 interface AdminHubProps {
   apiBase?: string;
   onBackToHub: () => void;
   onOpenModule: (moduleKey: string) => void;
+  onNavigate: Navigate;
 }
 
-function formatBytes(bytes: number): string {
+export function formatBytes(bytes: number): string {
   if (!bytes) return "0 B";
   const units = ["B", "KB", "MB", "GB"];
   let val = bytes;
@@ -42,18 +48,31 @@ export const AdminHub: React.FC<AdminHubProps> = ({
   apiBase = "http://127.0.0.1:8000",
   onBackToHub,
   onOpenModule,
+  onNavigate,
 }) => {
   const [modules, setModules] = useState<PlatformModule[]>([]);
   const [selectedKey, setSelectedKey] = useState<string | null>(null);
   const [metrics, setMetrics] = useState<ModuleMetricsResponse | null>(null);
   const [loadingMetrics, setLoadingMetrics] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
+  const [posture, setPosture] = useState<Posture | null>(null);
+  const [postureError, setPostureError] = useState<string | null>(null);
 
   useEffect(() => {
     fetch(`${apiBase}/api/admin/modules`)
       .then((res) => res.json())
       .then((data) => setModules(data.modules || []))
       .catch((err) => setError(err.message || "Failed to load modules"));
+  }, [apiBase]);
+
+  useEffect(() => {
+    fetch(`${apiBase}/api/admin/posture`)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then(setPosture)
+      .catch((err) => setPostureError(err.message || "Failed to load posture"));
   }, [apiBase]);
 
   const handleSelectModule = (moduleKey: string) => {
@@ -81,7 +100,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
             Platform Administration
           </div>
           <h1 className="text-xl font-bold text-white">
-            Module-Scoped Admin Panel
+            Enterprise Admin Panel
           </h1>
         </div>
         <button
@@ -92,6 +111,13 @@ export const AdminHub: React.FC<AdminHubProps> = ({
         </button>
       </header>
 
+      {postureError && (
+        <div className="max-w-7xl w-full mx-auto mt-6 p-4 rounded-lg bg-red-950/60 border border-red-800 text-red-200 text-sm">
+          Could not load the posture summary: {postureError}
+        </div>
+      )}
+      {posture && <PostureSummary posture={posture} onNavigate={onNavigate} />}
+
       <div className="flex-1 flex flex-col md:flex-row max-w-7xl w-full mx-auto">
         {/* Left Module Selector */}
         <aside className="w-full md:w-80 border-b md:border-b-0 md:border-r border-slate-800 p-4 space-y-2 overflow-y-auto">
@@ -101,6 +127,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
           {modules.map((mod) => {
             const isSelected = selectedKey === mod.key;
             const isActive = mod.status === "active";
+            const stats = posture?.modules.find((m) => m.key === mod.key);
             return (
               <button
                 key={mod.key}
@@ -116,6 +143,11 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                     {mod.prefix}
                   </div>
                   <div className="text-sm font-medium truncate">{mod.name}</div>
+                  {stats && (
+                    <div className="text-[11px] text-slate-400">
+                      Records {stats.records} | Open risks {stats.open_risks_count} | Gaps {stats.compliance_gaps_count}
+                    </div>
+                  )}
                 </div>
                 <span
                   className={`text-[10px] px-2 py-0.5 rounded-full shrink-0 ${
@@ -192,19 +224,35 @@ export const AdminHub: React.FC<AdminHubProps> = ({
               </div>
 
               {/* Health & Storage Cards */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+                  <div className="text-xs text-slate-400">Open Risks</div>
+                  <div className={`text-lg font-bold mt-1 ${metrics.high_critical_risks_count ? "text-red-300" : "text-white"}`}>
+                    {metrics.open_risks_count}
+                  </div>
+                  <div className="text-xs text-slate-500 mt-1">{metrics.high_critical_risks_count} High or Critical</div>
+                </div>
+
+                <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+                  <div className="text-xs text-slate-400">Compliance Gaps</div>
+                  <div className={`text-lg font-bold mt-1 ${metrics.compliance_gaps_count ? "text-amber-300" : "text-white"}`}>
+                    {metrics.compliance_gaps_count}
+                  </div>
+                  <div className="text-xs text-slate-500 mt-1">Mappings on open risks or failing controls</div>
+                </div>
+
                 <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
                   <div className="text-xs text-slate-400">Audit Ledger</div>
                   <div
                     className={`text-lg font-bold mt-1 ${
                       metrics.health.audit_ledger_status === "VERIFIED"
                         ? "text-emerald-400"
-                        : metrics.health.audit_ledger_status === "WARNING"
+                        : ["WARNING", "BROKEN", "UNVERIFIED"].includes(metrics.health.audit_ledger_status)
                         ? "text-amber-400"
                         : "text-slate-400"
                     }`}
                   >
-                    {metrics.health.audit_ledger_status}
+                    {metrics.health.audit_ledger_status.replace("_", " ")}
                   </div>
                   <div className="text-xs text-slate-500 mt-1">
                     {metrics.health.audit_entries} entries logged
@@ -217,7 +265,7 @@ export const AdminHub: React.FC<AdminHubProps> = ({
                     {metrics.health.radar_alerts_90d}
                   </div>
                   <div className="text-xs text-slate-500 mt-1">
-                    SLAs & expiring evidence
+                    Reviews, SLAs, renewals and evidence
                   </div>
                 </div>
 

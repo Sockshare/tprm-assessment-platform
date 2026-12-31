@@ -10,6 +10,7 @@ from fastapi import APIRouter, File, Form, HTTPException, UploadFile
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 from db import get_conn
+from risk_engine import sync_tpra_safely
 from rag_engine import hybrid_search
 
 router = APIRouter(prefix="/api/questionnaires", tags=["questionnaires"])
@@ -554,6 +555,8 @@ Formally Bound Compliance Standards: {', '.join(standards)}
             ),
         )
         conn.commit()
+
+    sync_tpra_safely(payload.vendor_id)
 
     return {
         "assessment_id": assessment_id,

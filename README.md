@@ -17,7 +17,7 @@ A local-first **Third-Party Risk Management (TPRM)** and GRC platform built with
 | Layer | Technology | Port |
 |---|---|---|
 | Frontend | React, TypeScript, Vite, Recharts, Lucide | `5174` |
-| Backend API | FastAPI, Uvicorn, Psycopg, fpdf2, openpyxl | `8010` |
+| Backend API | FastAPI, Uvicorn, Psycopg, fpdf2, openpyxl | `8000` |
 | Database | PostgreSQL (Docker Compose) | `5432` |
 | Local AI Engine | Ollama (`qwen3:8b`) | `11434` |
 
@@ -39,4 +39,4 @@ PYTHONPATH=backend python3 backend/seed_demo.py
 ```bash
 ./start.sh
 ```
-Open **http://127.0.0.1:5174** (API docs at **http://127.0.0.1:8010/docs**).
+Open **http://127.0.0.1:5174** (API docs at **http://127.0.0.1:8000/docs**).

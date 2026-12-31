@@ -4,11 +4,14 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Optional
 
-from fastapi import APIRouter, File, HTTPException, Query, UploadFile
-from pydantic import BaseModel
+from fastapi import APIRouter, File, Form, HTTPException, Query, UploadFile
+from pydantic import BaseModel, Field
 
+from activity import log_activity
+from compliance import MappingIn
 from db import get_conn
 from platform_utils import next_ticket_code
+from workspace_ext import get_row, record_created, record_deleted, record_updated
 
 router = APIRouter(prefix="/api/contracts", tags=["contracts"])
 
@@ -52,6 +55,8 @@ class ContractCreate(BaseModel):
     effective_date: Optional[date] = None
     renewal_date: Optional[date] = None
     linked_request_id: Optional[int] = None
+    linked_asset_id: Optional[int] = None
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class ContractStatusUpdate(BaseModel):
@@ -65,6 +70,7 @@ class RedlineCreate(BaseModel):
     vendor_language: str
     fallback_clause: str = ""
     analyst_notes: str = ""
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class RedlineUpdate(BaseModel):
@@ -154,8 +160,8 @@ def create_contract(body: ContractCreate):
             """
             INSERT INTO contract_reviews
                 (contract_code, vendor_id, vendor_name, doc_type, title,
-                 status, legal_signoff, effective_date, renewal_date, linked_request_id)
-            VALUES (%s, %s, %s, %s, %s, 'In Review', 'Pending', %s, %s, %s)
+                 status, legal_signoff, effective_date, renewal_date, linked_request_id, linked_asset_id)
+            VALUES (%s, %s, %s, %s, %s, 'In Review', 'Pending', %s, %s, %s, %s)
             RETURNING *
             """,
             (
@@ -167,9 +173,11 @@ def create_contract(body: ContractCreate):
                 body.effective_date,
                 body.renewal_date,
                 body.linked_request_id,
+                body.linked_asset_id,
             ),
         )
         row = cur.fetchone()
+        record_created(cur, "contract", row["id"], body.compliance_mappings)
         conn.commit()
     return row
 
@@ -203,6 +211,7 @@ def update_contract_status(contract_id: int, body: ContractStatusUpdate):
     params.append(contract_id)
 
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "contract", contract_id)
         cur.execute(
             f"UPDATE contract_reviews SET {', '.join(updates)} WHERE id = %s RETURNING *",
             params,
@@ -210,12 +219,19 @@ def update_contract_status(contract_id: int, body: ContractStatusUpdate):
         row = cur.fetchone()
         if not row:
             raise HTTPException(status_code=404, detail="Contract review not found")
+        record_updated(cur, "contract", contract_id, before)
         conn.commit()
     return row
 
 
 @router.post("/{contract_id}/upload")
-async def upload_contract_document(contract_id: int, file: UploadFile = File(...)):
+async def upload_contract_document(
+    contract_id: int, file: UploadFile = File(...), description: str = Form(""), expiration_date: str = Form(""),
+):
+    try:
+        expires = date.fromisoformat(expiration_date) if expiration_date else None
+    except ValueError:
+        raise HTTPException(status_code=400, detail=f"Invalid expiration_date: {expiration_date}")
     raw = await file.read()
     if not raw:
         raise HTTPException(status_code=400, detail="Uploaded file is empty.")
@@ -231,6 +247,7 @@ async def upload_contract_document(contract_id: int, file: UploadFile = File(...
     extracted = _extract_basic_text(raw, safe_name)
 
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "contract", contract_id)
         cur.execute(
             """
             UPDATE contract_reviews
@@ -247,6 +264,19 @@ async def upload_contract_document(contract_id: int, file: UploadFile = File(...
         row = cur.fetchone()
         if not row:
             raise HTTPException(status_code=404, detail="Contract review not found")
+        # Also list the source document as evidence, so it shares hash verification and history with every other file.
+        cur.execute(
+            """
+            INSERT INTO module_evidence (module_key, record_type, record_id, original_filename, stored_path, sha256_hash,
+                                         file_size_bytes, category, description, expiration_date)
+            VALUES ('cont', 'contract', %s, %s, %s, %s, %s, 'Contract Source', %s, %s)
+            ON CONFLICT (record_type, record_id, sha256_hash) DO NOTHING
+            """,
+            (contract_id, file.filename or safe_name, rel_path, sha256_hash, len(raw), description.strip(), expires),
+        )
+        log_activity(cur, "cont", "contract", contract_id, row["contract_code"], "DOCUMENT_VAULTED",
+                     details=f"{file.filename or safe_name} (SHA-256 {sha256_hash})")
+        record_updated(cur, "contract", contract_id, before)
         conn.commit()
     return row
 
@@ -289,6 +319,7 @@ def create_redline(contract_id: int, body: RedlineCreate):
         )
         row = cur.fetchone()
         cur.execute("UPDATE contract_reviews SET updated_at = NOW() WHERE id = %s", (contract_id,))
+        record_created(cur, "redline", row["id"], body.compliance_mappings)
         conn.commit()
     return row
 
@@ -322,6 +353,7 @@ def update_redline(redline_id: int, body: RedlineUpdate):
     params.append(redline_id)
 
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "redline", redline_id)
         cur.execute(
             f"UPDATE contract_redlines SET {', '.join(updates)} WHERE id = %s RETURNING *",
             params,
@@ -329,6 +361,7 @@ def update_redline(redline_id: int, body: RedlineUpdate):
         row = cur.fetchone()
         if not row:
             raise HTTPException(status_code=404, detail="Redline not found")
+        record_updated(cur, "redline", redline_id, before)
         conn.commit()
     return row
 
@@ -336,8 +369,10 @@ def update_redline(redline_id: int, body: RedlineUpdate):
 @router.delete("/redlines/{redline_id}")
 def delete_redline(redline_id: int):
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "redline", redline_id)
         cur.execute("DELETE FROM contract_redlines WHERE id = %s RETURNING id", (redline_id,))
         if not cur.fetchone():
             raise HTTPException(status_code=404, detail="Redline not found")
+        record_deleted(cur, "redline", redline_id, before)
         conn.commit()
     return {"deleted": redline_id}

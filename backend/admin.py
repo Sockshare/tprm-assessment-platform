@@ -6,6 +6,7 @@ from pydantic import BaseModel
 import requests
 
 from db import get_conn
+from risk_engine import sync_tpra_safely
 
 router = APIRouter(prefix="/api/admin", tags=["admin"])
 
@@ -67,29 +68,30 @@ def get_admin_stats():
 
 @router.post("/wipe")
 def wipe_data(req: WipeRequest):
-    targets = [
-        "findings",
-        "evidence_files",
-        "assessment_jobs",
-        "assessments",
-        "questionnaire_responses",
-        "vendors",
-    ]
+    # DELETE, not TRUNCATE ... CASCADE: truncating vendors would also empty every table that references it
+    # (contracts, incidents, firewall, IAM, the risk register). DELETE honours each ON DELETE rule instead.
+    # Ids are not reset, so register rows can never point at a different record that reused an id.
+    targets = ["findings", "assessments", "questionnaire_responses", "vendors"]
     if req.include_templates:
         targets.append("questionnaire_templates")
-    if req.include_audit_logs:
-        targets.append("audit_logs")
 
     wiped = []
     with get_conn() as conn, conn.cursor() as cur:
         existing = set(_existing_tables(cur))
-        to_truncate = [t for t in targets if t in existing]
-        if to_truncate:
-            joined = ", ".join(to_truncate)
-            cur.execute(f"TRUNCATE TABLE {joined} RESTART IDENTITY CASCADE")
-            wiped = to_truncate
+        if "audit_logs" in existing:
+            if req.include_audit_logs:
+                cur.execute("DELETE FROM audit_logs")
+                wiped.append("audit_logs")
+            else:
+                # audit_logs cascades from vendors and assessments; detach the rows so the history survives.
+                cur.execute("UPDATE audit_logs SET vendor_id = NULL, assessment_id = NULL")
+        for tbl in targets:
+            if tbl in existing:
+                cur.execute(f"DELETE FROM {tbl}")
+                wiped.append(tbl)
         conn.commit()
 
+    sync_tpra_safely()
     return {
         "status": "wiped",
         "tables_cleared": wiped,

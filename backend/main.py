@@ -8,6 +8,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
+from contextlib import asynccontextmanager
+
 from db import compute_sha256, get_conn, log_audit_event, rebuild_living_context
 from engine import (
     DEFAULT_MODEL,
@@ -20,7 +22,16 @@ from engine import (
 
 load_dotenv()
 
-app = FastAPI(title="TPRM Assessment Platform API", version="1.0.0")
+from risk_engine import sweep_safely, sync_tpra_safely
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    sweep_safely()
+    yield
+
+
+app = FastAPI(title="TPRM Assessment Platform API", version="1.0.0", lifespan=lifespan)
 
 from workbench_ext import router as workbench_ext_router
 app.include_router(workbench_ext_router)
@@ -34,6 +45,8 @@ from internal_ops_ext import router as internal_ops_router
 app.include_router(internal_ops_router)
 from governance_ext import router as governance_router
 app.include_router(governance_router)
+from workspace_ext import router as workspace_router
+app.include_router(workspace_router)
 
 
 from questionnaires_ext import router as questionnaires_ext_router
@@ -381,7 +394,8 @@ def create_vendor(payload: VendorCreate):
         rebuild_living_context(conn, "vendor", vendor["id"])
         rebuild_living_context(conn, "global")
         conn.commit()
-        return vendor
+    sync_tpra_safely(vendor["id"])
+    return vendor
 
 
 @app.get("/api/vendors/{vendor_id}")
@@ -610,7 +624,8 @@ async def run_assessment(vendor_id: int, payload: AssessmentRunRequest):
         rebuild_living_context(conn, "vendor", vendor_id)
         rebuild_living_context(conn, "global")
         conn.commit()
-        return {"assessment": updated_assessment, "findings": created_findings}
+    sync_tpra_safely(vendor_id)
+    return {"assessment": updated_assessment, "findings": created_findings}
 
 
 @app.get("/api/assessments/{assessment_id}")
@@ -730,7 +745,8 @@ def override_finding(finding_id: int, payload: FindingOverrideRequest):
         rebuild_living_context(conn, "vendor", before["vendor_id"])
         rebuild_living_context(conn, "global")
         conn.commit()
-        return {"finding": after, "metrics": metrics}
+    sync_tpra_safely(before["vendor_id"])
+    return {"finding": after, "metrics": metrics}
 
 
 @app.patch("/api/findings/{finding_id}/exception")
@@ -781,7 +797,8 @@ def grant_finding_exception(finding_id: int, payload: FindingExceptionRequest):
         rebuild_living_context(conn, "vendor", before["vendor_id"])
         rebuild_living_context(conn, "global")
         conn.commit()
-        return {"finding": after, "metrics": metrics}
+    sync_tpra_safely(before["vendor_id"])
+    return {"finding": after, "metrics": metrics}
 
 
 @app.post("/api/assessments/{assessment_id}/signoff")
@@ -833,7 +850,8 @@ def governance_signoff(assessment_id: int, payload: GovernanceSignoffRequest):
         rebuild_living_context(conn, "vendor", before["vendor_id"])
         rebuild_living_context(conn, "global")
         conn.commit()
-        return after
+    sync_tpra_safely(before["vendor_id"])
+    return after
 
 
 # -------------------- Follow-Ups & Contract Addendums --------------------

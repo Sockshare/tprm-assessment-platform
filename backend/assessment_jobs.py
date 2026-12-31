@@ -9,6 +9,7 @@ from pydantic import BaseModel
 
 from db import get_conn
 from engine import load_standards_catalog
+from risk_engine import sync_tpra_safely
 
 router = APIRouter(tags=["assessment-jobs"])
 
@@ -105,7 +106,7 @@ def _run_job(job_id: str, vendor_id: int, payload: AsyncAssessmentIn):
                 """,
                 (vendor_id, payload.version_label, payload.standards_selected, payload.model_used),
             )
-            assessment_id = cur.fetchone()[0]
+            assessment_id = cur.fetchone()["id"]
 
             for d in payload.documents:
                 cur.execute(
@@ -218,6 +219,8 @@ def _run_job(job_id: str, vendor_id: int, payload: AsyncAssessmentIn):
                 ),
             )
             conn.commit()
+
+        sync_tpra_safely(vendor_id)
 
         with JOBS_LOCK:
             JOBS[job_id]["status"] = "completed"

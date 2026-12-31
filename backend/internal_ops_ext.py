@@ -1,11 +1,14 @@
+import ipaddress
 from datetime import date
 from typing import Any, Optional
 
 from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from compliance import MappingIn
 from db import get_conn
 from platform_utils import next_ticket_code
+from workspace_ext import get_row, record_created, record_updated
 
 router = APIRouter(prefix="/api/ops", tags=["internal-ops"])
 
@@ -35,6 +38,7 @@ class AppReviewCreate(BaseModel):
     reviewer: str = "Analyst"
     summary: str = ""
     linked_request_id: Optional[int] = None
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class PrivacyCreate(BaseModel):
@@ -48,6 +52,9 @@ class PrivacyCreate(BaseModel):
     linked_asset_id: Optional[int] = None
     linked_request_id: Optional[int] = None
     notes: str = ""
+    transfer_mechanism: str = ""
+    transfer_approved: bool = False
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class ChangeCreate(BaseModel):
@@ -59,6 +66,7 @@ class ChangeCreate(BaseModel):
     requester: str = "Analyst"
     linked_asset_id: Optional[int] = None
     linked_request_id: Optional[int] = None
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class ChangeUpdate(BaseModel):
@@ -77,6 +85,7 @@ class FirewallCreate(BaseModel):
     justification: str = ""
     linked_asset_id: Optional[int] = None
     linked_request_id: Optional[int] = None
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class IamCreate(BaseModel):
@@ -88,6 +97,7 @@ class IamCreate(BaseModel):
     approver: str = ""
     linked_asset_id: Optional[int] = None
     linked_request_id: Optional[int] = None
+    compliance_mappings: list[MappingIn] = Field(default_factory=list)
 
 
 class StatusPatch(BaseModel):
@@ -96,15 +106,36 @@ class StatusPatch(BaseModel):
 
 # ---------- Helpers ----------
 
+def _is_any_network(cidr: str) -> bool:
+    """True for "any", and for IPv4/IPv6 ranges so broad they amount to the whole internet (/0 and /1)."""
+    text = cidr.strip().lower()
+    if text in ("any", "*", "all"):
+        return True
+    try:
+        return any(ipaddress.ip_network(part.strip(), strict=False).prefixlen <= 1 for part in text.split(",") if part.strip())
+    except ValueError:
+        return False
+
+
+def _hits_sensitive_port(port: str) -> bool:
+    text = port.strip().lower()
+    if text in ("any", "*", "all", ""):
+        return True
+    for part in text.split(","):
+        low, _, high = part.strip().partition("-")
+        try:
+            start = int(low)
+            end = int(high) if high.strip() else start
+        except ValueError:
+            continue
+        if any(start <= int(p) <= end for p in SENSITIVE_PORTS):
+            return True
+    return False
+
+
 def _evaluate_firewall_rule(source_cidr: str, dest_cidr: str, port: str) -> str:
-    src = source_cidr.strip().lower()
-    dst = dest_cidr.strip().lower()
-    ports = {p.strip() for p in port.replace("-", ",").split(",") if p.strip()}
-    is_wide_open = src in ("0.0.0.0/0", "any", "*") or dst in ("0.0.0.0/0", "any", "*")
-    if is_wide_open and ports.intersection(SENSITIVE_PORTS):
-        return "Flagged - High Risk (NIST SC-7)"
-    if is_wide_open:
-        return "Needs Review (Wide CIDR)"
+    if _is_any_network(source_cidr) or _is_any_network(dest_cidr):
+        return "Flagged - High Risk (NIST SC-7)" if _hits_sensitive_port(port) else "Needs Review (Wide CIDR)"
     return "Passed (Baseline Check)"
 
 
@@ -156,6 +187,7 @@ def create_app_review(body: AppReviewCreate):
             ),
         )
         row = cur.fetchone()
+        record_created(cur, "app_review", row["id"], body.compliance_mappings)
         conn.commit()
     return row
 
@@ -165,6 +197,7 @@ def update_app_review_status(review_id: int, body: StatusPatch):
     if body.status not in VALID_OPS_STATUSES:
         raise HTTPException(status_code=400, detail=f"Invalid status: {body.status}")
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "app_review", review_id)
         cur.execute(
             "UPDATE app_security_reviews SET status = %s, updated_at = NOW() WHERE id = %s RETURNING *",
             (body.status, review_id),
@@ -172,6 +205,7 @@ def update_app_review_status(review_id: int, body: StatusPatch):
         row = cur.fetchone()
         if not row:
             raise HTTPException(status_code=404, detail="App security review not found")
+        record_updated(cur, "app_review", review_id, before)
         conn.commit()
     return row
 
@@ -198,8 +232,8 @@ def create_privacy_assessment(body: PrivacyCreate):
             INSERT INTO privacy_assessments
                 (privacy_code, title, assessment_type, regulations, data_subjects,
                  legal_basis, cross_border_transfer, risk_level, status,
-                 linked_asset_id, linked_request_id, notes)
-            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, 'Submitted', %s, %s, %s)
+                 linked_asset_id, linked_request_id, notes, transfer_mechanism, transfer_approved)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, 'Submitted', %s, %s, %s, %s, %s)
             RETURNING *
             """,
             (
@@ -214,9 +248,12 @@ def create_privacy_assessment(body: PrivacyCreate):
                 body.linked_asset_id,
                 body.linked_request_id,
                 body.notes,
+                body.transfer_mechanism,
+                body.transfer_approved,
             ),
         )
         row = cur.fetchone()
+        record_created(cur, "privacy", row["id"], body.compliance_mappings)
         conn.commit()
     return row
 
@@ -226,6 +263,7 @@ def update_privacy_status(assessment_id: int, body: StatusPatch):
     if body.status not in VALID_OPS_STATUSES:
         raise HTTPException(status_code=400, detail=f"Invalid status: {body.status}")
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "privacy", assessment_id)
         cur.execute(
             "UPDATE privacy_assessments SET status = %s, updated_at = NOW() WHERE id = %s RETURNING *",
             (body.status, assessment_id),
@@ -233,6 +271,7 @@ def update_privacy_status(assessment_id: int, body: StatusPatch):
         row = cur.fetchone()
         if not row:
             raise HTTPException(status_code=404, detail="Privacy assessment not found")
+        record_updated(cur, "privacy", assessment_id, before)
         conn.commit()
     return row
 
@@ -275,6 +314,7 @@ def create_change(body: ChangeCreate):
             ),
         )
         row = cur.fetchone()
+        record_created(cur, "change", row["id"], body.compliance_mappings)
         conn.commit()
     return row
 
@@ -299,6 +339,7 @@ def update_change(change_id: int, body: ChangeUpdate):
     updates.append("updated_at = NOW()")
     params.append(change_id)
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "change", change_id)
         cur.execute(
             f"UPDATE change_requests SET {', '.join(updates)} WHERE id = %s RETURNING *",
             params,
@@ -306,6 +347,7 @@ def update_change(change_id: int, body: ChangeUpdate):
         row = cur.fetchone()
         if not row:
             raise HTTPException(status_code=404, detail="Change request not found")
+        record_updated(cur, "change", change_id, before)
         conn.commit()
     return row
 
@@ -353,6 +395,7 @@ def create_firewall_request(body: FirewallCreate):
             ),
         )
         row = cur.fetchone()
+        record_created(cur, "firewall", row["id"], body.compliance_mappings)
         conn.commit()
     return row
 
@@ -362,6 +405,7 @@ def update_firewall_status(fw_id: int, body: StatusPatch):
     if body.status not in VALID_OPS_STATUSES:
         raise HTTPException(status_code=400, detail=f"Invalid status: {body.status}")
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "firewall", fw_id)
         cur.execute(
             "UPDATE firewall_requests SET status = %s, updated_at = NOW() WHERE id = %s RETURNING *",
             (body.status, fw_id),
@@ -369,6 +413,7 @@ def update_firewall_status(fw_id: int, body: StatusPatch):
         row = cur.fetchone()
         if not row:
             raise HTTPException(status_code=404, detail="Firewall request not found")
+        record_updated(cur, "firewall", fw_id, before)
         conn.commit()
     return row
 
@@ -411,6 +456,7 @@ def create_iam_request(body: IamCreate):
             ),
         )
         row = cur.fetchone()
+        record_created(cur, "iam", row["id"], body.compliance_mappings)
         conn.commit()
     return row
 
@@ -420,6 +466,7 @@ def update_iam_status(iam_id: int, body: StatusPatch):
     if body.status not in VALID_OPS_STATUSES:
         raise HTTPException(status_code=400, detail=f"Invalid status: {body.status}")
     with get_conn() as conn, conn.cursor() as cur:
+        before = get_row(cur, "iam", iam_id)
         cur.execute(
             "UPDATE iam_access_requests SET status = %s, updated_at = NOW() WHERE id = %s RETURNING *",
             (body.status, iam_id),
@@ -427,5 +474,6 @@ def update_iam_status(iam_id: int, body: StatusPatch):
         row = cur.fetchone()
         if not row:
             raise HTTPException(status_code=404, detail="IAM access request not found")
+        record_updated(cur, "iam", iam_id, before)
         conn.commit()
     return row
