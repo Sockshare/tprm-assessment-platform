@@ -60,7 +60,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "CONT",
         "name": "Contract & Security Addendum Redlining",
         "layer": "Layer 2: Third-Party & Legal",
-        "status": "planned",
+        "status": "active",
         "description": "Per-vendor MSA, DPA, and InfoSec Exhibit redlines, fallback clauses, and legal sign-off tracking.",
     },
     # Layer 3: Internal Security & Operations Queues
@@ -292,6 +292,47 @@ def get_module_admin_metrics(module_key: str) -> dict[str, Any]:
                 "latest_backup": latest_backup,
             },
             "notes": "Live PostgreSQL telemetry for the Security Intake & Triage Gate.",
+        }
+
+    if mod["key"] == "cont":
+        tables = ["contract_reviews", "contract_redlines"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute(
+                """
+                SELECT COUNT(*) AS cnt FROM contract_redlines
+                WHERE status NOT IN ('Vendor Accepted', 'Fallback Accepted', 'Resolved')
+                """
+            )
+            counts["open_redlines"] = int(cur.fetchone()["cnt"])
+            cur.execute(
+                """
+                SELECT COUNT(*) AS cnt FROM contract_reviews
+                WHERE renewal_date IS NOT NULL
+                  AND renewal_date <= %s
+                  AND status NOT IN ('Archived')
+                """,
+                (cutoff,),
+            )
+            radar_renewals = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        cont_vault = _dir_stats(VAULT_DIR / "cont")
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {
+                "db_bytes": db_bytes,
+                "vault_files": cont_vault["file_count"],
+                "vault_bytes": cont_vault["total_bytes"],
+            },
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["contract_reviews"] + counts["contract_redlines"],
+                "radar_alerts_90d": radar_renewals,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL and contract vault telemetry for Contract & Security Addendum Redlining.",
         }
 
     if mod["key"] != "tpra":

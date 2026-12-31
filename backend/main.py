@@ -28,6 +28,8 @@ from admin_metrics_ext import router as admin_metrics_router
 app.include_router(admin_metrics_router)
 from platform_core_ext import router as platform_core_router
 app.include_router(platform_core_router)
+from contracts_ext import router as contracts_router
+app.include_router(contracts_router)
 
 
 from questionnaires_ext import router as questionnaires_ext_router

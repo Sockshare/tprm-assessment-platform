@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import App from "./App";
 import AdminHub from "./AdminHub";
+import ContractsWorkspace from "./ContractsWorkspace";
 import {
   CmdbWorkspace,
   IntakeWorkspace,
@@ -136,6 +137,18 @@ export const PlatformShell: React.FC = () => {
         {renderTopBar("NOTE", "Global Analyst Notes & Knowledge Hub")}
         <div className="flex-1">
           <NotesWorkspace apiBase={API_BASE} />
+        </div>
+      </div>
+    );
+  }
+
+  // Active Layer 2: Contract & Security Addendum Redlining
+  if (activeModuleKey === "cont") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("CONT", "Contract & Security Addendum Redlining")}
+        <div className="flex-1">
+          <ContractsWorkspace apiBase={API_BASE} />
         </div>
       </div>
     );
