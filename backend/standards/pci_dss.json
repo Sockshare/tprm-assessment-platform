@@ -1,0 +1,5612 @@
+{
+  "standard_id": "PCI_DSS",
+  "name": "PCI DSS",
+  "version": "v4.0.1",
+  "category": "Payment Security",
+  "source": "PCI DSS v4.0.1 requirement numbering. Requirement text and objectives are original summaries written for this platform, not the publisher's text; consult the licensed publication for authoritative wording.",
+  "controls": [
+    {
+      "control_id": "1.1.1",
+      "title": "Network Security Policies and Procedures",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Requirement 1 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.1.1)."
+    },
+    {
+      "control_id": "1.1.2",
+      "title": "Network Security Roles and Responsibilities",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Roles and responsibilities for Requirement 1 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.1.2)."
+    },
+    {
+      "control_id": "1.2.1",
+      "title": "Network Security Control Configuration Standards",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Configuration standards for network security control (NSC) rulesets are defined, implemented and maintained.",
+      "objectives": [
+        "Examine the standards and compare them with configurations."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.2.1)."
+    },
+    {
+      "control_id": "1.2.2",
+      "title": "Network Change Control",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Changes to network connections and NSC configurations go through the change control process.",
+      "objectives": [
+        "Trace sampled network changes to approved change records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.2.2)."
+    },
+    {
+      "control_id": "1.2.3",
+      "title": "Network Diagrams",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Accurate network diagrams show all connections between the cardholder data environment (CDE) and other networks, including wireless.",
+      "objectives": [
+        "Compare diagrams with configurations."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.2.3)."
+    },
+    {
+      "control_id": "1.2.4",
+      "title": "Account Data Flow Diagrams",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Accurate diagrams show all account data flows across systems and networks, and are updated on change.",
+      "objectives": [
+        "Examine data flow diagrams and update records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.2.4)."
+    },
+    {
+      "control_id": "1.2.5",
+      "title": "Allowed Services, Protocols and Ports",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "All allowed services, protocols and ports are identified, approved and have a defined business need.",
+      "objectives": [
+        "Compare the approved list with configurations."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.2.5)."
+    },
+    {
+      "control_id": "1.2.6",
+      "title": "Insecure Services and Protocols",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Security features are defined and implemented for insecure services, protocols and ports in use.",
+      "objectives": [
+        "Verify that mitigations are documented and configured."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.2.6)."
+    },
+    {
+      "control_id": "1.2.7",
+      "title": "NSC Ruleset Reviews",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "NSC configurations are reviewed at least every six months to confirm they are relevant and effective.",
+      "objectives": [
+        "Examine evidence of the last two reviews."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.2.7)."
+    },
+    {
+      "control_id": "1.2.8",
+      "title": "Protection of NSC Configuration Files",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "NSC configuration files are secured from unauthorized access and kept consistent with active configurations.",
+      "objectives": [
+        "Examine file access and compare stored and running configurations."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.2.8)."
+    },
+    {
+      "control_id": "1.3.1",
+      "title": "Restrict Inbound CDE Traffic",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Inbound traffic to the CDE is limited to what is necessary, and all other traffic is denied.",
+      "objectives": [
+        "Verify that inbound rules are necessary and end in a deny."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.3.1)."
+    },
+    {
+      "control_id": "1.3.2",
+      "title": "Restrict Outbound CDE Traffic",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Outbound traffic from the CDE is limited to what is necessary, and all other traffic is denied.",
+      "objectives": [
+        "Verify that outbound rules are necessary and end in a deny."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.3.2)."
+    },
+    {
+      "control_id": "1.3.3",
+      "title": "NSCs between Wireless Networks and the CDE",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "NSCs between all wireless networks and the CDE deny wireless traffic by default and allow only authorized business traffic.",
+      "objectives": [
+        "Examine configurations between wireless networks and the CDE."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.3.3)."
+    },
+    {
+      "control_id": "1.4.1",
+      "title": "NSCs between Trusted and Untrusted Networks",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "NSCs are implemented between trusted and untrusted networks.",
+      "objectives": [
+        "Compare diagrams and configurations."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.4.1)."
+    },
+    {
+      "control_id": "1.4.2",
+      "title": "Inbound Traffic from Untrusted Networks",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Inbound traffic from untrusted networks is limited to authorized public services, responses to trusted requests, and nothing else.",
+      "objectives": [
+        "Examine rules for inbound untrusted traffic."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.4.2)."
+    },
+    {
+      "control_id": "1.4.3",
+      "title": "Anti-Spoofing Measures",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Anti-spoofing measures detect and block forged source addresses from entering the trusted network.",
+      "objectives": [
+        "Examine anti-spoofing configuration."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.4.3)."
+    },
+    {
+      "control_id": "1.4.4",
+      "title": "Cardholder Data Stores Not Directly Reachable",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "System components that store cardholder data are not directly accessible from untrusted networks.",
+      "objectives": [
+        "Verify the location of data stores and the paths to them."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.4.4)."
+    },
+    {
+      "control_id": "1.4.5",
+      "title": "Internal IP and Routing Disclosure",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Disclosure of internal IP addresses and routing information is limited to authorized parties.",
+      "objectives": [
+        "Examine configurations and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.4.5)."
+    },
+    {
+      "control_id": "1.5.1",
+      "title": "Security Controls on Devices Connecting to Untrusted Networks and the CDE",
+      "control_family": "Req 1 — Network Security Controls",
+      "requirement": "Devices that connect to both untrusted networks and the CDE run specific, active security controls that users cannot change without time-limited, documented approval.",
+      "objectives": [
+        "Examine device settings and policy exceptions."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require documented, reviewed network security controls around the cardholder data environment (PCI DSS 1.5.1)."
+    },
+    {
+      "control_id": "2.1.1",
+      "title": "Secure Configuration Policies and Procedures",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "Requirement 2 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.1.1)."
+    },
+    {
+      "control_id": "2.1.2",
+      "title": "Secure Configuration Roles and Responsibilities",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "Roles and responsibilities for Requirement 2 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.1.2)."
+    },
+    {
+      "control_id": "2.2.1",
+      "title": "System Configuration Standards",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "Configuration standards cover all system components, address known vulnerabilities, follow industry hardening guidance, and are applied before production use.",
+      "objectives": [
+        "Examine the standards and sampled systems."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.2.1)."
+    },
+    {
+      "control_id": "2.2.2",
+      "title": "Vendor Default Accounts",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "Vendor default accounts are managed: default passwords are changed if used, or the accounts are removed or disabled.",
+      "objectives": [
+        "Attempt logons with vendor defaults on sampled systems."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.2.2)."
+    },
+    {
+      "control_id": "2.2.3",
+      "title": "Primary Functions with Different Security Levels",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "Functions that need different security levels are separated, or all are secured to the highest level needed.",
+      "objectives": [
+        "Examine configurations of sampled systems."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.2.3)."
+    },
+    {
+      "control_id": "2.2.4",
+      "title": "Only Necessary Services Enabled",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "Only necessary services, protocols and functions are enabled, and unnecessary functionality is removed.",
+      "objectives": [
+        "Compare enabled functions with standards."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.2.4)."
+    },
+    {
+      "control_id": "2.2.5",
+      "title": "Insecure Services Justified and Secured",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "Any insecure services, protocols or daemons are justified and have added security features that reduce risk.",
+      "objectives": [
+        "Examine justification and configuration."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.2.5)."
+    },
+    {
+      "control_id": "2.2.6",
+      "title": "System Security Parameters",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "System security parameters are configured to prevent misuse.",
+      "objectives": [
+        "Interview administrators and examine settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.2.6)."
+    },
+    {
+      "control_id": "2.2.7",
+      "title": "Encrypted Non-Console Administrative Access",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "All non-console administrative access is encrypted with strong cryptography.",
+      "objectives": [
+        "Observe an administrator logon and examine settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.2.7)."
+    },
+    {
+      "control_id": "2.3.1",
+      "title": "Wireless Vendor Defaults",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "Wireless vendor defaults, including keys, passwords and SNMP strings, are changed or confirmed secure at installation.",
+      "objectives": [
+        "Examine wireless settings and vendor documents."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.3.1)."
+    },
+    {
+      "control_id": "2.3.2",
+      "title": "Wireless Encryption Key Changes",
+      "control_family": "Req 2 — Secure Configurations",
+      "requirement": "Wireless encryption keys are changed when staff who know them leave, or when keys may be compromised.",
+      "objectives": [
+        "Interview staff and examine key change records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require hardened configurations with no vendor defaults (PCI DSS 2.3.2)."
+    },
+    {
+      "control_id": "3.1.1",
+      "title": "Stored Data Policies and Procedures",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Requirement 3 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.1.1)."
+    },
+    {
+      "control_id": "3.1.2",
+      "title": "Stored Data Roles and Responsibilities",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Roles and responsibilities for Requirement 3 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.1.2)."
+    },
+    {
+      "control_id": "3.2.1",
+      "title": "Data Retention and Disposal",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Storage of account data is kept to a minimum through retention and disposal policies that cover all locations, limit time to legal and business need, delete securely, and are verified at least every three months.",
+      "objectives": [
+        "Examine policies, stored data and quarterly verification."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.2.1)."
+    },
+    {
+      "control_id": "3.3.1",
+      "title": "Sensitive Authentication Data Not Stored after Authorization",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Sensitive authentication data (SAD) is not stored after authorization, even if encrypted, and is made unrecoverable when authorization completes.",
+      "objectives": [
+        "Examine data stores, logs and files for SAD."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.3.1)."
+    },
+    {
+      "control_id": "3.3.1.1",
+      "title": "Full Track Data Not Stored",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Full contents of any track are not stored when authorization completes.",
+      "objectives": [
+        "Examine data sources for track data."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.3.1.1)."
+    },
+    {
+      "control_id": "3.3.1.2",
+      "title": "Card Verification Code Not Stored",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "The card verification code is not stored when authorization completes.",
+      "objectives": [
+        "Examine data sources for verification codes."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.3.1.2)."
+    },
+    {
+      "control_id": "3.3.1.3",
+      "title": "PIN and PIN Block Not Stored",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "The PIN and PIN block are not stored when authorization completes.",
+      "objectives": [
+        "Examine data sources for PIN data."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.3.1.3)."
+    },
+    {
+      "control_id": "3.3.2",
+      "title": "SAD Encrypted before Authorization",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "SAD stored electronically before authorization completes is encrypted with strong cryptography.",
+      "objectives": [
+        "Examine data stores and encryption settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.3.2)."
+    },
+    {
+      "control_id": "3.3.3",
+      "title": "Issuer Storage of SAD",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Issuers and companies supporting issuing limit SAD storage to a legitimate, secured and encrypted business need.",
+      "objectives": [
+        "Examine the justification and encryption, for issuers only."
+      ],
+      "baseline_tags": [
+        "Issuer"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.3.3)."
+    },
+    {
+      "control_id": "3.4.1",
+      "title": "PAN Masked When Displayed",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "The primary account number (PAN) is masked when displayed, showing at most the BIN and last four digits, except to roles with a legitimate need.",
+      "objectives": [
+        "Examine displays and the list of authorized roles."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.4.1)."
+    },
+    {
+      "control_id": "3.4.2",
+      "title": "Control over Copying PAN by Remote Access",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Technical controls prevent copying or relocating PAN over remote access technologies, except with documented, explicit authorization and business need.",
+      "objectives": [
+        "Examine remote access settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.4.2)."
+    },
+    {
+      "control_id": "3.5.1",
+      "title": "PAN Unreadable Wherever Stored",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "PAN is made unreadable wherever stored, using one-way hashes, truncation, index tokens or strong cryptography with key management. Hashed and truncated versions cannot be correlated.",
+      "objectives": [
+        "Examine data repositories, removable media and logs.",
+        "Verify the method used and separation of hashed and truncated versions."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require current PCI DSS v4.0.1 Attestation of Compliance (AoC) and PAN tokenization warranty."
+    },
+    {
+      "control_id": "3.5.1.1",
+      "title": "Keyed Cryptographic Hashes of PAN",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Hashes used to make PAN unreadable are keyed cryptographic hashes of the entire PAN with associated key management.",
+      "objectives": [
+        "Examine hash method and key management documents."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.5.1.1)."
+    },
+    {
+      "control_id": "3.5.1.2",
+      "title": "Limits on Disk-Level Encryption",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Disk or partition encryption is used to make PAN unreadable only on removable media, or together with another method that meets Requirement 3.5.1.",
+      "objectives": [
+        "Examine encryption methods in use."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.5.1.2)."
+    },
+    {
+      "control_id": "3.5.1.3",
+      "title": "Disk-Level Encryption Access Management",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Where disk or partition encryption is used, logical access is managed separately from the operating system, decryption keys are not tied to user accounts, and authentication factors are stored securely.",
+      "objectives": [
+        "Examine configuration and observe authentication."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.5.1.3)."
+    },
+    {
+      "control_id": "3.6.1",
+      "title": "Key Protection Procedures",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Procedures protect keys used for stored account data from disclosure and misuse, with fewest custodians, key-encrypting keys at least as strong and stored separately, and fewest storage locations.",
+      "objectives": [
+        "Examine key management procedures."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.6.1)."
+    },
+    {
+      "control_id": "3.6.1.1",
+      "title": "Cryptographic Architecture Description (Service Providers)",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Service providers document their cryptographic architecture, including algorithms, protocols, keys, custodians, and hardware modules and devices.",
+      "objectives": [
+        "Examine the architecture document."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.6.1.1)."
+    },
+    {
+      "control_id": "3.6.1.2",
+      "title": "Secret and Private Key Storage Forms",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Secret and private keys are stored encrypted, within a secure cryptographic device, or as split components or shares.",
+      "objectives": [
+        "Examine key storage locations and forms."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.6.1.2)."
+    },
+    {
+      "control_id": "3.6.1.3",
+      "title": "Access to Cleartext Key Components",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Access to cleartext key components is restricted to the fewest custodians necessary.",
+      "objectives": [
+        "Examine access lists."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.6.1.3)."
+    },
+    {
+      "control_id": "3.6.1.4",
+      "title": "Fewest Key Storage Locations",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Cryptographic keys are stored in the fewest possible locations.",
+      "objectives": [
+        "Examine key storage locations."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.6.1.4)."
+    },
+    {
+      "control_id": "3.7.1",
+      "title": "Strong Key Generation",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Key management policies include generation of strong keys.",
+      "objectives": [
+        "Observe key generation."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.7.1)."
+    },
+    {
+      "control_id": "3.7.2",
+      "title": "Secure Key Distribution",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Key management policies include secure distribution of keys.",
+      "objectives": [
+        "Observe key distribution."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.7.2)."
+    },
+    {
+      "control_id": "3.7.3",
+      "title": "Secure Key Storage",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Key management policies include secure storage of keys.",
+      "objectives": [
+        "Observe key storage."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.7.3)."
+    },
+    {
+      "control_id": "3.7.4",
+      "title": "Key Changes at End of Cryptoperiod",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Keys are changed when they reach the end of a defined cryptoperiod.",
+      "objectives": [
+        "Examine cryptoperiods and change records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.7.4)."
+    },
+    {
+      "control_id": "3.7.5",
+      "title": "Key Retirement, Replacement or Destruction",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Keys are retired, replaced or destroyed when they expire, weaken or are suspected of compromise, and retired keys are not used to encrypt.",
+      "objectives": [
+        "Interview staff and examine records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.7.5)."
+    },
+    {
+      "control_id": "3.7.6",
+      "title": "Split Knowledge and Dual Control",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Manual cleartext key operations use split knowledge and dual control.",
+      "objectives": [
+        "Observe the process or examine evidence."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.7.6)."
+    },
+    {
+      "control_id": "3.7.7",
+      "title": "Prevention of Unauthorized Key Substitution",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Key management policies prevent unauthorized substitution of keys.",
+      "objectives": [
+        "Observe the process."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.7.7)."
+    },
+    {
+      "control_id": "3.7.8",
+      "title": "Key Custodian Acknowledgment",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Key custodians formally acknowledge and accept their responsibilities.",
+      "objectives": [
+        "Examine signed acknowledgments."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.7.8)."
+    },
+    {
+      "control_id": "3.7.9",
+      "title": "Key Guidance to Customers (Service Providers)",
+      "control_family": "Req 3 — Protect Stored Account Data",
+      "requirement": "Service providers that share keys with customers give guidance on secure transmission, storage and updating.",
+      "objectives": [
+        "Examine customer guidance."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require PAN to be unreadable wherever stored and prohibit storage of sensitive authentication data (PCI DSS 3.7.9)."
+    },
+    {
+      "control_id": "4.1.1",
+      "title": "Transmission Policies and Procedures",
+      "control_family": "Req 4 — Protect Data in Transit",
+      "requirement": "Requirement 4 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require strong cryptography for PAN over open, public networks (PCI DSS 4.1.1)."
+    },
+    {
+      "control_id": "4.1.2",
+      "title": "Transmission Roles and Responsibilities",
+      "control_family": "Req 4 — Protect Data in Transit",
+      "requirement": "Roles and responsibilities for Requirement 4 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require strong cryptography for PAN over open, public networks (PCI DSS 4.1.2)."
+    },
+    {
+      "control_id": "4.2.1",
+      "title": "Strong Cryptography for PAN Transmission",
+      "control_family": "Req 4 — Protect Data in Transit",
+      "requirement": "Strong cryptography protects PAN over open, public networks: only trusted, valid certificates are accepted, only secure protocol versions are supported, and encryption strength is suitable.",
+      "objectives": [
+        "Examine configurations and observe transmissions.",
+        "Verify that certificates are valid and not expired or revoked."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require strong cryptography for PAN over open, public networks (PCI DSS 4.2.1)."
+    },
+    {
+      "control_id": "4.2.1.1",
+      "title": "Inventory of Trusted Keys and Certificates",
+      "control_family": "Req 4 — Protect Data in Transit",
+      "requirement": "An inventory of trusted keys and certificates protecting PAN in transit is maintained.",
+      "objectives": [
+        "Examine the inventory."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require strong cryptography for PAN over open, public networks (PCI DSS 4.2.1.1)."
+    },
+    {
+      "control_id": "4.2.1.2",
+      "title": "Wireless Networks Transmitting PAN",
+      "control_family": "Req 4 — Protect Data in Transit",
+      "requirement": "Wireless networks that transmit PAN or connect to the CDE use industry best practice for strong authentication and transmission cryptography.",
+      "objectives": [
+        "Examine wireless configuration."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require strong cryptography for PAN over open, public networks (PCI DSS 4.2.1.2)."
+    },
+    {
+      "control_id": "4.2.2",
+      "title": "PAN in End-User Messaging",
+      "control_family": "Req 4 — Protect Data in Transit",
+      "requirement": "PAN is secured with strong cryptography whenever sent by end-user messaging technologies.",
+      "objectives": [
+        "Examine policy and sampled messages."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require strong cryptography for PAN over open, public networks (PCI DSS 4.2.2)."
+    },
+    {
+      "control_id": "5.1.1",
+      "title": "Anti-Malware Policies and Procedures",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "Requirement 5 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.1.1)."
+    },
+    {
+      "control_id": "5.1.2",
+      "title": "Anti-Malware Roles and Responsibilities",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "Roles and responsibilities for Requirement 5 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.1.2)."
+    },
+    {
+      "control_id": "5.2.1",
+      "title": "Anti-Malware Deployment",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "An anti-malware solution is deployed on all system components, except those evaluated as not at risk.",
+      "objectives": [
+        "Examine deployment on sampled systems."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.2.1)."
+    },
+    {
+      "control_id": "5.2.2",
+      "title": "Anti-Malware Capabilities",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "The solution detects all known types of malware and removes, blocks or contains them.",
+      "objectives": [
+        "Examine vendor documentation and settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.2.2)."
+    },
+    {
+      "control_id": "5.2.3",
+      "title": "Evaluation of Components Not at Risk",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "Components not at risk of malware are documented and periodically evaluated to confirm that they still need no protection.",
+      "objectives": [
+        "Examine the list and evaluations."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.2.3)."
+    },
+    {
+      "control_id": "5.2.3.1",
+      "title": "Evaluation Frequency by Targeted Risk Analysis",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "The frequency of those evaluations is set by a targeted risk analysis.",
+      "objectives": [
+        "Examine the targeted risk analysis."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.2.3.1)."
+    },
+    {
+      "control_id": "5.3.1",
+      "title": "Anti-Malware Updates",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "The anti-malware solution is kept current through automatic updates.",
+      "objectives": [
+        "Examine update settings and logs."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.3.1)."
+    },
+    {
+      "control_id": "5.3.2",
+      "title": "Scans or Behavioral Analysis",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "The solution performs periodic scans and active or real-time scans, or continuous behavioral analysis.",
+      "objectives": [
+        "Examine settings and results."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.3.2)."
+    },
+    {
+      "control_id": "5.3.2.1",
+      "title": "Scan Frequency by Targeted Risk Analysis",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "Where periodic scans are used, their frequency is set by a targeted risk analysis.",
+      "objectives": [
+        "Examine the targeted risk analysis."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.3.2.1)."
+    },
+    {
+      "control_id": "5.3.3",
+      "title": "Removable Media Scanning",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "Removable electronic media are scanned, or behaviorally analyzed, when inserted, connected or mounted.",
+      "objectives": [
+        "Examine settings and observe a test."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.3.3)."
+    },
+    {
+      "control_id": "5.3.4",
+      "title": "Anti-Malware Logs",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "Audit logs for the anti-malware solution are enabled and retained according to Requirement 10.5.1.",
+      "objectives": [
+        "Examine log settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.3.4)."
+    },
+    {
+      "control_id": "5.3.5",
+      "title": "Anti-Malware Cannot Be Disabled by Users",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "Users cannot disable or alter anti-malware unless management authorizes it case by case for a limited time.",
+      "objectives": [
+        "Examine settings on sampled systems."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.3.5)."
+    },
+    {
+      "control_id": "5.4.1",
+      "title": "Anti-Phishing Mechanisms",
+      "control_family": "Req 5 — Protect against Malicious Software",
+      "requirement": "Processes and automated mechanisms detect and protect staff against phishing.",
+      "objectives": [
+        "Examine mechanisms and settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require active, monitored anti-malware and anti-phishing protection (PCI DSS 5.4.1)."
+    },
+    {
+      "control_id": "6.1.1",
+      "title": "Secure Development Policies and Procedures",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Requirement 6 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.1.1)."
+    },
+    {
+      "control_id": "6.1.2",
+      "title": "Secure Development Roles and Responsibilities",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Roles and responsibilities for Requirement 6 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.1.2)."
+    },
+    {
+      "control_id": "6.2.1",
+      "title": "Secure Development of Bespoke and Custom Software",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Bespoke and custom software is developed securely, based on industry standards, PCI DSS and security at each life cycle stage.",
+      "objectives": [
+        "Examine development procedures."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.2.1)."
+    },
+    {
+      "control_id": "6.2.2",
+      "title": "Developer Security Training",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Developers of bespoke and custom software are trained at least every 12 months in relevant software security, secure design and coding, and use of testing tools.",
+      "objectives": [
+        "Examine training records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.2.2)."
+    },
+    {
+      "control_id": "6.2.3",
+      "title": "Code Review before Release",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Bespoke and custom software is reviewed before release to find and correct coding vulnerabilities.",
+      "objectives": [
+        "Examine sampled code review evidence."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.2.3)."
+    },
+    {
+      "control_id": "6.2.3.1",
+      "title": "Manual Code Review Independence",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Manual code reviews are done by someone other than the author who knows review techniques and secure coding, and are approved by management.",
+      "objectives": [
+        "Examine review records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.2.3.1)."
+    },
+    {
+      "control_id": "6.2.4",
+      "title": "Prevention of Common Software Attacks",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Techniques prevent or mitigate common attacks, including injection, attacks on data structures, cryptography, business logic and access control, and high-risk vulnerabilities.",
+      "objectives": [
+        "Examine procedures and interview developers."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.2.4)."
+    },
+    {
+      "control_id": "6.3.1",
+      "title": "Vulnerability Identification and Ranking",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Vulnerabilities are identified from recognized sources and ranked by risk, covering bespoke, custom and third-party software.",
+      "objectives": [
+        "Examine the ranking process and records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.3.1)."
+    },
+    {
+      "control_id": "6.3.2",
+      "title": "Software Component Inventory",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "An inventory of bespoke and custom software, and the third-party components in it, is maintained.",
+      "objectives": [
+        "Examine the inventory."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.3.2)."
+    },
+    {
+      "control_id": "6.3.3",
+      "title": "Security Patch Installation",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Known vulnerabilities are addressed by installing patches: critical vulnerabilities within one month of release, and others within a suitable period set by the entity.",
+      "objectives": [
+        "Compare installed patches with vendor releases."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.3.3)."
+    },
+    {
+      "control_id": "6.4.1",
+      "title": "Public-Facing Web Application Protection",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Public-facing web applications are protected against new threats by reviews at least every 12 months and after significant changes, or by an automated solution. Superseded by Requirement 6.4.2 on 31 March 2025.",
+      "objectives": [
+        "Examine review reports or the automated solution."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.4.1)."
+    },
+    {
+      "control_id": "6.4.2",
+      "title": "Automated Protection for Web Applications",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "An automated technical solution continually detects and prevents web-based attacks in front of public-facing web applications, is current, generates logs, and blocks or alerts.",
+      "objectives": [
+        "Examine the solution's settings and logs."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.4.2)."
+    },
+    {
+      "control_id": "6.4.3",
+      "title": "Payment Page Script Management",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Every payment page script loaded in the consumer's browser is authorized, its integrity is assured, and it is listed in an inventory with a justification.",
+      "objectives": [
+        "Examine the script inventory, authorization and integrity method."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.4.3)."
+    },
+    {
+      "control_id": "6.5.1",
+      "title": "Change Control Procedures",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Production changes follow procedures with reason, security impact, approval, testing, checks of bespoke software against Requirement 6.2.4, and a way to back out.",
+      "objectives": [
+        "Trace sampled changes to records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.5.1)."
+    },
+    {
+      "control_id": "6.5.2",
+      "title": "Compliance after Significant Change",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "After a significant change, applicable PCI DSS requirements are confirmed in place and documentation is updated.",
+      "objectives": [
+        "Examine significant change records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.5.2)."
+    },
+    {
+      "control_id": "6.5.3",
+      "title": "Separation of Pre-Production and Production",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Pre-production environments are separated from production, and the separation is enforced with access controls.",
+      "objectives": [
+        "Examine network and access settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.5.3)."
+    },
+    {
+      "control_id": "6.5.4",
+      "title": "Separation of Roles between Environments",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Roles and functions are separated between production and pre-production so that only reviewed and approved changes are deployed.",
+      "objectives": [
+        "Observe processes and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.5.4)."
+    },
+    {
+      "control_id": "6.5.5",
+      "title": "Live PANs Not Used in Pre-Production",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Live PANs are not used in pre-production environments, unless those environments are in the CDE and fully protected.",
+      "objectives": [
+        "Examine test data."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.5.5)."
+    },
+    {
+      "control_id": "6.5.6",
+      "title": "Removal of Test Data and Accounts",
+      "control_family": "Req 6 — Secure Systems and Software",
+      "requirement": "Test data and test accounts are removed before a system goes into production.",
+      "objectives": [
+        "Examine data and accounts in sampled systems."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require secure development, timely patching and web application protection (PCI DSS 6.5.6)."
+    },
+    {
+      "control_id": "7.1.1",
+      "title": "Access Control Policies and Procedures",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "Requirement 7 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.1.1)."
+    },
+    {
+      "control_id": "7.1.2",
+      "title": "Access Control Roles and Responsibilities",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "Roles and responsibilities for Requirement 7 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.1.2)."
+    },
+    {
+      "control_id": "7.2.1",
+      "title": "Access Control Model",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "An access control model grants access by business need, job classification and function, with least privilege.",
+      "objectives": [
+        "Examine the model."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.2.1)."
+    },
+    {
+      "control_id": "7.2.2",
+      "title": "Access Assigned by Job Function",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "Access is assigned by job classification and function and by least privilege.",
+      "objectives": [
+        "Compare sampled access with job needs."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.2.2)."
+    },
+    {
+      "control_id": "7.2.3",
+      "title": "Approval of Required Privileges",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "Authorized staff approve required privileges.",
+      "objectives": [
+        "Examine approval records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.2.3)."
+    },
+    {
+      "control_id": "7.2.4",
+      "title": "Semiannual Access Reviews",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "All user accounts and privileges, including third-party accounts, are reviewed at least every six months, corrected where needed, and acknowledged by management.",
+      "objectives": [
+        "Examine the last two access reviews."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.2.4)."
+    },
+    {
+      "control_id": "7.2.5",
+      "title": "Application and System Account Privileges",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "Application and system accounts have least privilege, limited to the systems that need them.",
+      "objectives": [
+        "Examine sampled account privileges."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.2.5)."
+    },
+    {
+      "control_id": "7.2.5.1",
+      "title": "Review of Application and System Accounts",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "Application and system account access is reviewed periodically at a frequency set by targeted risk analysis, and corrected where needed.",
+      "objectives": [
+        "Examine reviews and the risk analysis."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.2.5.1)."
+    },
+    {
+      "control_id": "7.2.6",
+      "title": "Access to Cardholder Data Repositories",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "User access to query repositories of stored cardholder data is through applications or programmatic methods by role, and only responsible administrators have direct access.",
+      "objectives": [
+        "Examine database access settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.2.6)."
+    },
+    {
+      "control_id": "7.3.1",
+      "title": "Access Control Systems in Place",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "An access control system restricts access by need to know and covers all system components.",
+      "objectives": [
+        "Examine system settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.3.1)."
+    },
+    {
+      "control_id": "7.3.2",
+      "title": "Access Control System Enforces Permissions",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "The access control system enforces permissions assigned by job classification and function.",
+      "objectives": [
+        "Examine system settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.3.2)."
+    },
+    {
+      "control_id": "7.3.3",
+      "title": "Default Deny",
+      "control_family": "Req 7 — Restrict Access by Need to Know",
+      "requirement": "The access control system denies all by default.",
+      "objectives": [
+        "Examine default settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require role-based, least-privilege access with semiannual reviews (PCI DSS 7.3.3)."
+    },
+    {
+      "control_id": "8.1.1",
+      "title": "Authentication Policies and Procedures",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Requirement 8 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.1.1)."
+    },
+    {
+      "control_id": "8.1.2",
+      "title": "Authentication Roles and Responsibilities",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Roles and responsibilities for Requirement 8 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.1.2)."
+    },
+    {
+      "control_id": "8.2.1",
+      "title": "Unique User IDs",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "All users have a unique ID before accessing system components or cardholder data.",
+      "objectives": [
+        "Examine user accounts."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.2.1)."
+    },
+    {
+      "control_id": "8.2.2",
+      "title": "Shared and Group Accounts",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Group, shared and generic accounts are used only by exception: justified, approved, time-limited, with identity confirmed and actions attributable.",
+      "objectives": [
+        "Examine account lists and exceptions."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.2.2)."
+    },
+    {
+      "control_id": "8.2.3",
+      "title": "Service Provider Remote Access to Customers",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Service providers with remote access to customer premises use unique authentication factors for each customer.",
+      "objectives": [
+        "Examine authentication procedures."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.2.3)."
+    },
+    {
+      "control_id": "8.2.4",
+      "title": "Management of User IDs and Authentication Factors",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Adding, deleting and changing user IDs and factors is authorized and follows documented approval.",
+      "objectives": [
+        "Trace sampled account changes to approvals."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.2.4)."
+    },
+    {
+      "control_id": "8.2.5",
+      "title": "Terminated User Access",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Access for terminated users is revoked immediately.",
+      "objectives": [
+        "Compare sampled leavers with active accounts."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.2.5)."
+    },
+    {
+      "control_id": "8.2.6",
+      "title": "Inactive Accounts",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Inactive user accounts are removed or disabled within 90 days.",
+      "objectives": [
+        "Examine last logon dates."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.2.6)."
+    },
+    {
+      "control_id": "8.2.7",
+      "title": "Third-Party Remote Access Accounts",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Third-party remote access accounts are enabled only when needed, disabled when not, and monitored for unexpected activity.",
+      "objectives": [
+        "Examine account settings and monitoring."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.2.7)."
+    },
+    {
+      "control_id": "8.2.8",
+      "title": "Session Idle Timeout",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Users must re-authenticate after more than 15 minutes idle.",
+      "objectives": [
+        "Examine timeout settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.2.8)."
+    },
+    {
+      "control_id": "8.3.1",
+      "title": "Authentication Factors",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "All user access is authenticated with at least one factor: something known, held or inherent.",
+      "objectives": [
+        "Examine authentication methods."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.1)."
+    },
+    {
+      "control_id": "8.3.2",
+      "title": "Encryption of Authentication Factors",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Strong cryptography makes all authentication factors unreadable in transmission and storage.",
+      "objectives": [
+        "Examine stored and transmitted credentials."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.2)."
+    },
+    {
+      "control_id": "8.3.3",
+      "title": "Identity Verification before Factor Changes",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "User identity is verified before any authentication factor is changed.",
+      "objectives": [
+        "Observe reset procedures."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.3)."
+    },
+    {
+      "control_id": "8.3.4",
+      "title": "Lockout after Invalid Attempts",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Accounts lock after at most 10 invalid attempts, for at least 30 minutes or until identity is confirmed.",
+      "objectives": [
+        "Examine lockout settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.4)."
+    },
+    {
+      "control_id": "8.3.5",
+      "title": "First-Time and Reset Passwords",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Passwords set for first use or reset are unique per user and must be changed immediately after first use.",
+      "objectives": [
+        "Observe the procedure."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.5)."
+    },
+    {
+      "control_id": "8.3.6",
+      "title": "Password Length and Complexity",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Passwords have at least 12 characters, or eight if the system cannot support 12, with both numeric and alphabetic characters.",
+      "objectives": [
+        "Examine password settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.6)."
+    },
+    {
+      "control_id": "8.3.7",
+      "title": "Password History",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "New passwords cannot match any of the last four used.",
+      "objectives": [
+        "Examine password history settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.7)."
+    },
+    {
+      "control_id": "8.3.8",
+      "title": "Authentication Guidance to Users",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Authentication policies are documented and communicated, with guidance on strong factors, protection, reuse and reporting compromise.",
+      "objectives": [
+        "Examine guidance and interview users."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.8)."
+    },
+    {
+      "control_id": "8.3.9",
+      "title": "Password Change or Dynamic Analysis",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Where passwords are the only factor, they are changed at least every 90 days, or account security posture is analyzed dynamically.",
+      "objectives": [
+        "Examine settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.9)."
+    },
+    {
+      "control_id": "8.3.10",
+      "title": "Password Guidance to Customers (Service Providers)",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Service providers that let customers use only a password give guidance on changing it. Superseded by Requirement 8.3.10.1 on 31 March 2025.",
+      "objectives": [
+        "Examine customer guidance."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.10)."
+    },
+    {
+      "control_id": "8.3.10.1",
+      "title": "Customer Password Change (Service Providers)",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Service providers that let customers use only a password require change every 90 days, or analyze posture dynamically.",
+      "objectives": [
+        "Examine customer account settings."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.10.1)."
+    },
+    {
+      "control_id": "8.3.11",
+      "title": "Assignment of Physical or Logical Factors",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Tokens, smart cards and certificates are assigned to one user, not shared, with controls so that only that user can use them.",
+      "objectives": [
+        "Examine assignment and controls."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.3.11)."
+    },
+    {
+      "control_id": "8.4.1",
+      "title": "MFA for Administrative CDE Access",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "MFA is implemented for all non-console administrative access to the CDE.",
+      "objectives": [
+        "Observe an administrator logging in."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.4.1)."
+    },
+    {
+      "control_id": "8.4.2",
+      "title": "MFA for All Non-Console CDE Access",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "MFA is implemented for all non-console access to the CDE, except user accounts authenticated only with phishing-resistant factors.",
+      "objectives": [
+        "Observe users logging in."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.4.2)."
+    },
+    {
+      "control_id": "8.4.3",
+      "title": "MFA for Remote Access",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "MFA is implemented for all remote access from outside the entity's network that could reach or affect the CDE.",
+      "objectives": [
+        "Observe remote access logons."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.4.3)."
+    },
+    {
+      "control_id": "8.5.1",
+      "title": "MFA System Configuration",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "MFA systems resist replay, cannot be bypassed without documented and time-limited exception, use at least two factor types, and require all factors to succeed.",
+      "objectives": [
+        "Examine MFA system settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.5.1)."
+    },
+    {
+      "control_id": "8.6.1",
+      "title": "Interactive Use of System Accounts",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Interactive logon with system or application accounts is prevented unless exceptional, justified, approved, time-limited and attributable.",
+      "objectives": [
+        "Examine accounts that allow interactive logon."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.6.1)."
+    },
+    {
+      "control_id": "8.6.2",
+      "title": "No Hard-Coded Credentials",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Passwords for interactive application and system accounts are not hard-coded in scripts, configuration files or source code.",
+      "objectives": [
+        "Examine scripts, files and code."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.6.2)."
+    },
+    {
+      "control_id": "8.6.3",
+      "title": "Protection of System Account Passwords",
+      "control_family": "Req 8 — Identify Users and Authenticate Access",
+      "requirement": "Application and system account passwords are changed periodically and on suspected compromise, with frequency and complexity set by targeted risk analysis.",
+      "objectives": [
+        "Examine the risk analysis and settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require unique IDs and MFA for all access to the cardholder data environment (PCI DSS 8.6.3)."
+    },
+    {
+      "control_id": "9.1.1",
+      "title": "Physical Security Policies and Procedures",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Requirement 9 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.1.1)."
+    },
+    {
+      "control_id": "9.1.2",
+      "title": "Physical Security Roles and Responsibilities",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Roles and responsibilities for Requirement 9 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.1.2)."
+    },
+    {
+      "control_id": "9.2.1",
+      "title": "Facility Entry Controls",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Suitable facility entry controls restrict physical access to CDE systems.",
+      "objectives": [
+        "Observe entry controls."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.2.1)."
+    },
+    {
+      "control_id": "9.2.1.1",
+      "title": "Monitoring of Sensitive Areas",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Entry to and exit from sensitive areas in the CDE is monitored with cameras or access controls, protected from tampering, reviewed, and kept for at least three months.",
+      "objectives": [
+        "Examine monitoring and retained data."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.2.1.1)."
+    },
+    {
+      "control_id": "9.2.2",
+      "title": "Publicly Accessible Network Jacks",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Physical or logical controls restrict use of publicly accessible network jacks.",
+      "objectives": [
+        "Observe public areas."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.2.2)."
+    },
+    {
+      "control_id": "9.2.3",
+      "title": "Physical Access to Network Equipment",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Physical access to wireless access points, gateways, networking hardware and lines is restricted.",
+      "objectives": [
+        "Observe equipment locations."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.2.3)."
+    },
+    {
+      "control_id": "9.2.4",
+      "title": "Console Locking",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Consoles in sensitive areas are locked when not in use.",
+      "objectives": [
+        "Observe consoles."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.2.4)."
+    },
+    {
+      "control_id": "9.3.1",
+      "title": "Personnel Physical Access Procedures",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Procedures authorize and manage staff access to the CDE, including identification, changes, revocation and control of the badge process.",
+      "objectives": [
+        "Examine procedures and observe badges."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.3.1)."
+    },
+    {
+      "control_id": "9.3.1.1",
+      "title": "Access to Sensitive Areas by Staff",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Staff access to sensitive areas is authorized by job function, revoked immediately on termination, and all keys and cards are returned or disabled.",
+      "objectives": [
+        "Compare access lists with staff records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.3.1.1)."
+    },
+    {
+      "control_id": "9.3.2",
+      "title": "Visitor Access Procedures",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Visitors are authorized before entry, escorted, clearly identified, and distinguishable from staff.",
+      "objectives": [
+        "Observe visitor handling."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.3.2)."
+    },
+    {
+      "control_id": "9.3.3",
+      "title": "Visitor Badge Return",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Visitor badges are surrendered or deactivated before departure or at expiry.",
+      "objectives": [
+        "Observe departing visitors."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.3.3)."
+    },
+    {
+      "control_id": "9.3.4",
+      "title": "Visitor Logs",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "A visitor log records name, organization, date, time and authorizing staff member, and is kept for at least three months.",
+      "objectives": [
+        "Examine the visitor log."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.3.4)."
+    },
+    {
+      "control_id": "9.4.1",
+      "title": "Physical Security of Media",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "All media with cardholder data is physically secured.",
+      "objectives": [
+        "Examine media storage."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.1)."
+    },
+    {
+      "control_id": "9.4.1.1",
+      "title": "Offline Backup Security",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Offline backups with cardholder data are stored in a secure location.",
+      "objectives": [
+        "Examine storage arrangements."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.1.1)."
+    },
+    {
+      "control_id": "9.4.1.2",
+      "title": "Offline Backup Location Review",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "The security of offline backup locations is reviewed at least every 12 months.",
+      "objectives": [
+        "Examine review records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.1.2)."
+    },
+    {
+      "control_id": "9.4.2",
+      "title": "Media Classification",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Media with cardholder data is classified by data sensitivity.",
+      "objectives": [
+        "Examine classification."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.2)."
+    },
+    {
+      "control_id": "9.4.3",
+      "title": "Media Sent Outside the Facility",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Media sent outside is logged, sent by secured courier or another trackable method, and tracked.",
+      "objectives": [
+        "Examine tracking logs."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.3)."
+    },
+    {
+      "control_id": "9.4.4",
+      "title": "Management Approval of Media Movement",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Management approves all media with cardholder data moved outside the facility.",
+      "objectives": [
+        "Examine approvals."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.4)."
+    },
+    {
+      "control_id": "9.4.5",
+      "title": "Electronic Media Inventory",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Inventory logs of all electronic media with cardholder data are maintained.",
+      "objectives": [
+        "Examine inventory logs."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.5)."
+    },
+    {
+      "control_id": "9.4.5.1",
+      "title": "Annual Media Inventory",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Media inventories are carried out at least every 12 months.",
+      "objectives": [
+        "Examine the last inventory."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.5.1)."
+    },
+    {
+      "control_id": "9.4.6",
+      "title": "Destruction of Hard-Copy Materials",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Hard-copy cardholder data is destroyed when no longer needed so that it cannot be reconstructed, and kept in secure containers until then.",
+      "objectives": [
+        "Observe destruction and storage containers."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.6)."
+    },
+    {
+      "control_id": "9.4.7",
+      "title": "Destruction of Electronic Media",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Electronic media with cardholder data is destroyed, or the data made unrecoverable, when no longer needed.",
+      "objectives": [
+        "Examine destruction records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.4.7)."
+    },
+    {
+      "control_id": "9.5.1",
+      "title": "Protection of Point-of-Interaction Devices",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Point-of-interaction (POI) devices are protected from tampering and substitution through a device list, periodic inspection and staff training.",
+      "objectives": [
+        "Examine policies and procedures."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.5.1)."
+    },
+    {
+      "control_id": "9.5.1.1",
+      "title": "POI Device List",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "The POI device list is current and includes make and model, location, and serial number or other unique identifier.",
+      "objectives": [
+        "Compare the list with sampled devices."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.5.1.1)."
+    },
+    {
+      "control_id": "9.5.1.2",
+      "title": "POI Device Inspection",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "POI device surfaces are inspected periodically for tampering and substitution.",
+      "objectives": [
+        "Observe inspections."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.5.1.2)."
+    },
+    {
+      "control_id": "9.5.1.2.1",
+      "title": "POI Inspection Frequency by Targeted Risk Analysis",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "The frequency and type of POI inspections are set by a targeted risk analysis.",
+      "objectives": [
+        "Examine the targeted risk analysis."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.5.1.2.1)."
+    },
+    {
+      "control_id": "9.5.1.3",
+      "title": "POI Staff Training",
+      "control_family": "Req 9 — Restrict Physical Access",
+      "requirement": "Staff in POI environments are trained to verify repair staff, check before replacing devices, and report suspicious behavior and tampering.",
+      "objectives": [
+        "Examine training and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled physical access to cardholder data and devices (PCI DSS 9.5.1.3)."
+    },
+    {
+      "control_id": "10.1.1",
+      "title": "Logging Policies and Procedures",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Requirement 10 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.1.1)."
+    },
+    {
+      "control_id": "10.1.2",
+      "title": "Logging Roles and Responsibilities",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Roles and responsibilities for Requirement 10 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.1.2)."
+    },
+    {
+      "control_id": "10.2.1",
+      "title": "Audit Logs Enabled",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Audit logs are enabled and active for all system components and cardholder data.",
+      "objectives": [
+        "Examine log settings on sampled systems."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.2.1)."
+    },
+    {
+      "control_id": "10.2.1.1",
+      "title": "Log User Access to Cardholder Data",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Logs capture all individual user access to cardholder data.",
+      "objectives": [
+        "Examine log entries."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.2.1.1)."
+    },
+    {
+      "control_id": "10.2.1.2",
+      "title": "Log Administrative Actions",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Logs capture all actions by anyone with administrative access, including interactive use of system accounts.",
+      "objectives": [
+        "Examine log entries."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.2.1.2)."
+    },
+    {
+      "control_id": "10.2.1.3",
+      "title": "Log Access to Audit Logs",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Logs capture all access to audit logs.",
+      "objectives": [
+        "Examine log entries."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.2.1.3)."
+    },
+    {
+      "control_id": "10.2.1.4",
+      "title": "Log Invalid Access Attempts",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Logs capture all invalid logical access attempts.",
+      "objectives": [
+        "Examine log entries."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.2.1.4)."
+    },
+    {
+      "control_id": "10.2.1.5",
+      "title": "Log Credential Changes",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Logs capture all changes to identification and authentication credentials, including new accounts and privilege changes.",
+      "objectives": [
+        "Examine log entries."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.2.1.5)."
+    },
+    {
+      "control_id": "10.2.1.6",
+      "title": "Log Changes to Logging",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Logs capture starting, stopping and pausing of audit logs.",
+      "objectives": [
+        "Examine log entries."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.2.1.6)."
+    },
+    {
+      "control_id": "10.2.1.7",
+      "title": "Log System-Level Object Changes",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Logs capture creation and deletion of system-level objects.",
+      "objectives": [
+        "Examine log entries."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.2.1.7)."
+    },
+    {
+      "control_id": "10.2.2",
+      "title": "Audit Log Details",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Each logged event records user, event type, date and time, success or failure, origin, and affected data, component, resource or service.",
+      "objectives": [
+        "Examine sampled log entries."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.2.2)."
+    },
+    {
+      "control_id": "10.3.1",
+      "title": "Read Access to Audit Logs",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Read access to audit logs is limited to those with a job need.",
+      "objectives": [
+        "Examine log access."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.3.1)."
+    },
+    {
+      "control_id": "10.3.2",
+      "title": "Protection of Logs from Modification",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Audit logs are protected from modification by individuals.",
+      "objectives": [
+        "Examine log permissions."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.3.2)."
+    },
+    {
+      "control_id": "10.3.3",
+      "title": "Prompt Central Backup of Logs",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Logs, including those of external-facing technologies, are promptly backed up to a secure central server or other media that is hard to modify.",
+      "objectives": [
+        "Examine backup settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.3.3)."
+    },
+    {
+      "control_id": "10.3.4",
+      "title": "Integrity Monitoring of Logs",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "File integrity monitoring or change detection is used on audit logs so that existing data cannot change without an alert.",
+      "objectives": [
+        "Examine monitoring settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.3.4)."
+    },
+    {
+      "control_id": "10.4.1",
+      "title": "Daily Log Review",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Security events, and logs of systems that store, process or transmit data, critical components and security servers, are reviewed at least daily.",
+      "objectives": [
+        "Examine review evidence."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.4.1)."
+    },
+    {
+      "control_id": "10.4.1.1",
+      "title": "Automated Log Review",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Automated mechanisms perform audit log reviews.",
+      "objectives": [
+        "Examine the review mechanism."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.4.1.1)."
+    },
+    {
+      "control_id": "10.4.2",
+      "title": "Periodic Review of Other Logs",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Logs of all other system components are reviewed periodically.",
+      "objectives": [
+        "Examine review evidence."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.4.2)."
+    },
+    {
+      "control_id": "10.4.2.1",
+      "title": "Review Frequency by Targeted Risk Analysis",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "The frequency of those periodic reviews is set by a targeted risk analysis.",
+      "objectives": [
+        "Examine the targeted risk analysis."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.4.2.1)."
+    },
+    {
+      "control_id": "10.4.3",
+      "title": "Exceptions and Anomalies Addressed",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Exceptions and anomalies found in review are addressed.",
+      "objectives": [
+        "Examine follow-up records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.4.3)."
+    },
+    {
+      "control_id": "10.5.1",
+      "title": "Log Retention",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Audit log history is kept for at least 12 months, with the latest three months immediately available.",
+      "objectives": [
+        "Examine retention settings and available logs."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.5.1)."
+    },
+    {
+      "control_id": "10.6.1",
+      "title": "Time Synchronization Technology",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "System clocks are synchronized using time-synchronization technology that is kept current.",
+      "objectives": [
+        "Examine time settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.6.1)."
+    },
+    {
+      "control_id": "10.6.2",
+      "title": "Correct and Consistent Time",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Designated central time servers receive time from external, industry-accepted sources, and internal systems take time only from them.",
+      "objectives": [
+        "Examine time server settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.6.2)."
+    },
+    {
+      "control_id": "10.6.3",
+      "title": "Protection of Time Settings",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Access to time data is restricted, and changes to time settings on critical systems are logged, monitored and reviewed.",
+      "objectives": [
+        "Examine time settings and logs."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.6.3)."
+    },
+    {
+      "control_id": "10.7.1",
+      "title": "Critical Control Failures (Service Providers)",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Service providers promptly detect, alert on and address failures of critical security control systems. Superseded by Requirement 10.7.2 on 31 March 2025.",
+      "objectives": [
+        "Examine detection and alerting."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.7.1)."
+    },
+    {
+      "control_id": "10.7.2",
+      "title": "Critical Control Failures (All Entities)",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "All entities promptly detect, alert on and address failures of critical security control systems, including log review and automated security testing tools.",
+      "objectives": [
+        "Examine detection and alerting."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.7.2)."
+    },
+    {
+      "control_id": "10.7.3",
+      "title": "Response to Critical Control Failures",
+      "control_family": "Req 10 — Log and Monitor All Access",
+      "requirement": "Failures are responded to promptly by restoring functions, documenting duration, cause and remediation, addressing security issues, preventing recurrence, and resuming monitoring.",
+      "objectives": [
+        "Examine failure records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require 12-month log retention and automated log review (PCI DSS 10.7.3)."
+    },
+    {
+      "control_id": "11.1.1",
+      "title": "Security Testing Policies and Procedures",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Requirement 11 policies and procedures are documented, current, in use and known to those affected.",
+      "objectives": [
+        "Examine documentation and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.1.1)."
+    },
+    {
+      "control_id": "11.1.2",
+      "title": "Security Testing Roles and Responsibilities",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Roles and responsibilities for Requirement 11 are documented, assigned and understood.",
+      "objectives": [
+        "Examine role documents and interview responsible staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.1.2)."
+    },
+    {
+      "control_id": "11.2.1",
+      "title": "Wireless Access Point Detection",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Authorized and unauthorized wireless access points are detected and identified at least every three months, with alerts if monitoring is automated.",
+      "objectives": [
+        "Examine detection results."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.2.1)."
+    },
+    {
+      "control_id": "11.2.2",
+      "title": "Authorized Wireless Inventory",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "An inventory of authorized wireless access points with business justification is maintained.",
+      "objectives": [
+        "Examine the inventory."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.2.2)."
+    },
+    {
+      "control_id": "11.3.1",
+      "title": "Internal Vulnerability Scans",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Internal scans run at least every three months. High-risk and critical vulnerabilities are resolved, rescans confirm this, tools are current, and testers are qualified and independent.",
+      "objectives": [
+        "Examine the last four quarterly scan reports.",
+        "Verify that rescans show resolution."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.3.1)."
+    },
+    {
+      "control_id": "11.3.1.1",
+      "title": "Other Vulnerabilities Managed",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Vulnerabilities not ranked high-risk or critical are addressed according to a targeted risk analysis, with rescans as needed.",
+      "objectives": [
+        "Examine the risk analysis and scan results."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.3.1.1)."
+    },
+    {
+      "control_id": "11.3.1.2",
+      "title": "Authenticated Internal Scans",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Internal scans are authenticated with sufficient privileges where systems accept credentials. Systems that cannot be scanned this way are documented.",
+      "objectives": [
+        "Examine scan settings."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.3.1.2)."
+    },
+    {
+      "control_id": "11.3.1.3",
+      "title": "Internal Scans after Significant Change",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Internal scans run after significant changes, and high-risk and critical vulnerabilities are resolved.",
+      "objectives": [
+        "Examine scans after changes."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.3.1.3)."
+    },
+    {
+      "control_id": "11.3.2",
+      "title": "External ASV Scans",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "External scans run at least every three months by a PCI SSC Approved Scanning Vendor (ASV), vulnerabilities are resolved, and rescans confirm a pass.",
+      "objectives": [
+        "Examine the last four passing ASV reports."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.3.2)."
+    },
+    {
+      "control_id": "11.3.2.1",
+      "title": "External Scans after Significant Change",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "External scans run after significant changes, vulnerabilities scored 4.0 or higher are resolved, and rescans are performed.",
+      "objectives": [
+        "Examine scans after changes."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.3.2.1)."
+    },
+    {
+      "control_id": "11.4.1",
+      "title": "Penetration Testing Methodology",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "A documented methodology uses industry-accepted approaches, covers the whole CDE perimeter and critical systems, inside and outside, application and network layers, segmentation and threat review, and keeps results for at least 12 months.",
+      "objectives": [
+        "Examine the methodology."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.4.1)."
+    },
+    {
+      "control_id": "11.4.2",
+      "title": "Internal Penetration Testing",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Internal penetration tests are performed at least every 12 months and after significant change by a qualified, independent tester.",
+      "objectives": [
+        "Examine the latest report."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.4.2)."
+    },
+    {
+      "control_id": "11.4.3",
+      "title": "External Penetration Testing",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "External penetration tests are performed at least every 12 months and after significant change by a qualified, independent tester.",
+      "objectives": [
+        "Examine the latest report."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 45,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual pen-test executive summary and 30-day Critical/High remediation SLA."
+    },
+    {
+      "control_id": "11.4.4",
+      "title": "Correction of Penetration Test Findings",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Exploitable vulnerabilities found in testing are corrected according to risk, and testing is repeated to verify.",
+      "objectives": [
+        "Examine retest results."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.4.4)."
+    },
+    {
+      "control_id": "11.4.5",
+      "title": "Segmentation Testing",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Where segmentation isolates the CDE, it is tested at least every 12 months and after changes, covering all methods, by a qualified, independent tester.",
+      "objectives": [
+        "Examine segmentation test results."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.4.5)."
+    },
+    {
+      "control_id": "11.4.6",
+      "title": "Segmentation Testing (Service Providers)",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Service providers test segmentation at least every six months and after changes.",
+      "objectives": [
+        "Examine the last two segmentation test results."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.4.6)."
+    },
+    {
+      "control_id": "11.4.7",
+      "title": "Support for Customer Penetration Testing (Multi-Tenant Providers)",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Multi-tenant service providers support their customers' external penetration testing.",
+      "objectives": [
+        "Examine evidence or customer testing procedures."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.4.7)."
+    },
+    {
+      "control_id": "11.5.1",
+      "title": "Intrusion Detection and Prevention",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Intrusion detection or prevention monitors traffic at the perimeter and critical points of the CDE, alerts staff, and is kept current.",
+      "objectives": [
+        "Examine system settings and alerts."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.5.1)."
+    },
+    {
+      "control_id": "11.5.1.1",
+      "title": "Covert Malware Channel Detection (Service Providers)",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "Service providers detect, alert on or prevent, and address covert malware communication channels.",
+      "objectives": [
+        "Examine detection settings and incident procedures."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.5.1.1)."
+    },
+    {
+      "control_id": "11.5.2",
+      "title": "Change Detection Mechanism",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "A change detection mechanism alerts staff to unauthorized change of critical files and compares them at least weekly.",
+      "objectives": [
+        "Examine settings and monitored files."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.5.2)."
+    },
+    {
+      "control_id": "11.6.1",
+      "title": "Payment Page Tamper Detection",
+      "control_family": "Req 11 — Test Security Regularly",
+      "requirement": "A mechanism detects and alerts on unauthorized change to security-impacting HTTP headers and scripts of payment pages as received by the consumer's browser, at least weekly or as set by targeted risk analysis.",
+      "objectives": [
+        "Examine settings, monitored pages and results."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require annual penetration tests and quarterly ASV scans with results shared (PCI DSS 11.6.1)."
+    },
+    {
+      "control_id": "12.1.1",
+      "title": "Information Security Policy",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "An overall information security policy is set, published, maintained and shared with staff, vendors and business partners.",
+      "objectives": [
+        "Examine the policy and its distribution."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.1.1)."
+    },
+    {
+      "control_id": "12.1.2",
+      "title": "Security Policy Review",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "The policy is reviewed at least every 12 months and updated as needed.",
+      "objectives": [
+        "Examine review records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.1.2)."
+    },
+    {
+      "control_id": "12.1.3",
+      "title": "Security Roles and Responsibilities",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "The policy defines security roles for all staff, who acknowledge their responsibilities.",
+      "objectives": [
+        "Examine acknowledgments."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.1.3)."
+    },
+    {
+      "control_id": "12.1.4",
+      "title": "Executive Responsibility for Security",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Responsibility for information security is formally assigned to a chief information security officer or another knowledgeable executive.",
+      "objectives": [
+        "Examine the assignment."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.1.4)."
+    },
+    {
+      "control_id": "12.2.1",
+      "title": "Acceptable Use Policies",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Acceptable use policies for end-user technologies require explicit approval, define acceptable uses, and list approved products.",
+      "objectives": [
+        "Examine the policies."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.2.1)."
+    },
+    {
+      "control_id": "12.3.1",
+      "title": "Targeted Risk Analysis for Flexible Frequencies",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Each requirement that calls for a targeted risk analysis has one that identifies assets, threats, likelihood and impact factors, justifies the frequency, and is reviewed every 12 months.",
+      "objectives": [
+        "Examine the analyses."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.3.1)."
+    },
+    {
+      "control_id": "12.3.2",
+      "title": "Targeted Risk Analysis for Customized Approach",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Each requirement met by the customized approach has a targeted risk analysis with evidence, senior management approval, and an annual update.",
+      "objectives": [
+        "Examine the analyses and approvals."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.3.2)."
+    },
+    {
+      "control_id": "12.3.3",
+      "title": "Cryptographic Cipher Suite Review",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Cipher suites and protocols in use are documented and reviewed at least every 12 months, with monitoring of their viability and a plan for change.",
+      "objectives": [
+        "Examine the inventory and review."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.3.3)."
+    },
+    {
+      "control_id": "12.3.4",
+      "title": "Hardware and Software Technology Review",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Hardware and software are reviewed at least every 12 months for vendor support and continued compliance, with a plan for outdated technology.",
+      "objectives": [
+        "Examine the review and plan."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.3.4)."
+    },
+    {
+      "control_id": "12.4.1",
+      "title": "PCI DSS Program Responsibility (Service Providers)",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Executive management of service providers assigns responsibility for protecting data and for a PCI DSS compliance program with a charter and reporting.",
+      "objectives": [
+        "Examine the charter."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.4.1)."
+    },
+    {
+      "control_id": "12.4.2",
+      "title": "Quarterly Operational Reviews (Service Providers)",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Service providers review at least every three months, by independent staff, that staff follow security procedures.",
+      "objectives": [
+        "Examine quarterly reviews."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.4.2)."
+    },
+    {
+      "control_id": "12.4.2.1",
+      "title": "Documentation of Quarterly Reviews (Service Providers)",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Quarterly reviews are documented with results, remediation and sign-off.",
+      "objectives": [
+        "Examine review documents."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.4.2.1)."
+    },
+    {
+      "control_id": "12.5.1",
+      "title": "Inventory of In-Scope Components",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "An inventory of in-scope system components, with function, is maintained.",
+      "objectives": [
+        "Examine the inventory."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.5.1)."
+    },
+    {
+      "control_id": "12.5.2",
+      "title": "Annual Scope Confirmation",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "PCI DSS scope is documented and confirmed at least every 12 months and after significant change, covering data flows, locations, systems, segmentation and third-party connections.",
+      "objectives": [
+        "Examine the scope document."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.5.2)."
+    },
+    {
+      "control_id": "12.5.2.1",
+      "title": "Scope Confirmation (Service Providers)",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Service providers confirm scope at least every six months and after significant change.",
+      "objectives": [
+        "Examine the last two scope documents."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.5.2.1)."
+    },
+    {
+      "control_id": "12.5.3",
+      "title": "Impact of Organizational Change (Service Providers)",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Service providers review the impact of significant organizational changes on scope and controls, and report results to executives.",
+      "objectives": [
+        "Examine review records."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.5.3)."
+    },
+    {
+      "control_id": "12.6.1",
+      "title": "Security Awareness Program",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "A formal awareness program makes all staff aware of the security policy and their role in protecting cardholder data.",
+      "objectives": [
+        "Examine the program."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.6.1)."
+    },
+    {
+      "control_id": "12.6.2",
+      "title": "Awareness Program Review",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "The program is reviewed at least every 12 months and updated for new threats.",
+      "objectives": [
+        "Examine review records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.6.2)."
+    },
+    {
+      "control_id": "12.6.3",
+      "title": "Awareness Training",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Staff are trained on hire and at least every 12 months, through multiple methods, and acknowledge the policy each year.",
+      "objectives": [
+        "Examine training records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.6.3)."
+    },
+    {
+      "control_id": "12.6.3.1",
+      "title": "Threat Awareness Training",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Training covers threats that could affect the CDE, including phishing and social engineering.",
+      "objectives": [
+        "Examine training content."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.6.3.1)."
+    },
+    {
+      "control_id": "12.6.3.2",
+      "title": "Acceptable Use Training",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Training covers acceptable use of end-user technologies.",
+      "objectives": [
+        "Examine training content."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.6.3.2)."
+    },
+    {
+      "control_id": "12.7.1",
+      "title": "Personnel Screening",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Staff who will have access to the CDE are screened before hire, within legal limits.",
+      "objectives": [
+        "Examine screening records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.7.1)."
+    },
+    {
+      "control_id": "12.8.1",
+      "title": "List of Third-Party Service Providers",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "A list of third-party service providers (TPSPs) that share or could affect account data is maintained, with the services provided.",
+      "objectives": [
+        "Examine the TPSP list."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.8.1)."
+    },
+    {
+      "control_id": "12.8.2",
+      "title": "Written Agreements with TPSPs",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Written agreements with TPSPs acknowledge their responsibility for the security of account data.",
+      "objectives": [
+        "Examine agreements."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.8.2)."
+    },
+    {
+      "control_id": "12.8.3",
+      "title": "TPSP Due Diligence",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "A process for engaging TPSPs includes due diligence before engagement.",
+      "objectives": [
+        "Examine due diligence records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.8.3)."
+    },
+    {
+      "control_id": "12.8.4",
+      "title": "TPSP Compliance Monitoring",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "TPSPs' PCI DSS compliance status is monitored at least every 12 months.",
+      "objectives": [
+        "Examine AoCs or other evidence."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.8.4)."
+    },
+    {
+      "control_id": "12.8.5",
+      "title": "TPSP Responsibility Information",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Information is kept on which requirements are managed by each TPSP, by the entity, or shared.",
+      "objectives": [
+        "Examine responsibility matrices."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.8.5)."
+    },
+    {
+      "control_id": "12.9.1",
+      "title": "TPSP Acknowledgment to Customers",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "TPSPs give customers written acknowledgment of their responsibility for account data security.",
+      "objectives": [
+        "Examine agreement templates and signed copies."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.9.1)."
+    },
+    {
+      "control_id": "12.9.2",
+      "title": "TPSP Support for Customer Information Requests",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "TPSPs support customer requests for their PCI DSS compliance status and for which requirements each party is responsible.",
+      "objectives": [
+        "Examine procedures and sample responses."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.9.2)."
+    },
+    {
+      "control_id": "12.10.1",
+      "title": "Incident Response Plan",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "An incident response plan is ready to be activated, covering roles, contact strategies including payment brands and acquirers, containment, continuity, backup, legal reporting and critical systems.",
+      "objectives": [
+        "Examine the plan and past incident records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.10.1)."
+    },
+    {
+      "control_id": "12.10.2",
+      "title": "Incident Plan Review and Test",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "The plan is reviewed, updated and tested at least every 12 months, covering all elements of 12.10.1.",
+      "objectives": [
+        "Examine test results."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.10.2)."
+    },
+    {
+      "control_id": "12.10.3",
+      "title": "24/7 Incident Response Availability",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Designated staff are available around the clock to respond to incidents.",
+      "objectives": [
+        "Examine schedules and interview staff."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.10.3)."
+    },
+    {
+      "control_id": "12.10.4",
+      "title": "Incident Response Training",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Incident responders are trained suitably and periodically.",
+      "objectives": [
+        "Examine training records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.10.4)."
+    },
+    {
+      "control_id": "12.10.4.1",
+      "title": "Training Frequency by Targeted Risk Analysis",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "The frequency of responder training is set by a targeted risk analysis.",
+      "objectives": [
+        "Examine the targeted risk analysis."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.10.4.1)."
+    },
+    {
+      "control_id": "12.10.5",
+      "title": "Monitoring and Response to Security Alerts",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "The plan covers alerts from security monitoring systems, including intrusion detection, network controls, change detection, payment page tamper detection and rogue wireless detection.",
+      "objectives": [
+        "Examine the plan and alerts."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.10.5)."
+    },
+    {
+      "control_id": "12.10.6",
+      "title": "Incident Plan Improvement",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "The plan is modified based on lessons learned and industry developments.",
+      "objectives": [
+        "Examine plan updates."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.10.6)."
+    },
+    {
+      "control_id": "12.10.7",
+      "title": "Response to Unexpected Stored PAN",
+      "control_family": "Req 12 — Policies, Programs and Third Parties",
+      "requirement": "Procedures are in place for finding stored PAN anywhere it is not expected: decide action, identify any SAD, trace the source, and remediate leaks or gaps.",
+      "objectives": [
+        "Examine procedures and records."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require written PCI DSS responsibility and annual AoC delivery (PCI DSS 12.10.7)."
+    },
+    {
+      "control_id": "A1.1.1",
+      "title": "Logical Separation of Provider and Customer",
+      "control_family": "Appendix A1 — Multi-Tenant Service Providers",
+      "requirement": "The provider cannot access customer environments without authorization, and customers cannot access the provider's environment without authorization.",
+      "objectives": [
+        "Examine access controls."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require verified logical separation between customers of multi-tenant providers (PCI DSS A1.1.1)."
+    },
+    {
+      "control_id": "A1.1.2",
+      "title": "Customer Access Limited to Own Data",
+      "control_family": "Appendix A1 — Multi-Tenant Service Providers",
+      "requirement": "Each customer can access only its own cardholder data and CDE.",
+      "objectives": [
+        "Examine permissions for sampled customers."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require verified logical separation between customers of multi-tenant providers (PCI DSS A1.1.2)."
+    },
+    {
+      "control_id": "A1.1.3",
+      "title": "Customer Access Limited to Allocated Resources",
+      "control_family": "Appendix A1 — Multi-Tenant Service Providers",
+      "requirement": "Each customer can access only resources allocated to it.",
+      "objectives": [
+        "Examine resource permissions."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require verified logical separation between customers of multi-tenant providers (PCI DSS A1.1.3)."
+    },
+    {
+      "control_id": "A1.1.4",
+      "title": "Logical Separation Penetration Testing",
+      "control_family": "Appendix A1 — Multi-Tenant Service Providers",
+      "requirement": "The effectiveness of separation between customer environments is confirmed by penetration testing at least every six months.",
+      "objectives": [
+        "Examine the last two tests."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require verified logical separation between customers of multi-tenant providers (PCI DSS A1.1.4)."
+    },
+    {
+      "control_id": "A1.2.1",
+      "title": "Customer Audit Logs",
+      "control_family": "Appendix A1 — Multi-Tenant Service Providers",
+      "requirement": "Audit logging is available for each customer environment, active by default, limited to that customer, and consistent with Requirement 10.",
+      "objectives": [
+        "Examine log settings."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require verified logical separation between customers of multi-tenant providers (PCI DSS A1.2.1)."
+    },
+    {
+      "control_id": "A1.2.2",
+      "title": "Forensic Investigation Support",
+      "control_family": "Appendix A1 — Multi-Tenant Service Providers",
+      "requirement": "Processes support prompt forensic investigation of a customer's servers after a suspected or confirmed incident.",
+      "objectives": [
+        "Examine procedures."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require verified logical separation between customers of multi-tenant providers (PCI DSS A1.2.2)."
+    },
+    {
+      "control_id": "A1.2.3",
+      "title": "Customer Reporting of Incidents and Vulnerabilities",
+      "control_family": "Appendix A1 — Multi-Tenant Service Providers",
+      "requirement": "Customers can securely report security incidents and vulnerabilities, which the provider addresses and remediates.",
+      "objectives": [
+        "Examine the reporting mechanism."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require verified logical separation between customers of multi-tenant providers (PCI DSS A1.2.3)."
+    },
+    {
+      "control_id": "A2.1.1",
+      "title": "POI Terminals Using SSL or Early TLS",
+      "control_family": "Appendix A2 — SSL/Early TLS for Card-Present POS POI",
+      "requirement": "Where POI terminals use SSL or early TLS, the entity confirms they are not susceptible to known exploits.",
+      "objectives": [
+        "Examine vendor evidence."
+      ],
+      "baseline_tags": [
+        "All Entities"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require migration away from SSL and early TLS (PCI DSS A2.1.1)."
+    },
+    {
+      "control_id": "A2.1.2",
+      "title": "Risk Mitigation and Migration Plan (Service Providers)",
+      "control_family": "Appendix A2 — SSL/Early TLS for Card-Present POS POI",
+      "requirement": "Service providers with existing connection points to such terminals have a formal risk mitigation and migration plan.",
+      "objectives": [
+        "Examine the plan."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require migration away from SSL and early TLS (PCI DSS A2.1.2)."
+    },
+    {
+      "control_id": "A2.1.3",
+      "title": "Secure Service Offering (Service Providers)",
+      "control_family": "Appendix A2 — SSL/Early TLS for Card-Present POS POI",
+      "requirement": "All service providers offer a secure service.",
+      "objectives": [
+        "Examine supported protocol versions."
+      ],
+      "baseline_tags": [
+        "Service Provider"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require migration away from SSL and early TLS (PCI DSS A2.1.3)."
+    },
+    {
+      "control_id": "A3.1.1",
+      "title": "Executive Responsibility for the Compliance Program",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Executive management is responsible for data protection and a compliance program with accountability, a charter and at least annual board updates.",
+      "objectives": [
+        "Examine the charter and updates."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.1.1)."
+    },
+    {
+      "control_id": "A3.1.2",
+      "title": "Formal PCI DSS Compliance Program",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "A formal compliance program defines business-as-usual activities, annual assessment, continuous validation, and business impact analysis for strategic decisions.",
+      "objectives": [
+        "Examine the program."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.1.2)."
+    },
+    {
+      "control_id": "A3.1.3",
+      "title": "Compliance Roles and Responsibilities",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Compliance roles are defined and assigned, covering business-as-usual, annual and continuous validation, and impact analysis.",
+      "objectives": [
+        "Examine role documents."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.1.3)."
+    },
+    {
+      "control_id": "A3.1.4",
+      "title": "Compliance Training",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Staff with PCI DSS responsibilities receive training at least every 12 months.",
+      "objectives": [
+        "Examine training records."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.1.4)."
+    },
+    {
+      "control_id": "A3.2.1",
+      "title": "Quarterly Scope Confirmation",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "PCI DSS scope is documented and confirmed at least every three months and after significant change.",
+      "objectives": [
+        "Examine quarterly scope records."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.1)."
+    },
+    {
+      "control_id": "A3.2.2",
+      "title": "Scope Impact of Changes",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "The scope impact of all changes to systems or networks is determined, documented and signed off.",
+      "objectives": [
+        "Examine change records."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.2)."
+    },
+    {
+      "control_id": "A3.2.2.1",
+      "title": "Compliance Verification after Change",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "When a change completes, all relevant requirements are confirmed on new or changed systems and networks.",
+      "objectives": [
+        "Examine verification records."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.2.1)."
+    },
+    {
+      "control_id": "A3.2.3",
+      "title": "Organizational Structure Changes",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Changes to organizational structure trigger a formal internal review of scope and control impact.",
+      "objectives": [
+        "Examine review records."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.3)."
+    },
+    {
+      "control_id": "A3.2.4",
+      "title": "Semiannual Segmentation Testing",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Segmentation controls are penetration tested at least every six months and after changes.",
+      "objectives": [
+        "Examine the last two tests."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.4)."
+    },
+    {
+      "control_id": "A3.2.5",
+      "title": "Data Discovery Methodology",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "A data discovery method confirms scope and finds cleartext PAN at least every three months and after significant change, inside and outside the CDE.",
+      "objectives": [
+        "Examine discovery results."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.5)."
+    },
+    {
+      "control_id": "A3.2.5.1",
+      "title": "Effectiveness of Data Discovery",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "The effectiveness of data discovery methods is confirmed at least every 12 months.",
+      "objectives": [
+        "Examine effectiveness tests."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.5.1)."
+    },
+    {
+      "control_id": "A3.2.5.2",
+      "title": "Response to Cleartext PAN outside the CDE",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Response procedures are initiated when cleartext PAN is found outside the CDE.",
+      "objectives": [
+        "Examine response records."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.5.2)."
+    },
+    {
+      "control_id": "A3.2.6",
+      "title": "Prevention of PAN Leaving the CDE",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Mechanisms detect and prevent cleartext PAN from leaving the CDE by unauthorized channels, and generate logs and alerts.",
+      "objectives": [
+        "Examine mechanism settings."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.6)."
+    },
+    {
+      "control_id": "A3.2.6.1",
+      "title": "Response to PAN Removal Attempts",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Response procedures are initiated when attempts to remove cleartext PAN are detected.",
+      "objectives": [
+        "Examine response records."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.2.6.1)."
+    },
+    {
+      "control_id": "A3.3.1",
+      "title": "Detection of Critical Control Failures",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Failures of critical security control systems are promptly detected, alerted and addressed.",
+      "objectives": [
+        "Examine detection and alerts."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.3.1)."
+    },
+    {
+      "control_id": "A3.3.1.1",
+      "title": "Response to Critical Control Failures",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Failures of critical security control systems are responded to promptly, with restoration, documentation, remediation and resumed monitoring.",
+      "objectives": [
+        "Examine response records."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.3.1.1)."
+    },
+    {
+      "control_id": "A3.3.2",
+      "title": "Annual Technology Review",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Hardware and software are reviewed at least every 12 months to confirm that they still meet PCI DSS needs, with a remediation plan.",
+      "objectives": [
+        "Examine the review."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.3.2)."
+    },
+    {
+      "control_id": "A3.3.3",
+      "title": "Quarterly Business-as-Usual Reviews",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "Reviews at least every three months verify that business-as-usual activities are performed, with evidence and sign-off.",
+      "objectives": [
+        "Examine quarterly reviews."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.3.3)."
+    },
+    {
+      "control_id": "A3.4.1",
+      "title": "Semiannual User Account Review",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "User accounts and access to in-scope systems are reviewed at least every six months and authorized.",
+      "objectives": [
+        "Examine the last two reviews."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.4.1)."
+    },
+    {
+      "control_id": "A3.5.1",
+      "title": "Attack Pattern Detection",
+      "control_family": "Appendix A3 — Designated Entities Supplemental Validation",
+      "requirement": "A method promptly identifies attack patterns and undesirable behavior across systems, alerts staff, and supports response.",
+      "objectives": [
+        "Examine the method and sample alerts."
+      ],
+      "baseline_tags": [
+        "Designated Entity"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require supplemental validation evidence where the vendor is a designated entity (PCI DSS A3.5.1)."
+    }
+  ]
+}

@@ -1,0 +1,1471 @@
+{
+  "standard_id": "SOC2",
+  "name": "SOC 2 Trust Services Criteria",
+  "version": "2017 (2022 Points of Focus)",
+  "category": "Security & Assurance",
+  "source": "AICPA TSP Section 100 criteria numbering. Requirement text and objectives are original summaries written for this platform, not the publisher's text; consult the licensed publication for authoritative wording.",
+  "controls": [
+    {
+      "control_id": "CC1.1",
+      "title": "Integrity and Ethical Values",
+      "control_family": "Control Environment (CC1)",
+      "requirement": "The entity shows commitment to integrity and ethical values.",
+      "objectives": [
+        "Leadership sets the tone through its actions and directives.",
+        "Standards of conduct are defined and understood, including by contractors and vendor staff.",
+        "Adherence to the standards is evaluated.",
+        "Deviations are identified and corrected promptly."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual delivery of a current SOC 2 Type II report whose scope covers the control environment (CC1.1)."
+    },
+    {
+      "control_id": "CC1.2",
+      "title": "Board Independence and Oversight",
+      "control_family": "Control Environment (CC1)",
+      "requirement": "The board is independent of management and oversees how internal control is designed and performs.",
+      "objectives": [
+        "The board's oversight responsibilities are defined.",
+        "Members have relevant expertise, supplemented where needed.",
+        "Enough members are independent of management."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual delivery of a current SOC 2 Type II report whose scope covers the control environment (CC1.2)."
+    },
+    {
+      "control_id": "CC1.3",
+      "title": "Structures, Reporting Lines and Authority",
+      "control_family": "Control Environment (CC1)",
+      "requirement": "Management, with board oversight, establishes structures, reporting lines, and suitable authority and responsibility to meet objectives.",
+      "objectives": [
+        "All organizational structures and outsourced providers are considered.",
+        "Reporting lines are established.",
+        "Authorities and responsibilities are defined, assigned and limited.",
+        "Security, availability, processing integrity, confidentiality and privacy duties are assigned.",
+        "Interactions with external parties are considered."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual delivery of a current SOC 2 Type II report whose scope covers the control environment (CC1.3)."
+    },
+    {
+      "control_id": "CC1.4",
+      "title": "Commitment to Competence",
+      "control_family": "Control Environment (CC1)",
+      "requirement": "The entity attracts, develops and retains competent people in line with its objectives.",
+      "objectives": [
+        "Policies set competence expectations.",
+        "Competence is evaluated and shortfalls addressed, including at outsourced providers.",
+        "Backgrounds and technical competency are checked before engagement.",
+        "Training keeps skills current.",
+        "Succession is planned for key roles."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual delivery of a current SOC 2 Type II report whose scope covers the control environment (CC1.4)."
+    },
+    {
+      "control_id": "CC1.5",
+      "title": "Accountability for Internal Control",
+      "control_family": "Control Environment (CC1)",
+      "requirement": "The entity holds individuals accountable for their internal control responsibilities.",
+      "objectives": [
+        "Accountability is enforced through structures and authority.",
+        "Performance measures, incentives and rewards are set and kept relevant.",
+        "Excessive pressure is considered and adjusted.",
+        "Performance is evaluated and discipline applied where needed."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual delivery of a current SOC 2 Type II report whose scope covers the control environment (CC1.5)."
+    },
+    {
+      "control_id": "CC2.1",
+      "title": "Quality Information for Internal Control",
+      "control_family": "Communication and Information (CC2)",
+      "requirement": "The entity obtains or produces relevant, quality information to support internal control.",
+      "objectives": [
+        "Information needs are identified.",
+        "Internal and external data sources are captured and processed into relevant information.",
+        "Information stays complete, accurate, current, protected and verifiable.",
+        "Data flows are documented, and assets are inventoried, classified and located."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require prompt communication of security commitments, system changes and incidents, consistent with SOC 2 CC2.1."
+    },
+    {
+      "control_id": "CC2.2",
+      "title": "Internal Communication",
+      "control_family": "Communication and Information (CC2)",
+      "requirement": "The entity communicates internally the information, objectives and responsibilities needed for internal control.",
+      "objectives": [
+        "Staff understand their control responsibilities.",
+        "The board and management communicate.",
+        "Separate channels such as a whistleblower line exist.",
+        "Methods for reporting failures, incidents and concerns are communicated.",
+        "System objectives, boundaries and changes are communicated to internal users.",
+        "Security and privacy awareness is maintained."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require prompt communication of security commitments, system changes and incidents, consistent with SOC 2 CC2.2."
+    },
+    {
+      "control_id": "CC2.3",
+      "title": "External Communication",
+      "control_family": "Communication and Information (CC2)",
+      "requirement": "The entity communicates with external parties about matters that affect internal control.",
+      "objectives": [
+        "Relevant information reaches customers, vendors, regulators and others.",
+        "Inbound communication channels are open, including separate confidential lines.",
+        "Commitments on confidentiality and privacy, and changes to them, are communicated.",
+        "System descriptions, user responsibilities and incident reporting contacts are provided to external users."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require prompt communication of security commitments, system changes and incidents, consistent with SOC 2 CC2.3."
+    },
+    {
+      "control_id": "CC3.1",
+      "title": "Clear Objectives",
+      "control_family": "Risk Assessment (CC3)",
+      "requirement": "The entity states objectives clearly enough to identify and assess the related risks.",
+      "objectives": [
+        "Operational objectives reflect management choices, risk tolerance, performance goals and resources.",
+        "Financial and nonfinancial reporting objectives follow applicable standards, precision and actual activity.",
+        "Internal reporting objectives reflect management needs.",
+        "Compliance objectives reflect laws and regulations and define tolerances."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require an annual documented risk assessment covering client services, consistent with SOC 2 CC3.1."
+    },
+    {
+      "control_id": "CC3.2",
+      "title": "Risk Identification and Analysis",
+      "control_family": "Risk Assessment (CC3)",
+      "requirement": "The entity identifies risks to its objectives across the organization and analyzes them to decide how to manage them.",
+      "objectives": [
+        "Risk identification covers all levels, and internal and external factors.",
+        "Suitable levels of management take part.",
+        "Information assets, their criticality, threats and vulnerabilities are identified.",
+        "Threats from vendors, partners, customers and others with access are analyzed.",
+        "The significance of risks is estimated and responses are chosen."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require an annual documented risk assessment covering client services, consistent with SOC 2 CC3.2."
+    },
+    {
+      "control_id": "CC3.3",
+      "title": "Fraud Risk",
+      "control_family": "Risk Assessment (CC3)",
+      "requirement": "The entity considers the potential for fraud when assessing risks.",
+      "objectives": [
+        "Different types of fraud are considered.",
+        "Incentives and pressures are assessed.",
+        "Opportunities for fraud are assessed.",
+        "Attitudes and rationalizations are assessed.",
+        "Risks arising from use of IT and access to information are assessed."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require an annual documented risk assessment covering client services, consistent with SOC 2 CC3.3."
+    },
+    {
+      "control_id": "CC3.4",
+      "title": "Significant Change",
+      "control_family": "Risk Assessment (CC3)",
+      "requirement": "The entity identifies and assesses changes that could significantly affect internal control.",
+      "objectives": [
+        "Changes in the external environment are assessed.",
+        "Changes in the business model are assessed.",
+        "Changes in leadership are assessed.",
+        "Changes in systems and technology are assessed.",
+        "Changes in vendor and partner relationships are assessed.",
+        "Changes in threats and vulnerabilities are assessed."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require an annual documented risk assessment covering client services, consistent with SOC 2 CC3.4."
+    },
+    {
+      "control_id": "CC4.1",
+      "title": "Ongoing and Separate Evaluations",
+      "control_family": "Monitoring Activities (CC4)",
+      "requirement": "The entity selects and performs ongoing or separate evaluations to confirm that internal control is present and working.",
+      "objectives": [
+        "Ongoing and separate evaluations are combined.",
+        "The rate of change is considered.",
+        "A baseline understanding is established.",
+        "Evaluators are knowledgeable and objective.",
+        "Evaluations are integrated with business processes and adjusted by risk.",
+        "Different evaluation types are used, such as penetration tests, certifications and internal audits."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require ongoing control monitoring and disclosure of material deficiencies, consistent with SOC 2 CC4.1."
+    },
+    {
+      "control_id": "CC4.2",
+      "title": "Communicating Deficiencies",
+      "control_family": "Monitoring Activities (CC4)",
+      "requirement": "The entity evaluates control deficiencies and reports them promptly to those who must correct them, including senior management and the board as suitable.",
+      "objectives": [
+        "Evaluation results are assessed.",
+        "Deficiencies are communicated to responsible parties.",
+        "Corrective actions are monitored to completion."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require ongoing control monitoring and disclosure of material deficiencies, consistent with SOC 2 CC4.2."
+    },
+    {
+      "control_id": "CC5.1",
+      "title": "Selecting Control Activities",
+      "control_family": "Control Activities (CC5)",
+      "requirement": "The entity selects and develops controls that reduce risks to acceptable levels.",
+      "objectives": [
+        "Controls respond to assessed risks.",
+        "Entity-specific factors are considered.",
+        "Relevant business processes are identified.",
+        "A mix of control types is used at suitable levels.",
+        "Incompatible duties are segregated."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require documented policies and segregated control activities, consistent with SOC 2 CC5.1."
+    },
+    {
+      "control_id": "CC5.2",
+      "title": "General Controls over Technology",
+      "control_family": "Control Activities (CC5)",
+      "requirement": "The entity selects and develops general controls over technology.",
+      "objectives": [
+        "Dependence between business processes and technology controls is understood.",
+        "Controls cover technology infrastructure.",
+        "Controls cover security management.",
+        "Controls cover acquisition, development and maintenance."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require documented policies and segregated control activities, consistent with SOC 2 CC5.2."
+    },
+    {
+      "control_id": "CC5.3",
+      "title": "Policies and Procedures",
+      "control_family": "Control Activities (CC5)",
+      "requirement": "The entity puts controls into operation through policies that set expectations and procedures that carry them out.",
+      "objectives": [
+        "Policies and procedures support management's directives.",
+        "Responsibility and accountability are assigned.",
+        "Controls are performed on time by competent staff.",
+        "Corrective action is taken.",
+        "Policies and procedures are reassessed periodically."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require documented policies and segregated control activities, consistent with SOC 2 CC5.3."
+    },
+    {
+      "control_id": "CC6.1",
+      "title": "Logical Access Security and Phishing-Resistant MFA",
+      "control_family": "Logical and Physical Access Controls (CC6)",
+      "requirement": "The entity uses logical access software, infrastructure and architecture to protect information assets from security events. For vendor assessments this includes least privilege, unique user IDs, SSO, and MFA for all privileged and customer-facing accounts.",
+      "objectives": [
+        "Information assets are inventoried and classified.",
+        "Logical access to assets, including data at rest, in processing and in transit, is restricted.",
+        "New architectures are assessed for security before use.",
+        "Users, infrastructure and software are identified and authenticated, using MFA where risk requires.",
+        "Networks are segmented, and points of access are identified and managed.",
+        "Access to and use of confidential and personal information is limited.",
+        "Credentials for infrastructure and software are managed through their life cycle.",
+        "Encryption protects data at rest where needed, and keys are protected in generation, storage, use and destruction."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Mandate SSO/MFA for all privileged and customer-facing access in Security Exhibit."
+    },
+    {
+      "control_id": "CC6.2",
+      "title": "User Registration and Deprovisioning",
+      "control_family": "Logical and Physical Access Controls (CC6)",
+      "requirement": "The entity registers and authorizes new users before issuing credentials, and removes credentials when access is no longer authorized.",
+      "objectives": [
+        "Credentials are created only with the asset owner's authorization.",
+        "Credentials are reviewed periodically for validity.",
+        "Credentials are disabled when no longer needed."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, logged and reviewed access protections, consistent with SOC 2 CC6.2."
+    },
+    {
+      "control_id": "CC6.3",
+      "title": "Role-Based Access and Least Privilege",
+      "control_family": "Logical and Physical Access Controls (CC6)",
+      "requirement": "The entity grants, changes and removes access based on roles, responsibilities and system design, applying least privilege and segregation of duties.",
+      "objectives": [
+        "Access is created or changed with authorization.",
+        "Access is removed when no longer required.",
+        "Role-based structures support segregation of duties.",
+        "Roles and access rules are reviewed periodically."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, logged and reviewed access protections, consistent with SOC 2 CC6.3."
+    },
+    {
+      "control_id": "CC6.4",
+      "title": "Physical Access",
+      "control_family": "Logical and Physical Access Controls (CC6)",
+      "requirement": "The entity restricts physical access to facilities and protected assets to authorized people.",
+      "objectives": [
+        "Physical access is granted and changed with authorization.",
+        "Physical access is removed when no longer required.",
+        "Access rights are reviewed periodically.",
+        "Physical devices such as badges and keys are recovered."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, logged and reviewed access protections, consistent with SOC 2 CC6.4."
+    },
+    {
+      "control_id": "CC6.5",
+      "title": "Secure Disposal of Assets",
+      "control_family": "Logical and Physical Access Controls (CC6)",
+      "requirement": "The entity ends protections over physical assets only after data and software can no longer be read or recovered.",
+      "objectives": [
+        "Data and software are removed from assets before disposal or reuse.",
+        "Assets leaving the entity's control are tracked and sanitized."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, logged and reviewed access protections, consistent with SOC 2 CC6.5."
+    },
+    {
+      "control_id": "CC6.6",
+      "title": "Protection from External Threats",
+      "control_family": "Logical and Physical Access Controls (CC6)",
+      "requirement": "The entity uses logical access measures to protect against threats from outside its system boundaries.",
+      "objectives": [
+        "Access through boundary points is restricted.",
+        "Credentials are protected in transmission outside the boundary.",
+        "Additional authentication is required for access from outside.",
+        "Boundary protection such as firewalls and intrusion detection is implemented and monitored."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, logged and reviewed access protections, consistent with SOC 2 CC6.6."
+    },
+    {
+      "control_id": "CC6.7",
+      "title": "Encryption in Transit and Data Movement",
+      "control_family": "Logical and Physical Access Controls (CC6)",
+      "requirement": "The entity restricts the transmission, movement and removal of information to authorized users and processes, and protects it throughout. For vendor assessments this includes TLS 1.2 or later in transit and AES-256 at rest with documented key management and rotation.",
+      "objectives": [
+        "The ability to transmit, move or remove information is restricted, for example with data loss prevention.",
+        "Encryption or secure channels protect data in transit.",
+        "Removable media are protected.",
+        "Endpoint and mobile devices are protected."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require TLS 1.2+ and AES-256 encryption standards in Security Exhibit."
+    },
+    {
+      "control_id": "CC6.8",
+      "title": "Malicious and Unauthorized Software",
+      "control_family": "Logical and Physical Access Controls (CC6)",
+      "requirement": "The entity prevents, or detects and acts on, unauthorized or malicious software.",
+      "objectives": [
+        "Installation of applications and software is restricted to authorized people.",
+        "Unauthorized changes to software and configuration are detected.",
+        "A defined change control process is used.",
+        "Anti-malware software is used and kept current.",
+        "Information assets from outside are scanned before use."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, logged and reviewed access protections, consistent with SOC 2 CC6.8."
+    },
+    {
+      "control_id": "CC7.1",
+      "title": "Configuration and Vulnerability Monitoring",
+      "control_family": "System Operations (CC7)",
+      "requirement": "The entity detects configuration changes that introduce vulnerabilities, and its exposure to newly found vulnerabilities.",
+      "objectives": [
+        "Configuration standards are defined.",
+        "Infrastructure and software are monitored against the standards.",
+        "Change detection mechanisms are in place.",
+        "Unknown or unauthorized components are detected.",
+        "Vulnerability scans run periodically and after significant change, and findings are fixed."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require continuous monitoring, incident response and prompt client notification, consistent with SOC 2 CC7.1."
+    },
+    {
+      "control_id": "CC7.2",
+      "title": "Anomaly Detection",
+      "control_family": "System Operations (CC7)",
+      "requirement": "The entity monitors its systems for anomalies that suggest malicious acts, natural disasters or errors, and analyzes them as possible security events.",
+      "objectives": [
+        "Detection policies, procedures and tools are implemented.",
+        "Detection measures address actual and attempted attacks, misuse, unauthorized software and failures.",
+        "Filters reduce noise to meaningful events.",
+        "Detection tools are monitored for effectiveness."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require continuous monitoring, incident response and prompt client notification, consistent with SOC 2 CC7.2."
+    },
+    {
+      "control_id": "CC7.3",
+      "title": "Security Event Evaluation",
+      "control_family": "System Operations (CC7)",
+      "requirement": "The entity evaluates security events to decide whether they are incidents that affect its objectives, and acts to prevent or address them.",
+      "objectives": [
+        "Event evaluation procedures exist and are kept effective.",
+        "Events are communicated to responsible staff and reviewed.",
+        "Procedures analyze incidents and determine impact.",
+        "Impact on confidential and personal information is assessed."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require continuous monitoring, incident response and prompt client notification, consistent with SOC 2 CC7.3."
+    },
+    {
+      "control_id": "CC7.4",
+      "title": "Incident Response",
+      "control_family": "System Operations (CC7)",
+      "requirement": "The entity follows a defined incident response program to understand, contain, remediate and communicate incidents. For vendor assessments the plan must be documented and tested at least annually.",
+      "objectives": [
+        "Roles and responsibilities are assigned.",
+        "Incidents are contained and mitigated, and threats are ended.",
+        "Operations are restored.",
+        "Communication protocols cover status and affected parties, including clients.",
+        "The nature, severity and response strategy are understood.",
+        "Vulnerabilities are fixed and remediation is communicated.",
+        "The program's effectiveness is evaluated, and incidents are periodically reviewed for patterns.",
+        "Unauthorized use or disclosure of personal information is handled and communicated."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual IR plan testing and summary attestation."
+    },
+    {
+      "control_id": "CC7.5",
+      "title": "Incident Recovery",
+      "control_family": "System Operations (CC7)",
+      "requirement": "The entity identifies, develops and carries out activities to recover from security incidents.",
+      "objectives": [
+        "The affected environment is restored.",
+        "Information about the event is communicated.",
+        "The root cause is determined.",
+        "Changes are made to prevent and detect recurrence.",
+        "Response and recovery procedures are improved.",
+        "Recovery plans are tested periodically."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require continuous monitoring, incident response and prompt client notification, consistent with SOC 2 CC7.5."
+    },
+    {
+      "control_id": "CC8.1",
+      "title": "Change Management and Peer Review",
+      "control_family": "Change Management (CC8)",
+      "requirement": "The entity authorizes, designs, develops, tests, approves and implements changes to infrastructure, data, software and procedures. For vendor assessments this includes peer code review and separation of duties.",
+      "objectives": [
+        "Changes are managed throughout the system life cycle.",
+        "Changes are authorized before development.",
+        "Changes are designed, documented and tracked.",
+        "Software configuration is controlled.",
+        "Changes are tested and approved before release.",
+        "Changes are deployed by authorized staff, with separation of duties.",
+        "Changes are identified and evaluated against objectives.",
+        "Changes needed to fix incidents are identified.",
+        "Baseline configurations are created and maintained.",
+        "Emergency changes follow a defined process.",
+        "Patches are managed.",
+        "Confidential and personal information is protected during changes, including in test data.",
+        "Resilience is considered in changes that affect availability."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require documented SDLC and change management controls in Security Exhibit."
+    },
+    {
+      "control_id": "CC9.1",
+      "title": "Business Disruption Risk",
+      "control_family": "Risk Mitigation (CC9)",
+      "requirement": "The entity identifies, selects and develops measures to reduce risks from possible business disruptions.",
+      "objectives": [
+        "Mitigation covers policies, procedures, communications and alternative processing.",
+        "Insurance is considered to offset financial impact."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require vendor risk management, business continuity and insurance evidence, consistent with SOC 2 CC9.1."
+    },
+    {
+      "control_id": "CC9.2",
+      "title": "Vendor and Business Partner Risk",
+      "control_family": "Risk Mitigation (CC9)",
+      "requirement": "The entity assesses and manages risks from vendors and business partners.",
+      "objectives": [
+        "Requirements for vendor engagements are set, including scope, roles, compliance and service levels.",
+        "Vulnerabilities arising from vendor relationships are identified.",
+        "Vendor risks are assessed periodically, including those of the vendor's own vendors.",
+        "Responsibility for managing vendors is assigned.",
+        "Communication and exception-handling protocols are set.",
+        "Vendor performance is assessed and issues are addressed.",
+        "Procedures for ending relationships are implemented.",
+        "Confidentiality and privacy commitments are obtained and compliance is assessed."
+      ],
+      "baseline_tags": [
+        "Security (Common Criteria)"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require vendor risk management, business continuity and insurance evidence, consistent with SOC 2 CC9.2."
+    },
+    {
+      "control_id": "A1.1",
+      "title": "Capacity Management",
+      "control_family": "Availability (A1)",
+      "requirement": "The entity monitors and evaluates processing capacity and use so it can manage demand and add capacity when needed.",
+      "objectives": [
+        "Current usage is measured.",
+        "Capacity needs are forecast.",
+        "Changes are made based on the forecasts."
+      ],
+      "baseline_tags": [
+        "Availability"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set availability, RTO and RPO commitments with annual recovery testing, consistent with SOC 2 A1.1."
+    },
+    {
+      "control_id": "A1.2",
+      "title": "Environmental Protection, Backup and Recovery Infrastructure",
+      "control_family": "Availability (A1)",
+      "requirement": "The entity designs, implements, operates and monitors environmental protections, backup processes and recovery infrastructure.",
+      "objectives": [
+        "Environmental threats are identified and detection measures are designed.",
+        "Protection mechanisms and alerts are implemented and maintained.",
+        "Alerts are communicated and acted on.",
+        "Data needing backup is identified, backed up and stored off-site.",
+        "Alternate processing infrastructure is available.",
+        "Data recoverability is considered."
+      ],
+      "baseline_tags": [
+        "Availability"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set availability, RTO and RPO commitments with annual recovery testing, consistent with SOC 2 A1.2."
+    },
+    {
+      "control_id": "A1.3",
+      "title": "Recovery Plan Testing",
+      "control_family": "Availability (A1)",
+      "requirement": "The entity tests its recovery plan procedures.",
+      "objectives": [
+        "Business continuity plan tests are performed with realistic scenarios.",
+        "The integrity and completeness of backup data are tested."
+      ],
+      "baseline_tags": [
+        "Availability"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set availability, RTO and RPO commitments with annual recovery testing, consistent with SOC 2 A1.3."
+    },
+    {
+      "control_id": "C1.1",
+      "title": "Identifying and Maintaining Confidential Information",
+      "control_family": "Confidentiality (C1)",
+      "requirement": "The entity identifies and maintains confidential information as its objectives require.",
+      "objectives": [
+        "Confidential information is defined and identified.",
+        "Confidential information is protected from erasure or destruction during its retention period."
+      ],
+      "baseline_tags": [
+        "Confidentiality"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require confidentiality obligations, retention limits and certified destruction, consistent with SOC 2 C1.1."
+    },
+    {
+      "control_id": "C1.2",
+      "title": "Disposal of Confidential Information",
+      "control_family": "Confidentiality (C1)",
+      "requirement": "The entity disposes of confidential information as its objectives require.",
+      "objectives": [
+        "Confidential information due for destruction is identified.",
+        "The information is destroyed so that it cannot be recovered."
+      ],
+      "baseline_tags": [
+        "Confidentiality"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require confidentiality obligations, retention limits and certified destruction, consistent with SOC 2 C1.2."
+    },
+    {
+      "control_id": "PI1.1",
+      "title": "Processing Definitions and Specifications",
+      "control_family": "Processing Integrity (PI1)",
+      "requirement": "The entity obtains or creates, uses and communicates quality information about processing objectives, including definitions of data and product specifications.",
+      "objectives": [
+        "Information specifications are identified.",
+        "Data needed to support a product or service is defined.",
+        "Definitions include units, sources, accuracy, date and other key attributes."
+      ],
+      "baseline_tags": [
+        "Processing Integrity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require complete, accurate and timely processing with error reporting, consistent with SOC 2 PI1.1."
+    },
+    {
+      "control_id": "PI1.2",
+      "title": "Input Controls",
+      "control_family": "Processing Integrity (PI1)",
+      "requirement": "The entity applies policies and procedures over system inputs so that they are complete and accurate.",
+      "objectives": [
+        "Characteristics of processing inputs are defined.",
+        "Inputs are evaluated against requirements.",
+        "Records of input activities are created and maintained."
+      ],
+      "baseline_tags": [
+        "Processing Integrity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require complete, accurate and timely processing with error reporting, consistent with SOC 2 PI1.2."
+    },
+    {
+      "control_id": "PI1.3",
+      "title": "Processing Controls",
+      "control_family": "Processing Integrity (PI1)",
+      "requirement": "The entity applies policies and procedures over processing so that results meet its objectives.",
+      "objectives": [
+        "Processing specifications and activities are defined.",
+        "Errors are detected and corrected promptly.",
+        "Processing activities are recorded.",
+        "Inputs are processed completely, accurately and on time."
+      ],
+      "baseline_tags": [
+        "Processing Integrity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require complete, accurate and timely processing with error reporting, consistent with SOC 2 PI1.3."
+    },
+    {
+      "control_id": "PI1.4",
+      "title": "Output Controls",
+      "control_family": "Processing Integrity (PI1)",
+      "requirement": "The entity makes output available or delivers it completely, accurately and on time, according to specification.",
+      "objectives": [
+        "Output is protected from theft, destruction, corruption and other loss.",
+        "Output goes only to intended parties.",
+        "Output is distributed completely and accurately.",
+        "Records of output activities are maintained."
+      ],
+      "baseline_tags": [
+        "Processing Integrity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require complete, accurate and timely processing with error reporting, consistent with SOC 2 PI1.4."
+    },
+    {
+      "control_id": "PI1.5",
+      "title": "Data Storage Controls",
+      "control_family": "Processing Integrity (PI1)",
+      "requirement": "The entity stores inputs, items in processing and outputs completely, accurately and on time, according to specification.",
+      "objectives": [
+        "Stored items are protected.",
+        "Archives and records are protected.",
+        "Data is stored completely and accurately.",
+        "Records of storage activities are maintained."
+      ],
+      "baseline_tags": [
+        "Processing Integrity"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require complete, accurate and timely processing with error reporting, consistent with SOC 2 PI1.5."
+    },
+    {
+      "control_id": "P1.1",
+      "title": "Notice of Privacy Practices",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity gives data subjects notice of its privacy practices, and updates and communicates the notice when practices change.",
+      "objectives": [
+        "Notice is given to data subjects at suitable times.",
+        "The entities and activities covered are described.",
+        "The notice uses clear and conspicuous language."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P1.1."
+    },
+    {
+      "control_id": "P2.1",
+      "title": "Choice and Consent",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity communicates choices about collection, use, retention, disclosure and disposal of personal information, and obtains consent where required.",
+      "objectives": [
+        "Choices and the consequences of refusing are communicated.",
+        "Implicit or explicit consent is obtained when information is collected.",
+        "Consent for new purposes is documented and obtained.",
+        "Explicit consent is obtained for sensitive information.",
+        "Consent is obtained for data transfers to or from individuals' devices."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P2.1."
+    },
+    {
+      "control_id": "P3.1",
+      "title": "Collection Limited to Objectives",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity collects personal information consistently with its privacy objectives.",
+      "objectives": [
+        "Collection is limited to what is necessary.",
+        "Information is collected by fair and lawful means.",
+        "Third-party sources are reliable and lawful.",
+        "Data subjects are told when additional information is acquired."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P3.1."
+    },
+    {
+      "control_id": "P3.2",
+      "title": "Explicit Consent at Collection",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "Where explicit consent is required, the entity explains the need for it and the consequences of refusing, and obtains it before collection.",
+      "objectives": [
+        "Explicit consent for sensitive information is obtained before collection.",
+        "Consent is documented and retained."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P3.2."
+    },
+    {
+      "control_id": "P4.1",
+      "title": "Limiting Use",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity limits use of personal information to the purposes in its privacy objectives.",
+      "objectives": [
+        "Personal information is used only for intended purposes unless law or consent allows otherwise."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P4.1."
+    },
+    {
+      "control_id": "P4.2",
+      "title": "Retention",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity retains personal information consistently with its privacy objectives.",
+      "objectives": [
+        "Personal information is kept no longer than necessary.",
+        "Retained information is protected from erasure or destruction before time."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P4.2."
+    },
+    {
+      "control_id": "P4.3",
+      "title": "Secure Disposal",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity securely disposes of personal information.",
+      "objectives": [
+        "Deletion requests are captured, identified and flagged.",
+        "Personal information no longer needed is disposed of.",
+        "Destruction prevents loss, theft, misuse or unauthorized access."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P4.3."
+    },
+    {
+      "control_id": "P5.1",
+      "title": "Access by Data Subjects",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity lets identified and authenticated data subjects access their personal information for review and provides copies on request. If access is denied, it explains why.",
+      "objectives": [
+        "The identity of data subjects is authenticated.",
+        "Data subjects can access their information in an understandable form, reasonable time and reasonable cost.",
+        "Denials and their reasons are communicated."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P5.1."
+    },
+    {
+      "control_id": "P5.2",
+      "title": "Correction",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity corrects, amends or appends personal information based on data subjects' requests, and tells third parties as committed. If a request is denied, it explains why.",
+      "objectives": [
+        "Denials of access and correction requests are communicated.",
+        "Data subjects can update or correct their information.",
+        "Corrections are passed to third parties that received the information."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P5.2."
+    },
+    {
+      "control_id": "P6.1",
+      "title": "Disclosure to Third Parties",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity discloses personal information to third parties only with explicit consent where required, obtained before disclosure.",
+      "objectives": [
+        "Privacy policies are communicated to third parties.",
+        "Information is disclosed only for suitable purposes and with consent.",
+        "Disclosure is limited to third parties with adequate protection agreements.",
+        "Disclosure for new purposes requires notice and consent."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P6.1."
+    },
+    {
+      "control_id": "P6.2",
+      "title": "Record of Authorized Disclosures",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity creates and keeps a complete, accurate and timely record of authorized disclosures of personal information.",
+      "objectives": [
+        "Records of authorized disclosures are created and retained."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P6.2."
+    },
+    {
+      "control_id": "P6.3",
+      "title": "Record of Unauthorized Disclosures",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity creates and keeps a complete, accurate and timely record of detected or reported unauthorized disclosures, including breaches.",
+      "objectives": [
+        "Records of unauthorized disclosures are created and retained."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P6.3."
+    },
+    {
+      "control_id": "P6.4",
+      "title": "Third-Party Privacy Commitments",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity obtains privacy commitments from vendors and other third parties with access to personal information, assesses their compliance, and takes corrective action when needed.",
+      "objectives": [
+        "Third parties' compliance is assessed periodically.",
+        "Misuse of personal information by a third party is remedied.",
+        "Commitments to report unauthorized disclosures are obtained."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P6.4."
+    },
+    {
+      "control_id": "P6.5",
+      "title": "Third-Party Notification Commitments",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity obtains commitments from third parties to notify it of actual or suspected unauthorized disclosures, and acts on those reports.",
+      "objectives": [
+        "Misuse by a third party is remedied.",
+        "Reports of actual or suspected unauthorized disclosures are received and handled."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P6.5."
+    },
+    {
+      "control_id": "P6.6",
+      "title": "Breach Notification",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity notifies affected data subjects, regulators and others of breaches and incidents.",
+      "objectives": [
+        "Processes identify who must be notified and when.",
+        "Notice of breaches and incidents is provided."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P6.6."
+    },
+    {
+      "control_id": "P6.7",
+      "title": "Accounting of Information Held and Disclosed",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity gives data subjects, on request, an account of the personal information held and disclosed.",
+      "objectives": [
+        "The types of personal information and handling processes are identified.",
+        "Requests for information are captured, identified and answered."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P6.7."
+    },
+    {
+      "control_id": "P7.1",
+      "title": "Data Quality",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity collects and maintains accurate, current, complete and relevant personal information.",
+      "objectives": [
+        "Accuracy and completeness of personal information are ensured.",
+        "Relevance of personal information is ensured."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P7.1."
+    },
+    {
+      "control_id": "P8.1",
+      "title": "Privacy Complaints and Monitoring",
+      "control_family": "Privacy (P1–P8)",
+      "requirement": "The entity has a process to receive, address, resolve and communicate the outcome of inquiries, complaints and disputes, and monitors compliance.",
+      "objectives": [
+        "Contact details are communicated to data subjects.",
+        "Inquiries, complaints and disputes are addressed, and each is documented with its resolution.",
+        "Compliance reviews are documented and reported.",
+        "Noncompliance is documented, reported and corrected.",
+        "Ongoing monitoring is performed."
+      ],
+      "baseline_tags": [
+        "Privacy"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Reflect privacy commitments, data subject support and breach notification in the DPA, consistent with SOC 2 P8.1."
+    }
+  ]
+}

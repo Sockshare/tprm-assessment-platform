@@ -1,0 +1,1445 @@
+{
+ "HIPAA": {
+  "164.306(a)": [
+   "Safeguards demonstrably protect the confidentiality, integrity and availability of all ePHI created, received, maintained or transmitted.",
+   "Reasonably anticipated threats, hazards and impermissible uses or disclosures are identified and addressed.",
+   "Workforce compliance with the Security Rule is monitored and enforced."
+  ],
+  "164.306(b)": [
+   "The rationale for selected security measures considers size, complexity, technical capability, cost, and the probability and criticality of risks to ePHI."
+  ],
+  "164.306(c)": [
+   "Every applicable standard in §§ 164.308 through 164.316 is mapped to an implemented control for all ePHI."
+  ],
+  "164.306(d)": [
+   "Every required implementation specification is implemented.",
+   "For each addressable specification, a documented assessment shows it was implemented, or why it was not reasonable and appropriate and which equivalent measure is used."
+  ],
+  "164.306(e)": [
+   "Security measures are reviewed and modified as needed to keep protection of ePHI reasonable and appropriate.",
+   "Security documentation is updated after each such change."
+  ],
+  "164.308(a)(1)(i)": [
+   "Approved policies and procedures exist to prevent, detect, contain and correct security violations.",
+   "The security management process operates in practice and is reviewed periodically."
+  ],
+  "164.308(a)(1)(ii)(A)": [
+   "A documented, enterprise-wide risk analysis covers every system, location and vendor that handles ePHI.",
+   "The analysis identifies threats, vulnerabilities, likelihood, impact and resulting risk levels.",
+   "The analysis is refreshed periodically and after significant changes."
+  ],
+  "164.308(a)(1)(ii)(B)": [
+   "A risk management plan assigns owners, measures and dates to each identified risk.",
+   "Evidence shows risks were reduced to a reasonable and appropriate level."
+  ],
+  "164.308(a)(1)(ii)(C)": [
+   "A documented sanction policy applies to all workforce members.",
+   "Records show sanctions were applied when violations occurred."
+  ],
+  "164.308(a)(1)(ii)(D)": [
+   "Audit logs, access reports and incident tracking reports are reviewed on a defined schedule.",
+   "Review results and follow-up actions are recorded."
+  ],
+  "164.308(a)(2)": [
+   "A named security official is formally responsible for Security Rule policies and procedures."
+  ],
+  "164.308(a)(3)(i)": [
+   "Procedures ensure workforce members have appropriate ePHI access and prevent access by those not entitled to it."
+  ],
+  "164.308(a)(3)(ii)(A)": [
+   "Workforce access to ePHI is authorized or supervised according to documented procedures."
+  ],
+  "164.308(a)(3)(ii)(B)": [
+   "Clearance procedures confirm that each workforce member's ePHI access is appropriate before it is granted."
+  ],
+  "164.308(a)(3)(ii)(C)": [
+   "Termination procedures remove ePHI access promptly when employment or an arrangement ends.",
+   "A sample of leavers shows timely removal of logical and physical access."
+  ],
+  "164.308(a)(4)(i)": [
+   "Access authorization policies are consistent with the Privacy Rule, including minimum necessary."
+  ],
+  "164.308(a)(4)(ii)(A)": [
+   "Any clearinghouse function is isolated so that the larger organization cannot access its ePHI, or non-applicability is documented."
+  ],
+  "164.308(a)(4)(ii)(B)": [
+   "Procedures define how access to workstations, transactions, programs and processes is granted.",
+   "Sampled access grants show documented approval."
+  ],
+  "164.308(a)(4)(ii)(C)": [
+   "User access rights are established, documented, reviewed and modified under the authorization policy.",
+   "Periodic access reviews are completed and exceptions corrected."
+  ],
+  "164.308(a)(5)(i)": [
+   "A security awareness and training program covers all workforce members, including management.",
+   "Completion records are retained."
+  ],
+  "164.308(a)(5)(ii)(A)": [
+   "Periodic security reminders are issued to the workforce."
+  ],
+  "164.308(a)(5)(ii)(B)": [
+   "Procedures address guarding against, detecting and reporting malicious software, and staff are trained on them."
+  ],
+  "164.308(a)(5)(ii)(C)": [
+   "Log-in attempts are monitored and discrepancies are reported and investigated."
+  ],
+  "164.308(a)(5)(ii)(D)": [
+   "Procedures govern creating, changing and safeguarding passwords, and staff are trained on them."
+  ],
+  "164.308(a)(6)(i)": [
+   "Policies and procedures define security incidents and how they are handled."
+  ],
+  "164.308(a)(6)(ii)": [
+   "Suspected and known incidents are identified, responded to and mitigated as far as practicable.",
+   "Incidents and their outcomes are documented."
+  ],
+  "164.308(a)(7)(i)": [
+   "A contingency plan covers emergencies that damage systems containing ePHI, such as fire, vandalism, system failure and natural disaster."
+  ],
+  "164.308(a)(7)(ii)(A)": [
+   "Retrievable exact copies of ePHI are created and maintained.",
+   "Restores are verified."
+  ],
+  "164.308(a)(7)(ii)(B)": [
+   "Documented procedures restore any loss of data."
+  ],
+  "164.308(a)(7)(ii)(C)": [
+   "Procedures keep critical business processes that protect ePHI running in emergency mode."
+  ],
+  "164.308(a)(7)(ii)(D)": [
+   "Contingency plans are tested periodically and revised based on the results."
+  ],
+  "164.308(a)(7)(ii)(E)": [
+   "The relative criticality of applications and data is assessed and drives recovery priorities."
+  ],
+  "164.308(a)(8)": [
+   "Periodic technical and nontechnical evaluations measure compliance with the Security Rule.",
+   "Evaluations are repeated after environmental or operational changes."
+  ],
+  "164.308(b)(1)": [
+   "Satisfactory assurances are obtained before any business associate creates, receives, maintains or transmits ePHI.",
+   "An inventory of business associates is maintained."
+  ],
+  "164.308(b)(3)": [
+   "Assurances are documented in a written contract or other arrangement that meets § 164.314(a)."
+  ],
+  "164.310(a)(1)": [
+   "Policies limit physical access to systems and facilities while allowing properly authorized access."
+  ],
+  "164.310(a)(2)(i)": [
+   "Procedures allow facility access to support data restoration during an emergency."
+  ],
+  "164.310(a)(2)(ii)": [
+   "A facility security plan protects facilities and equipment from unauthorized access, tampering and theft."
+  ],
+  "164.310(a)(2)(iii)": [
+   "Physical access is controlled and validated by role or function, including visitors and access to software programs for testing and revision."
+  ],
+  "164.310(a)(2)(iv)": [
+   "Repairs and modifications to physical security components, such as doors, locks and walls, are documented."
+  ],
+  "164.310(b)": [
+   "Policies specify proper workstation functions, manner of use and physical surroundings for workstations that access ePHI."
+  ],
+  "164.310(c)": [
+   "Physical safeguards restrict workstations that access ePHI to authorized users."
+  ],
+  "164.310(d)(1)": [
+   "Receipt, removal and internal movement of hardware and media containing ePHI are governed by policy."
+  ],
+  "164.310(d)(2)(i)": [
+   "Final disposition of ePHI and its media follows documented procedures.",
+   "Destruction or sanitization records are retained."
+  ],
+  "164.310(d)(2)(ii)": [
+   "ePHI is removed from media before the media are reused."
+  ],
+  "164.310(d)(2)(iii)": [
+   "Movements of hardware and media, and the person responsible, are recorded."
+  ],
+  "164.310(d)(2)(iv)": [
+   "A retrievable exact copy of ePHI is created, when needed, before equipment is moved."
+  ],
+  "164.312(a)(1)": [
+   "Technical controls allow ePHI access only to persons and programs with granted rights.",
+   "Configured access matches approved authorizations."
+  ],
+  "164.312(a)(2)(i)": [
+   "Every user has a unique name or number that identifies and tracks their activity.",
+   "Shared accounts are not used for ePHI access."
+  ],
+  "164.312(a)(2)(ii)": [
+   "Emergency access procedures exist, are tested, and their use is logged and reviewed."
+  ],
+  "164.312(a)(2)(iii)": [
+   "Sessions end automatically after a defined period of inactivity."
+  ],
+  "164.312(a)(2)(iv)": [
+   "ePHI at rest is encrypted, or a documented equivalent alternative is in place.",
+   "Encryption keys are protected and managed."
+  ],
+  "164.312(b)": [
+   "Systems containing ePHI record activity, and the records can be examined.",
+   "Logs cover access, changes and administrative actions, and are protected from alteration."
+  ],
+  "164.312(c)(1)": [
+   "Policies and procedures protect ePHI from improper alteration or destruction."
+  ],
+  "164.312(c)(2)": [
+   "Electronic mechanisms confirm that ePHI has not been altered or destroyed without authorization."
+  ],
+  "164.312(d)": [
+   "Persons and entities seeking ePHI access are verified before access is given.",
+   "Multi-factor authentication is used for remote and privileged access, or the risk analysis justifies the alternative."
+  ],
+  "164.312(e)(1)": [
+   "Technical measures guard ePHI against unauthorized access while it crosses a network."
+  ],
+  "164.312(e)(2)(i)": [
+   "Improper modification of transmitted ePHI is detected."
+  ],
+  "164.312(e)(2)(ii)": [
+   "ePHI is encrypted in transit whenever appropriate, using current protocols."
+  ],
+  "164.314(a)(1)": [
+   "Each business associate contract requires Security Rule compliance.",
+   "Each contract requires subcontractors that handle ePHI to accept the same obligations.",
+   "Each contract requires reporting of security incidents, including breaches of unsecured PHI."
+  ],
+  "164.314(b)(1)": [
+   "Group health plan documents require the sponsor to safeguard ePHI, maintain adequate separation, bind agents and report security incidents."
+  ],
+  "164.316(a)": [
+   "Written policies and procedures cover every applicable Security Rule standard.",
+   "Policy changes are documented and implemented."
+  ],
+  "164.316(b)(1)": [
+   "Policies, procedures and required actions, activities and assessments are kept in written or electronic form."
+  ],
+  "164.316(b)(2)(i)": [
+   "Documentation is retained for 6 years from creation or last effective date, whichever is later."
+  ],
+  "164.316(b)(2)(ii)": [
+   "Documentation is available to those responsible for carrying out the procedures."
+  ],
+  "164.316(b)(2)(iii)": [
+   "Documentation is reviewed periodically and updated after environmental or operational changes."
+  ],
+  "164.402": [
+   "Impermissible uses and disclosures are presumed to be breaches unless a documented assessment shows a low probability of compromise.",
+   "The assessment covers the nature and extent of the PHI, the unauthorized recipient, whether PHI was actually acquired or viewed, and the extent of mitigation.",
+   "Reliance on any of the three regulatory exceptions is documented."
+  ],
+  "164.404(a)": [
+   "Every affected individual is notified after discovery of a breach of unsecured PHI.",
+   "The discovery date is the first day the breach was known, or would have been known with reasonable diligence, to any workforce member or agent."
+  ],
+  "164.404(b)": [
+   "Individual notices are sent without unreasonable delay and no later than 60 calendar days after discovery."
+  ],
+  "164.404(c)": [
+   "Notices describe the event and dates, the types of PHI, protective steps for individuals, the entity's response, and contact procedures.",
+   "Notices are written in plain language."
+  ],
+  "164.404(d)": [
+   "Notices go by first-class mail, or by email where the individual agreed.",
+   "Substitute notice is used for insufficient contact information, including web or media notice and a toll-free number for 10 or more individuals.",
+   "Urgent cases also receive telephone or other prompt notice."
+  ],
+  "164.406(a)": [
+   "Prominent media outlets are notified when a breach affects more than 500 residents of a State or jurisdiction."
+  ],
+  "164.406(b)": [
+   "Media notice is given without unreasonable delay and no later than 60 calendar days after discovery."
+  ],
+  "164.406(c)": [
+   "Media notice contains the same elements required for individual notice."
+  ],
+  "164.408(a)": [
+   "Breaches of unsecured PHI are reported to the Secretary of HHS."
+  ],
+  "164.408(b)": [
+   "Breaches involving 500 or more individuals are reported to HHS at the same time as individual notice."
+  ],
+  "164.408(c)": [
+   "Breaches involving fewer than 500 individuals are logged and reported to HHS within 60 days after the end of the calendar year of discovery."
+  ],
+  "164.410(a)": [
+   "The business associate notifies the covered entity after discovering a breach of unsecured PHI.",
+   "Discovery includes knowledge that any employee, officer or agent had or would have had with reasonable diligence."
+  ],
+  "164.410(b)": [
+   "Notice reaches the covered entity without unreasonable delay and no later than 60 calendar days after discovery, or sooner where the BAA requires it."
+  ],
+  "164.410(c)": [
+   "Notice identifies each affected individual, as far as possible.",
+   "Other information needed for individual notices is supplied then or promptly as it becomes available."
+  ],
+  "164.412(a)": [
+   "Written law enforcement delay statements are honored for the period they specify."
+  ],
+  "164.412(b)": [
+   "Oral delay requests are documented with the official's identity, and limited to 30 days unless a written statement follows."
+  ],
+  "164.414(a)": [
+   "Breach notification procedures meet the training, complaint, sanction, non-retaliation, waiver, policy and documentation requirements of § 164.530."
+  ],
+  "164.414(b)": [
+   "Records demonstrate that all required notifications were made, or that the event was not a breach."
+  ],
+  "164.502(a)": [
+   "PHI is used and disclosed only as the Privacy Rule permits or requires.",
+   "Business associates use and disclose PHI only as their contract permits or as required by law.",
+   "Prohibited uses, including sale of PHI without authorization, are prevented."
+  ],
+  "164.502(b)": [
+   "Uses, disclosures and requests are limited to the minimum necessary, except where the rule exempts them."
+  ],
+  "164.502(c)": [
+   "Agreed restrictions on use or disclosure are recorded and honored."
+  ],
+  "164.502(d)": [
+   "De-identified information is created and used only as § 164.514(a) and (b) allow."
+  ],
+  "164.502(e)": [
+   "PHI is disclosed to business associates only after satisfactory assurances are documented in a compliant contract.",
+   "Business associates obtain the same assurances from subcontractors."
+  ],
+  "164.502(f)": [
+   "PHI of deceased individuals is protected for 50 years after death."
+  ],
+  "164.502(g)": [
+   "Personal representatives are treated as the individual, subject to the exceptions for minors, abuse and endangerment."
+  ],
+  "164.502(h)": [
+   "Confidential communication requests are honored under § 164.522(b)."
+  ],
+  "164.502(i)": [
+   "Uses and disclosures are consistent with the notice of privacy practices."
+  ],
+  "164.502(j)": [
+   "Whistleblower and crime-victim disclosures by workforce members are handled as the rule allows, without treating them as violations."
+  ],
+  "164.504(a)": [
+   "Definitions of plan administration functions and summary health information are applied correctly."
+  ],
+  "164.504(e)": [
+   "Business associate contracts define permitted uses and disclosures and contain every element in § 164.504(e)(2).",
+   "Contracts require safeguards, incident and breach reporting, subcontractor flow-down, support for individual rights, HHS access to records, and return or destruction of PHI at termination.",
+   "Known material breaches of the contract are cured or the contract is terminated where feasible."
+  ],
+  "164.504(f)": [
+   "Plan documents restrict sponsor use and disclosure of PHI and require adequate separation."
+  ],
+  "164.504(g)": [
+   "Entities with multiple covered functions use PHI only for the function being performed."
+  ],
+  "164.506(a)": [
+   "Treatment, payment and health care operations uses stay within the permitted scope."
+  ],
+  "164.506(b)": [
+   "Where consent is obtained, it is not used in place of a required authorization."
+  ],
+  "164.506(c)": [
+   "Disclosures for another entity's treatment, payment or operations meet the relationship and purpose conditions."
+  ],
+  "164.508(a)": [
+   "Valid authorizations are obtained where required, including for psychotherapy notes, marketing and sale of PHI."
+  ],
+  "164.508(b)": [
+   "Defective, compound or improperly conditioned authorizations are rejected, and revocations are honored.",
+   "Signed authorizations are retained."
+  ],
+  "164.508(c)": [
+   "Authorizations contain all core elements and required statements, in plain language, with a copy given to the individual."
+  ],
+  "164.509(a)": [
+   "A valid attestation is obtained before covered disclosures that could relate to reproductive health care, to the extent this section remains enforceable."
+  ],
+  "164.509(b)": [
+   "Attestations are checked for validity and defects, and are not improperly combined with other documents."
+  ],
+  "164.509(c)": [
+   "Attestations contain the required elements and statements in plain language."
+  ],
+  "164.509(d)": [
+   "Disclosures stop when the entity learns that an attestation was materially false."
+  ],
+  "164.510(a)": [
+   "Individuals can agree or object to facility directory listings, with the emergency exceptions applied properly."
+  ],
+  "164.510(b)": [
+   "Disclosures to family and others involved in care are limited to relevant PHI and respect the individual's preferences."
+  ],
+  "164.512(a)": [
+   "Disclosures required by law are limited to what the law requires."
+  ],
+  "164.512(b)": [
+   "Public health disclosures go only to the recipients and for the purposes listed."
+  ],
+  "164.512(c)": [
+   "Abuse, neglect and domestic violence disclosures meet the conditions, including informing the individual where required."
+  ],
+  "164.512(d)": [
+   "Disclosures to health oversight agencies are limited to authorized oversight activities."
+  ],
+  "164.512(e)": [
+   "Judicial disclosures are supported by an order, or by satisfactory assurance of notice or a qualified protective order."
+  ],
+  "164.512(f)": [
+   "Law enforcement disclosures fit a listed condition and are limited accordingly."
+  ],
+  "164.512(g)": [
+   "Disclosures about decedents to coroners, medical examiners and funeral directors are limited to their duties."
+  ],
+  "164.512(h)": [
+   "Donation-related disclosures go only to organ procurement and similar organizations."
+  ],
+  "164.512(i)": [
+   "Research disclosures are supported by an IRB or privacy board waiver, preparatory-review representations, or decedent representations."
+  ],
+  "164.512(j)": [
+   "Disclosures to avert a serious threat rest on a good-faith belief and go to someone able to prevent the threat."
+  ],
+  "164.512(k)": [
+   "Specialized government function disclosures meet the conditions for the function concerned."
+  ],
+  "164.512(l)": [
+   "Workers' compensation disclosures are limited to what the applicable law authorizes."
+  ],
+  "164.514(a)": [
+   "De-identified data gives no reasonable basis to identify an individual."
+  ],
+  "164.514(b)": [
+   "De-identification uses documented expert determination or removal of all 18 listed identifiers with no actual knowledge of re-identifiability."
+  ],
+  "164.514(c)": [
+   "Re-identification codes are not derived from the individual's information, and the mechanism is not disclosed."
+  ],
+  "164.514(d)": [
+   "Role-based access limits and standard protocols implement minimum necessary for uses, disclosures and requests."
+  ],
+  "164.514(e)": [
+   "Limited data sets exclude the listed direct identifiers and are covered by a compliant data use agreement."
+  ],
+  "164.514(f)": [
+   "Fundraising uses are limited to permitted PHI, and opt-outs are offered and honored."
+  ],
+  "164.514(g)": [
+   "PHI received for underwriting is not used for other purposes if the contract is not placed."
+  ],
+  "164.514(h)": [
+   "The identity and authority of requesters are verified before disclosure."
+  ],
+  "164.520(a)": [
+   "Individuals receive adequate notice of uses, disclosures, rights and duties."
+  ],
+  "164.520(b)": [
+   "The notice contains every required element in plain language, including breach notification and contact details.",
+   "The notice is revised promptly after material changes."
+  ],
+  "164.520(c)": [
+   "The notice is provided at the required times, posted on the website, and acknowledgment is sought by direct treatment providers."
+  ],
+  "164.520(d)": [
+   "Joint notices describe the participating entities and meet the content requirements."
+  ],
+  "164.520(e)": [
+   "Copies of issued notices and acknowledgments are retained."
+  ],
+  "164.522(a)": [
+   "Restriction requests are considered, and requests to withhold paid-in-full services from health plans are honored.",
+   "Agreed restrictions are documented."
+  ],
+  "164.522(b)": [
+   "Reasonable requests for alternative means or locations of communication are accommodated."
+  ],
+  "164.524(a)": [
+   "Individuals can inspect and obtain PHI in the designated record set, with denials limited to the listed grounds."
+  ],
+  "164.524(b)": [
+   "Access requests are acted on within 30 days, with at most one documented 30-day extension."
+  ],
+  "164.524(c)": [
+   "Access is given in the requested form and format where readily producible, including electronic copies and transmission to a designee.",
+   "Only reasonable, cost-based fees are charged."
+  ],
+  "164.524(d)": [
+   "Denials are timely, written, explain the basis and review rights, and give access to the remaining PHI."
+  ],
+  "164.524(e)": [
+   "Designated record sets and the persons responsible for access requests are documented."
+  ],
+  "164.526(a)": [
+   "Individuals can request amendment, with denials limited to the listed grounds."
+  ],
+  "164.526(b)": [
+   "Amendment requests are acted on within 60 days, with at most one documented 30-day extension."
+  ],
+  "164.526(c)": [
+   "Accepted amendments are made and communicated to the individual and to those who rely on the information."
+  ],
+  "164.526(d)": [
+   "Denials are written, explain rights to submit a statement of disagreement, and are linked to the record."
+  ],
+  "164.526(e)": [
+   "Amendment notices received from other covered entities are applied."
+  ],
+  "164.526(f)": [
+   "The persons responsible for amendment requests are documented."
+  ],
+  "164.528(a)": [
+   "An accounting of disclosures covering up to six years is available, with exclusions applied correctly."
+  ],
+  "164.528(b)": [
+   "Each accounting entry states the date, recipient, PHI disclosed and purpose."
+  ],
+  "164.528(c)": [
+   "Accountings are provided within 60 days, with at most one 30-day extension, and the first in 12 months is free."
+  ],
+  "164.528(d)": [
+   "Accounting information, issued accountings and responsible persons are documented."
+  ],
+  "164.530(a)": [
+   "A privacy official and a complaint contact are designated and documented."
+  ],
+  "164.530(b)": [
+   "All workforce members are trained on privacy policies, at hire and after material changes, and training is documented."
+  ],
+  "164.530(c)": [
+   "Administrative, technical and physical safeguards protect PHI from improper and incidental use or disclosure."
+  ],
+  "164.530(d)": [
+   "Complaints can be made and are documented with their disposition."
+  ],
+  "164.530(e)": [
+   "Sanctions for privacy violations are applied and documented."
+  ],
+  "164.530(f)": [
+   "Known harmful effects of violations, including by business associates, are mitigated as far as practicable."
+  ],
+  "164.530(g)": [
+   "Individuals are not intimidated or retaliated against for exercising rights."
+  ],
+  "164.530(h)": [
+   "Individuals are never required to waive HIPAA rights as a condition of care, payment, enrollment or eligibility."
+  ],
+  "164.530(i)": [
+   "Privacy policies are maintained and changed promptly when the law or practices change."
+  ],
+  "164.530(j)": [
+   "Privacy documentation is retained for six years."
+  ],
+  "164.530(k)": [
+   "Any reliance on the group health plan exemption is valid and documented."
+  ]
+ },
+ "GDPR": {
+  "5": [
+   "Each processing activity has a lawful, fair and transparent basis and a specified purpose.",
+   "Data is adequate, relevant, limited to what is necessary, accurate and kept up to date.",
+   "Retention periods are defined and enforced.",
+   "Security appropriate to the data is applied.",
+   "The organization can demonstrate compliance with every principle."
+  ],
+  "6": [
+   "A valid legal basis is documented for each processing purpose.",
+   "Legitimate interest assessments are recorded where that basis is used.",
+   "New purposes are tested for compatibility before processing starts."
+  ],
+  "7": [
+   "Consent is demonstrable, freely given, distinguishable and informed.",
+   "Withdrawing consent is as easy as giving it, and withdrawals are acted on."
+  ],
+  "8": [
+   "Information society services offered to children verify parental authorization below the applicable age, using reasonable efforts."
+  ],
+  "9": [
+   "Special category data is identified in the data inventory.",
+   "An Article 9(2) condition is documented in addition to the Article 6 basis.",
+   "Additional Member State conditions for health, genetic and biometric data are applied."
+  ],
+  "10": [
+   "Criminal conviction data is processed only under official authority or authorizing law."
+  ],
+  "11": [
+   "Data subjects are not required to be identified solely for GDPR compliance, and are told when they cannot be identified."
+  ],
+  "12": [
+   "Information is concise, transparent, intelligible and in plain language.",
+   "Requests are answered within one month, or extended by up to two months with notice and reasons.",
+   "Requests are free of charge unless manifestly unfounded or excessive.",
+   "Requester identity is verified proportionately."
+  ],
+  "13": [
+   "Privacy notices at collection cover identity, DPO contact, purposes, legal basis, recipients, transfers, retention, rights and automated decision-making.",
+   "Notice is given again before processing for a new purpose."
+  ],
+  "14": [
+   "Where data comes from another source, the notice also states the categories and source of data.",
+   "Notice is given within a reasonable period of at most one month."
+  ],
+  "15": [
+   "Individuals can obtain confirmation, a copy of their data and all required supplementary information.",
+   "The vendor can locate and export all data about one individual within the agreed DSAR deadline.",
+   "Information about transfer safeguards is included."
+  ],
+  "16": [
+   "Inaccurate data is corrected and incomplete data completed without undue delay."
+  ],
+  "17": [
+   "Erasure requests are assessed against the Article 17 grounds and exceptions.",
+   "Erasure reaches subprocessors, and backups under a defined schedule.",
+   "Other controllers are informed where data was made public."
+  ],
+  "18": [
+   "Processing can be restricted on the listed grounds and restricted data is only stored.",
+   "Individuals are told before a restriction is lifted."
+  ],
+  "19": [
+   "Recipients are told of rectification, erasure or restriction unless impossible or disproportionate."
+  ],
+  "20": [
+   "Data can be provided in a structured, commonly used, machine-readable format and transmitted to another controller where feasible."
+  ],
+  "21": [
+   "Objections stop processing unless compelling legitimate grounds are demonstrated.",
+   "Objections to direct marketing are always honored.",
+   "The right to object is brought to individuals' attention clearly and separately."
+  ],
+  "22": [
+   "Solely automated decisions with legal or similarly significant effects are identified.",
+   "Such decisions rely on contract, law or explicit consent, with human intervention and a means to contest them."
+  ],
+  "23": [
+   "Any reliance on a Union or Member State restriction of rights is identified and documented."
+  ],
+  "24": [
+   "Appropriate technical and organizational measures are implemented, reviewed and updated according to risk.",
+   "Data protection policies are in place."
+  ],
+  "25": [
+   "Data protection by design is built into development and procurement.",
+   "Default settings limit the data collected, extent of processing, retention and accessibility."
+  ],
+  "26": [
+   "Joint controllers have a transparent arrangement that allocates responsibilities, and its essence is available to individuals."
+  ],
+  "27": [
+   "Controllers or processors outside the Union that are subject to Article 3(2) have a written mandate for an EU representative, unless exempt."
+  ],
+  "28": [
+   "Processors are selected on sufficient guarantees, supported by due diligence evidence.",
+   "A binding contract states subject matter, duration, nature, purpose, data types, data subject categories and controller rights.",
+   "The contract requires processing only on documented instructions, confidentiality, Article 32 security, assistance with rights and Articles 32 to 36, deletion or return of data, and audit rights.",
+   "Subprocessors are engaged only with prior specific or general written authorization, with advance notice and a right to object.",
+   "The same obligations flow down to subprocessors, and the processor stays liable for them."
+  ],
+  "29": [
+   "Personnel and processors with access act only on the controller's instructions unless law requires otherwise."
+  ],
+  "30": [
+   "Controller and processor records of processing contain every required element.",
+   "Records are in writing, current and available to the supervisory authority."
+  ],
+  "31": [
+   "Procedures exist for cooperating with the supervisory authority on request."
+  ],
+  "32": [
+   "Security measures are based on a documented risk assessment.",
+   "Pseudonymization and encryption are applied where appropriate.",
+   "Ongoing confidentiality, integrity, availability and resilience are ensured, and access can be restored promptly after an incident.",
+   "The effectiveness of measures is regularly tested, assessed and evaluated."
+  ],
+  "33": [
+   "The controller can notify the supervisory authority within 72 hours of becoming aware of a breach, with reasons for any delay.",
+   "Processors notify the controller without undue delay.",
+   "Notices contain the nature of the breach, contact point, consequences and measures.",
+   "All breaches are documented."
+  ],
+  "34": [
+   "Individuals are told without undue delay when a breach is likely to cause high risk.",
+   "Any exemption relied on, such as encryption, is documented."
+  ],
+  "35": [
+   "A DPIA is completed before high-risk processing starts.",
+   "It describes the processing, necessity, risks and mitigating measures, with DPO advice.",
+   "It is reviewed when the risk changes."
+  ],
+  "36": [
+   "The supervisory authority is consulted before processing when a DPIA shows high residual risk."
+  ],
+  "37": [
+   "A DPO is designated where required, with suitable expertise, and contact details are published and notified."
+  ],
+  "38": [
+   "The DPO is involved in time, resourced, independent, reports to the highest management level, and has no conflict of interest."
+  ],
+  "39": [
+   "The DPO advises, monitors compliance, supports DPIAs and acts as contact point for the supervisory authority."
+  ],
+  "40": [
+   "Any claimed adherence to a code of conduct is current, approved and covers the services in scope."
+  ],
+  "41": [
+   "The body monitoring a claimed code of conduct is accredited."
+  ],
+  "42": [
+   "Any claimed GDPR certification is valid, issued under approved criteria, in scope and not older than three years."
+  ],
+  "43": [
+   "The body that issued a claimed certification is accredited."
+  ],
+  "44": [
+   "All transfers outside the EEA, including onward transfers and remote access, are mapped.",
+   "Each transfer meets a Chapter V condition."
+  ],
+  "45": [
+   "Transfers relying on adequacy match the scope of a decision that is in force, including any recipient self-certification."
+  ],
+  "46": [
+   "Appropriate safeguards such as SCCs, using the correct module, are executed before transfer.",
+   "A transfer impact assessment is documented and supplementary measures are applied where needed."
+  ],
+  "47": [
+   "Binding corporate rules relied on are approved, legally binding and contain the required elements."
+  ],
+  "48": [
+   "Requests from third-country courts or authorities are handled under an international agreement or another Chapter V ground.",
+   "The vendor commits to notify and challenge such requests where lawful."
+  ],
+  "49": [
+   "Derogations are used only for specific situations, interpreted strictly and documented.",
+   "Transfers based on compelling legitimate interests are notified to the authority and individuals."
+  ]
+ },
+ "CCPA_CPRA": {
+  "1798.100(a)": {
+   "title": "Notice at Collection",
+   "objectives": [
+    "Notice at or before collection lists categories, purposes, and whether information is sold or shared, including sensitive personal information.",
+    "Retention periods or criteria are stated for each category.",
+    "No additional categories or incompatible purposes are used without new notice."
+   ]
+  },
+  "1798.100(b)": {
+   "title": "Notice by Third Parties Controlling Collection",
+   "objectives": [
+    "Third parties controlling collection give prominent website notice and, on premises, clear notice at the location."
+   ]
+  },
+  "1798.100(c)": {
+   "title": "Data Minimization and Purpose Limitation",
+   "objectives": [
+    "Collection, use, retention and sharing are reasonably necessary and proportionate to the disclosed purpose.",
+    "No processing is incompatible with the purpose of collection."
+   ]
+  },
+  "1798.100(d)": {
+   "title": "Contracts with Service Providers, Contractors and Third Parties",
+   "objectives": [
+    "The agreement limits personal information to specified purposes.",
+    "It requires CCPA-level privacy protection.",
+    "It gives the business rights to ensure compliant use.",
+    "It requires notice when obligations can no longer be met.",
+    "It lets the business stop and remediate unauthorized use."
+   ]
+  },
+  "1798.100(e)": {
+   "title": "Reasonable Security Procedures",
+   "objectives": [
+    "Security procedures appropriate to the nature of the personal information protect it from unauthorized access, destruction, use, modification or disclosure."
+   ]
+  },
+  "1798.100(f)": {
+   "title": "Trade Secret Protection",
+   "objectives": [
+    "Any trade secret withheld from a disclosure is identified and justified."
+   ]
+  },
+  "1798.105(a)": {
+   "title": "Right to Delete: Consumer Right",
+   "objectives": [
+    "Consumers can request deletion of personal information collected from them."
+   ]
+  },
+  "1798.105(b)": {
+   "title": "Right to Delete: Disclosure of the Right",
+   "objectives": [
+    "The right to delete is disclosed to consumers."
+   ]
+  },
+  "1798.105(c)": {
+   "title": "Right to Delete: Duties of Businesses, Service Providers and Contractors",
+   "objectives": [
+    "Verified deletion requests are carried out and passed to service providers, contractors and third parties.",
+    "Service providers and contractors cooperate, delete, and notify their own downstream providers.",
+    "Only the permitted confidential record of requests is kept."
+   ]
+  },
+  "1798.105(d)": {
+   "title": "Right to Delete: Exceptions",
+   "objectives": [
+    "Each refusal to delete relies on a listed exception and is documented."
+   ]
+  },
+  "1798.106(a)": {
+   "title": "Right to Correct: Consumer Right",
+   "objectives": [
+    "Consumers can request correction of inaccurate personal information."
+   ]
+  },
+  "1798.106(b)": {
+   "title": "Right to Correct: Disclosure of the Right",
+   "objectives": [
+    "The right to correct is disclosed to consumers."
+   ]
+  },
+  "1798.106(c)": {
+   "title": "Right to Correct: Handling Requests",
+   "objectives": [
+    "Commercially reasonable efforts are used to correct information after a verified request."
+   ]
+  },
+  "1798.110(a)": {
+   "title": "Right to Know: Information Collected",
+   "objectives": [
+    "Consumers can obtain categories, sources, purposes, recipients and specific pieces of personal information collected."
+   ]
+  },
+  "1798.110(b)": {
+   "title": "Right to Know: Responding to Requests",
+   "objectives": [
+    "Verified requests are fulfilled with the required information."
+   ]
+  },
+  "1798.110(c)": {
+   "title": "Right to Know: Privacy Policy Disclosures",
+   "objectives": [
+    "The privacy policy discloses categories, sources, purposes, recipients and the right to request specific pieces."
+   ]
+  },
+  "1798.115(a)": {
+   "title": "Right to Know: Information Sold, Shared or Disclosed",
+   "objectives": [
+    "Consumers can obtain categories sold or shared, by recipient category, and categories disclosed for a business purpose."
+   ]
+  },
+  "1798.115(b)": {
+   "title": "Right to Know Sales and Sharing: Responding to Requests",
+   "objectives": [
+    "Verified requests about sales, sharing and disclosures are fulfilled."
+   ]
+  },
+  "1798.115(c)": {
+   "title": "Right to Know Sales and Sharing: Privacy Policy Disclosures",
+   "objectives": [
+    "The privacy policy lists categories sold, shared and disclosed, or states that there are none."
+   ]
+  },
+  "1798.115(d)": {
+   "title": "Restriction on Resale by Third Parties",
+   "objectives": [
+    "Third parties do not resell or reshare without explicit notice and an opportunity to opt out."
+   ]
+  },
+  "1798.120(a)": {
+   "title": "Right to Opt Out: Consumer Right",
+   "objectives": [
+    "Consumers can opt out of sale or sharing at any time."
+   ]
+  },
+  "1798.120(b)": {
+   "title": "Right to Opt Out: Notice",
+   "objectives": [
+    "Businesses that sell or share give notice of the sale, sharing and opt-out right."
+   ]
+  },
+  "1798.120(c)": {
+   "title": "Opt-In for Consumers Under 16",
+   "objectives": [
+    "Information of consumers known to be under 16 is not sold or shared without opt-in, given by a parent for those under 13."
+   ]
+  },
+  "1798.120(d)": {
+   "title": "Right to Opt Out: Effect of an Opt-Out",
+   "objectives": [
+    "Sale and sharing stop after an opt-out unless the consumer later consents."
+   ]
+  },
+  "1798.121(a)": {
+   "title": "Right to Limit: Sensitive Personal Information",
+   "objectives": [
+    "Consumers can limit use of sensitive personal information to the permitted purposes, and notice is given of other uses."
+   ]
+  },
+  "1798.121(b)": {
+   "title": "Right to Limit: Effect of a Request",
+   "objectives": [
+    "Use and disclosure stay limited after a request unless the consumer later consents."
+   ]
+  },
+  "1798.121(c)": {
+   "title": "Right to Limit: Service Provider and Contractor Duties",
+   "objectives": [
+    "Service providers and contractors stop using sensitive personal information for other purposes once instructed."
+   ]
+  },
+  "1798.121(d)": {
+   "title": "Right to Limit: Exempt Sensitive Personal Information",
+   "objectives": [
+    "Any claim that sensitive personal information is not used to infer characteristics is supported and documented."
+   ]
+  },
+  "1798.125(a)": {
+   "title": "Non-Retaliation",
+   "objectives": [
+    "Consumers who exercise rights are not denied goods, charged differently or given different quality, unless reasonably related to the value of the data.",
+    "Employees, applicants and contractors are not retaliated against."
+   ]
+  },
+  "1798.125(b)": {
+   "title": "Financial Incentives",
+   "objectives": [
+    "Incentives are offered with notice and opt-in consent, can be revoked, and are not unjust, unreasonable, coercive or usurious."
+   ]
+  },
+  "1798.130(a)": {
+   "title": "Request Methods, Timing and Privacy Policy",
+   "objectives": [
+    "Required request methods are available, including a toll-free number unless the online-only exception applies.",
+    "Verified requests are fulfilled within 45 days, with at most one 45-day extension.",
+    "Service providers and contractors assist the business with requests.",
+    "The privacy policy is updated at least every 12 months with all required content.",
+    "Staff handling inquiries are informed of the requirements."
+   ]
+  },
+  "1798.130(b)": {
+   "title": "Limit on Repeated Requests",
+   "objectives": [
+    "Limits on repeat requests are applied no more strictly than the statute allows."
+   ]
+  },
+  "1798.130(c)": {
+   "title": "Categories Used in Disclosures",
+   "objectives": [
+    "Disclosures use the statutory categories of personal and sensitive personal information."
+   ]
+  },
+  "1798.135(a)": {
+   "title": "Opt-Out and Limit Links",
+   "objectives": [
+    "Clear and conspicuous \"Do Not Sell or Share\" and \"Limit the Use\" links, or a single combined link, are on the homepage."
+   ]
+  },
+  "1798.135(b)": {
+   "title": "Opt-Out Preference Signals",
+   "objectives": [
+    "A business that omits the links honors opt-out preference signals and meets every condition."
+   ]
+  },
+  "1798.135(c)": {
+   "title": "Handling Opt-Out and Limit Requests",
+   "objectives": [
+    "No account is required to opt out.",
+    "Policy descriptions and staff training are in place.",
+    "The business waits at least 12 months before asking the consumer to opt in again.",
+    "Information collected for the request is used only to comply."
+   ]
+  },
+  "1798.135(d)": {
+   "title": "Separate California Homepage",
+   "objectives": [
+    "Where a separate California homepage is used, California consumers are reliably directed to it."
+   ]
+  },
+  "1798.135(e)": {
+   "title": "Authorized Agents and Signals",
+   "objectives": [
+    "Opt-outs from authorized agents and through preference signals are honored."
+   ]
+  },
+  "1798.135(f)": {
+   "title": "Effect on Service Providers and Contractors",
+   "objectives": [
+    "Service providers and contractors that receive opted-out information do not sell, share, or use it outside the permitted purposes."
+   ]
+  },
+  "1798.135(g)": {
+   "title": "Liability for Recipients of Opt-Out Information",
+   "objectives": [
+    "Opt-outs are communicated to recipients, and any known violation by a recipient is acted on."
+   ]
+  },
+  "1798.136": {
+   "title": "Browser Opt-Out Preference Signals",
+   "objectives": [
+    "A business that develops a browser provides an easy-to-find opt-out preference signal setting and explains how it works."
+   ]
+  },
+  "1798.140(e)": {
+   "title": "Definition: Business Purpose",
+   "objectives": [
+    "Each vendor disclosure is tied to a listed business purpose and is necessary and proportionate to it.",
+    "Cross-context behavioral advertising is excluded."
+   ]
+  },
+  "1798.140(h)": {
+   "title": "Definition: Consent",
+   "objectives": [
+    "Consent is freely given, specific, informed and unambiguous, and is not obtained through dark patterns or general terms."
+   ]
+  },
+  "1798.140(j)": {
+   "title": "Definition and Contract Terms: Contractor",
+   "objectives": [
+    "The contract prohibits selling, sharing, out-of-scope use and combining of personal information.",
+    "It contains the contractor's certification that it understands and will comply.",
+    "It permits compliance monitoring, and subcontractors are disclosed and bound in writing."
+   ]
+  },
+  "1798.140(ag)": {
+   "title": "Definition and Contract Terms: Service Provider",
+   "objectives": [
+    "The contract prohibits selling, sharing, out-of-scope use and combining of personal information.",
+    "It permits compliance monitoring such as reviews, scans and annual assessments.",
+    "Subcontractors are notified to the business and bound by written contract."
+   ]
+  },
+  "1798.140(ai)": {
+   "title": "Definition: Third Party",
+   "objectives": [
+    "Each recipient is correctly classified as a service provider, contractor or third party."
+   ]
+  },
+  "1798.145(i)": {
+   "title": "Liability Between Businesses and Their Processors",
+   "objectives": [
+    "The business had no actual knowledge or reason to believe that the recipient intended to violate the law.",
+    "Due diligence supporting that position is documented."
+   ]
+  },
+  "1798.150(a)": {
+   "title": "Security Breaches: Private Right of Action",
+   "objectives": [
+    "Data elements that create statutory breach liability are identified, encrypted or redacted.",
+    "Reasonable security practices are documented and can be evidenced.",
+    "Contractual indemnity covers statutory damages."
+   ]
+  },
+  "1798.150(b)": {
+   "title": "Security Breaches: 30-Day Notice and Cure",
+   "objectives": [
+    "A process handles consumer notices within 30 days, including an express written statement of cure where possible."
+   ]
+  },
+  "1798.150(c)": {
+   "title": "Security Breaches: Scope of the Cause of Action",
+   "objectives": [
+    "Breach response plans distinguish private-action exposure from regulatory exposure."
+   ]
+  },
+  "1798.155(a)": {
+   "title": "Administrative Fines",
+   "objectives": [
+    "Exposure to per-violation fines, including the higher amount for intentional violations and minors, is assessed.",
+    "Service providers and contractors understand that they are directly liable."
+   ]
+  },
+  "1798.155(b)": {
+   "title": "Allocation of Penalty Proceeds",
+   "objectives": [
+    "No vendor action is required; retained for completeness of the enforcement provisions."
+   ]
+  },
+  "1798.190(a)": {
+   "title": "Anti-Avoidance: Step Transactions",
+   "objectives": [
+    "Transactions are not structured in steps to avoid the law."
+   ]
+  },
+  "1798.190(b)": {
+   "title": "Anti-Avoidance: Avoiding the Definition of Sell or Share",
+   "objectives": [
+    "Arrangements that avoid the definitions of sell or share are not used."
+   ]
+  },
+  "1798.192": {
+   "title": "Waiver of Rights Is Void",
+   "objectives": [
+    "Contracts and terms contain no waiver or limitation of consumer rights, including class action waivers of these rights."
+   ]
+  },
+  "§ 7002": {
+   "title": "",
+   "objectives": [
+    "Purposes match the reasonable expectations of consumers, or are compatible with them, or have consent.",
+    "Necessity and proportionality are assessed against possible negative impacts and safeguards."
+   ]
+  },
+  "§ 7003": {
+   "title": "",
+   "objectives": [
+    "Disclosures are easy to read, accessible under recognized web standards, and available in the languages the business uses.",
+    "Required links are conspicuous."
+   ]
+  },
+  "§ 7004": {
+   "title": "",
+   "objectives": [
+    "Request methods are easy to understand, symmetrical in choice and free of confusing or choice-impairing design.",
+    "Interfaces are reviewed for dark patterns."
+   ]
+  },
+  "§ 7010": {
+   "title": "",
+   "objectives": [
+    "Every required notice and policy is provided for the business's actual practices."
+   ]
+  },
+  "§ 7011": {
+   "title": "",
+   "objectives": [
+    "The privacy policy describes practices, rights, how to exercise them, and the last update date.",
+    "It is posted conspicuously and available offline where needed."
+   ]
+  },
+  "§ 7012": {
+   "title": "",
+   "objectives": [
+    "The notice is given at or before collection, wherever collection happens.",
+    "It covers categories, purposes, retention and sale or sharing, and links to the opt-out and privacy policy.",
+    "Third parties involved in collection are covered."
+   ]
+  },
+  "§ 7013": {
+   "title": "",
+   "objectives": [
+    "The opt-out notice and link are conspicuous and lead directly to the opt-out or the notice.",
+    "Information collected without the notice posted is not sold or shared."
+   ]
+  },
+  "§ 7014": {
+   "title": "",
+   "objectives": [
+    "The notice and link to limit sensitive personal information use are conspicuous and complete, or an exemption applies."
+   ]
+  },
+  "§ 7015": {
+   "title": "",
+   "objectives": [
+    "The alternative link uses the required title and icon and covers both rights."
+   ]
+  },
+  "§ 7016": {
+   "title": "",
+   "objectives": [
+    "Financial incentive notices state material terms, categories, opt-in and withdrawal methods, and the value estimate."
+   ]
+  },
+  "§ 7020": {
+   "title": "",
+   "objectives": [
+    "At least two suitable request methods are offered, unless the business operates only online.",
+    "Requests made through other channels are handled or redirected."
+   ]
+  },
+  "§ 7021": {
+   "title": "",
+   "objectives": [
+    "Receipt is confirmed within 10 business days.",
+    "Responses are given within 45 calendar days, or 90 in total with notice."
+   ]
+  },
+  "§ 7022": {
+   "title": "",
+   "objectives": [
+    "Deletion covers existing systems, service providers, contractors and third parties.",
+    "Service providers and contractors delete or enable deletion and pass requests downstream.",
+    "Denials explain the basis and deletion of non-exempt data."
+   ]
+  },
+  "§ 7023": {
+   "title": "",
+   "objectives": [
+    "Accuracy is judged on the totality of the circumstances.",
+    "Corrections reach service providers and contractors and are not overwritten later.",
+    "Denials are explained."
+   ]
+  },
+  "§ 7024": {
+   "title": "",
+   "objectives": [
+    "Requested categories and specific pieces are provided securely.",
+    "Highly sensitive identifiers are described but never disclosed.",
+    "Service providers assist in supplying the information they hold."
+   ]
+  },
+  "§ 7025": {
+   "title": "",
+   "objectives": [
+    "Opt-out preference signals are processed as valid opt-outs for the browser or device and any known consumer.",
+    "The business displays or can show that the signal was honored."
+   ]
+  },
+  "§ 7026": {
+   "title": "",
+   "objectives": [
+    "At least two opt-out methods are offered, with no verification required.",
+    "Sale and sharing stop within 15 business days, and recipients are notified.",
+    "A cookie banner alone is not treated as sufficient."
+   ]
+  },
+  "§ 7027": {
+   "title": "",
+   "objectives": [
+    "At least two methods to limit use of sensitive personal information are offered.",
+    "Requests are carried out within 15 business days, and service providers and contractors are notified.",
+    "Continuing uses fall within the permitted purposes."
+   ]
+  },
+  "§ 7028": {
+   "title": "",
+   "objectives": [
+    "Opting back in uses a two-step process."
+   ]
+  },
+  "§ 7050": {
+   "title": "",
+   "objectives": [
+    "The vendor uses personal information only for the contracted purposes and permitted internal uses.",
+    "It does not perform cross-context behavioral advertising.",
+    "It cooperates with cybersecurity audits and risk assessments and complies with consumer requests."
+   ]
+  },
+  "§ 7051": {
+   "title": "",
+   "objectives": [
+    "The contract contains every term required by § 7051(a).",
+    "The business purposes are specific, not a generic reference to the contract.",
+    "The business carries out due diligence, since never enforcing or auditing may defeat reliance on the contract."
+   ]
+  },
+  "§ 7052": {
+   "title": "",
+   "objectives": [
+    "Third parties honor deletion, opt-out and limit requests passed to them, and use information only as the contract allows."
+   ]
+  },
+  "§ 7053": {
+   "title": "",
+   "objectives": [
+    "Third-party contracts state specific purposes, CCPA compliance, verification rights, notice of inability to comply and the right to stop unauthorized use."
+   ]
+  },
+  "§ 7060": {
+   "title": "",
+   "objectives": [
+    "A documented, risk-based verification method avoids collecting unnecessary or sensitive information."
+   ]
+  },
+  "§ 7061": {
+   "title": "",
+   "objectives": [
+    "Password-protected accounts are used for verification only with re-authentication and fraud checks."
+   ]
+  },
+  "§ 7062": {
+   "title": "",
+   "objectives": [
+    "Non-accountholders are verified to a reasonable, or reasonably high, degree of certainty according to the request."
+   ]
+  },
+  "§ 7063": {
+   "title": "",
+   "objectives": [
+    "Authorized agents are accepted with proportionate proof of permission."
+   ]
+  },
+  "§ 7070": {
+   "title": "",
+   "objectives": [
+    "Verified parental consent is obtained before selling or sharing information of children under 13."
+   ]
+  },
+  "§ 7071": {
+   "title": "",
+   "objectives": [
+    "An opt-in process exists for consumers aged 13 to 15, with notice of the right to opt out later."
+   ]
+  },
+  "§ 7072": {
+   "title": "",
+   "objectives": [
+    "The privacy policy describes the processes for consumers under 16."
+   ]
+  },
+  "§ 7080": {
+   "title": "",
+   "objectives": [
+    "Price or service differences are reasonably related to the value of the data and are not discriminatory."
+   ]
+  },
+  "§ 7081": {
+   "title": "",
+   "objectives": [
+    "The value of consumer data is calculated in good faith using a listed method, and the method is documented."
+   ]
+  },
+  "§ 7100": {
+   "title": "",
+   "objectives": [
+    "Everyone handling consumer requests is trained on the CCPA and its regulations."
+   ]
+  },
+  "§ 7101": {
+   "title": "",
+   "objectives": [
+    "Request records are kept for at least 24 months, secured, and used for no other purpose."
+   ]
+  },
+  "§ 7102": {
+   "title": "",
+   "objectives": [
+    "Businesses handling information of 10 million or more consumers compile and publish annual request metrics."
+   ]
+  },
+  "§ 7120": {
+   "title": "",
+   "objectives": [
+    "The business has determined whether its processing presents significant risk that requires a cybersecurity audit."
+   ]
+  },
+  "§ 7121": {
+   "title": "",
+   "objectives": [
+    "The first and subsequent annual audit reports meet the applicable deadline with no gap in coverage."
+   ]
+  },
+  "§ 7122": {
+   "title": "",
+   "objectives": [
+    "The auditor is qualified, objective and independent.",
+    "The vendor gives the auditor all relevant facts.",
+    "Findings rest on evidence rather than management assertions, and records are kept for five years."
+   ]
+  },
+  "§ 7123": {
+   "title": "",
+   "objectives": [
+    "The audit assesses each applicable program component, including authentication, encryption, access control, inventory, configuration, scanning, logging, training, vendor oversight, retention and incident response.",
+    "The report documents gaps, the remediation plan and breach notifications."
+   ]
+  },
+  "§ 7124": {
+   "title": "",
+   "objectives": [
+    "An executive submits the annual certification of audit completion to the Agency."
+   ]
+  },
+  "§ 7150": {
+   "title": "",
+   "objectives": [
+    "Processing that triggers a risk assessment is identified, including sale or sharing, sensitive information, ADMT for significant decisions, and training of certain technologies."
+   ]
+  },
+  "§ 7151": {
+   "title": "",
+   "objectives": [
+    "Employees whose duties include the processing take part in the assessment."
+   ]
+  },
+  "§ 7152": {
+   "title": "",
+   "objectives": [
+    "The assessment documents purpose, categories, operations, benefits, negative impacts, safeguards and approval.",
+    "The decision whether to proceed is recorded with its approvers."
+   ]
+  },
+  "§ 7153": {
+   "title": "",
+   "objectives": [
+    "Recipients of technology trained on personal information get the facts they need for their own risk assessments."
+   ]
+  },
+  "§ 7154": {
+   "title": "",
+   "objectives": [
+    "Processing is restricted or prohibited where privacy risks outweigh the benefits."
+   ]
+  },
+  "§ 7155": {
+   "title": "",
+   "objectives": [
+    "Assessments are completed before processing, reviewed at least every three years, updated after material changes, and retained as required."
+   ]
+  },
+  "§ 7156": {
+   "title": "",
+   "objectives": [
+    "An assessment reused for comparable processing or another law covers every CCPA element."
+   ]
+  },
+  "§ 7157": {
+   "title": "",
+   "objectives": [
+    "Required risk assessment information is submitted to the Agency on time, and full reports are available on request."
+   ]
+  },
+  "§ 7200": {
+   "title": "",
+   "objectives": [
+    "Uses of ADMT for significant decisions are identified and brought into compliance by the applicable date."
+   ]
+  },
+  "§ 7220": {
+   "title": "",
+   "objectives": [
+    "A pre-use notice explains the specific purpose, how the ADMT works, and the rights to opt out and access."
+   ]
+  },
+  "§ 7221": {
+   "title": "",
+   "objectives": [
+    "Consumers can opt out of ADMT for significant decisions, or a valid exception such as human appeal applies.",
+    "Processing stops within 15 business days and service providers are notified."
+   ]
+  },
+  "§ 7222": {
+   "title": "",
+   "objectives": [
+    "Consumers can learn the purpose, logic and outcome of ADMT decisions about them."
+   ]
+  },
+  "§ 7300": {
+   "title": "",
+   "objectives": [
+    "Complaint handling staff know that sworn complaints can lead to Agency action."
+   ]
+  },
+  "§ 7301": {
+   "title": "",
+   "objectives": [
+    "Records are kept that would allow a response to an Agency investigation."
+   ]
+  },
+  "§ 7302": {
+   "title": "",
+   "objectives": [
+    "A process exists to respond to a notice of probable cause proceedings."
+   ]
+  },
+  "§ 7303": {
+   "title": "",
+   "objectives": [
+    "Stipulated orders and their obligations are disclosed and tracked."
+   ]
+  },
+  "§ 7304": {
+   "title": "",
+   "objectives": [
+    "The organization, and vendors that hold its data, can support an announced or unannounced Agency audit."
+   ]
+  }
+ }
+}

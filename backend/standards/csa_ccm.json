@@ -1,0 +1,3770 @@
+{
+  "standard_id": "CSA_CCM",
+  "name": "CSA Cloud Controls Matrix (SaaS / PaaS / IaaS)",
+  "version": "v4.0",
+  "category": "Cloud Security",
+  "source": "CSA CCM v4 control numbering. Requirement text and objectives are original summaries written for this platform, not the publisher's text; consult the licensed publication for authoritative wording.",
+  "controls": [
+    {
+      "control_id": "A&A-01",
+      "title": "Audit and Assurance Policy and Procedures",
+      "control_family": "Audit & Assurance (A&A)",
+      "requirement": "Document, approve, communicate and maintain audit and assurance policies, procedures and standards, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assurance and tracked remediation, consistent with CSA CCM A&A-01."
+    },
+    {
+      "control_id": "A&A-02",
+      "title": "Independent Assessments",
+      "control_family": "Audit & Assurance (A&A)",
+      "requirement": "Carry out independent audits and assessments against relevant standards at least annually.",
+      "objectives": [
+        "The latest independent report is under 12 months old and covers the client service.",
+        "Assessors are independent and qualified."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assurance and tracked remediation, consistent with CSA CCM A&A-02."
+    },
+    {
+      "control_id": "A&A-03",
+      "title": "Risk Based Planning Assessment",
+      "control_family": "Audit & Assurance (A&A)",
+      "requirement": "Plan independent audits according to risk.",
+      "objectives": [
+        "The audit plan ranks areas by risk."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assurance and tracked remediation, consistent with CSA CCM A&A-03."
+    },
+    {
+      "control_id": "A&A-04",
+      "title": "Requirements Compliance",
+      "control_family": "Audit & Assurance (A&A)",
+      "requirement": "Verify compliance with the standards, regulations, contracts and statutes that apply to the audit.",
+      "objectives": [
+        "Audit criteria list every applicable standard, law and contract."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assurance and tracked remediation, consistent with CSA CCM A&A-04."
+    },
+    {
+      "control_id": "A&A-05",
+      "title": "Audit Management Process",
+      "control_family": "Audit & Assurance (A&A)",
+      "requirement": "Run an audit management process covering planning, risk analysis, control assessment, conclusions, remediation schedules, reporting and review of past reports.",
+      "objectives": [
+        "The process documents planning, analysis, conclusions, remediation and reporting."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assurance and tracked remediation, consistent with CSA CCM A&A-05."
+    },
+    {
+      "control_id": "A&A-06",
+      "title": "Remediation",
+      "control_family": "Audit & Assurance (A&A)",
+      "requirement": "Maintain a risk-based corrective action plan for audit findings, and report remediation status to stakeholders.",
+      "objectives": [
+        "Findings have owners, dates and status.",
+        "Stakeholders receive remediation updates."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assurance and tracked remediation, consistent with CSA CCM A&A-06."
+    },
+    {
+      "control_id": "AIS-01",
+      "title": "Application and Interface Security Policy and Procedures",
+      "control_family": "Application & Interface Security (AIS)",
+      "requirement": "Document, approve, communicate and maintain application security policies and procedures, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure development and application testing, consistent with CSA CCM AIS-01."
+    },
+    {
+      "control_id": "AIS-02",
+      "title": "Application Security Baseline Requirements",
+      "control_family": "Application & Interface Security (AIS)",
+      "requirement": "Set, document and maintain baseline requirements for securing different applications.",
+      "objectives": [
+        "Baselines exist for each application type and are applied."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure development and application testing, consistent with CSA CCM AIS-02."
+    },
+    {
+      "control_id": "AIS-03",
+      "title": "Application Security Metrics",
+      "control_family": "Application & Interface Security (AIS)",
+      "requirement": "Define and use technical and operational metrics that match business, security and compliance needs.",
+      "objectives": [
+        "Metrics are defined, reported and acted on."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure development and application testing, consistent with CSA CCM AIS-03."
+    },
+    {
+      "control_id": "AIS-04",
+      "title": "Secure Application Design and Development",
+      "control_family": "Application & Interface Security (AIS)",
+      "requirement": "Run a secure development life cycle for application design, development, deployment and operation. For multi-tenant services this includes strict tenant isolation at the database, compute and API layers.",
+      "objectives": [
+        "Security activities are evidenced at each life cycle stage.",
+        "Tenant isolation is designed, tested and included in penetration tests."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require explicit logical tenant isolation warranties and annual isolation pen-test verification."
+    },
+    {
+      "control_id": "AIS-05",
+      "title": "Automated Application Security Testing",
+      "control_family": "Application & Interface Security (AIS)",
+      "requirement": "Test new and changed applications against security acceptance criteria, automating where possible.",
+      "objectives": [
+        "Security tests run in the pipeline and block releases that fail the criteria."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure development and application testing, consistent with CSA CCM AIS-05."
+    },
+    {
+      "control_id": "AIS-06",
+      "title": "Automated Secure Application Deployment",
+      "control_family": "Application & Interface Security (AIS)",
+      "requirement": "Deploy applications in a secure, standardized and compliant way, automating where possible.",
+      "objectives": [
+        "Deployments are automated, repeatable and approved."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure development and application testing, consistent with CSA CCM AIS-06."
+    },
+    {
+      "control_id": "AIS-07",
+      "title": "Application Vulnerability Remediation",
+      "control_family": "Application & Interface Security (AIS)",
+      "requirement": "Fix application security vulnerabilities through a defined process, automating where possible.",
+      "objectives": [
+        "Vulnerabilities are fixed within defined deadlines."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure development and application testing, consistent with CSA CCM AIS-07."
+    },
+    {
+      "control_id": "BCR-01",
+      "title": "Business Continuity Management Policy and Procedures",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Document, approve, communicate and maintain business continuity and resilience policies, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-01."
+    },
+    {
+      "control_id": "BCR-02",
+      "title": "Risk Assessment and Impact Analysis",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Determine the impact of disruptions and risks to set criteria for continuity and resilience strategies.",
+      "objectives": [
+        "A business impact analysis sets RTO and RPO for the client service."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-02."
+    },
+    {
+      "control_id": "BCR-03",
+      "title": "Business Continuity Strategy",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Set strategies to reduce the impact of, withstand and recover from disruptions within risk appetite.",
+      "objectives": [
+        "Strategies match the impact analysis and risk appetite."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-03."
+    },
+    {
+      "control_id": "BCR-04",
+      "title": "Business Continuity Planning",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Maintain a continuity plan based on the resilience strategies.",
+      "objectives": [
+        "The plan covers people, facilities, technology and suppliers."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-04."
+    },
+    {
+      "control_id": "BCR-05",
+      "title": "Documentation",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Develop, identify and acquire documentation that supports continuity plans, make it available to authorized stakeholders, and review it periodically.",
+      "objectives": [
+        "Continuity documents are available during an outage to those who need them."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-05."
+    },
+    {
+      "control_id": "BCR-06",
+      "title": "Business Continuity Exercises",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Exercise and test continuity plans at least annually and after significant changes.",
+      "objectives": [
+        "A test in the last 12 months met its objectives, and gaps were addressed."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-06."
+    },
+    {
+      "control_id": "BCR-07",
+      "title": "Communication",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Establish communication with stakeholders as part of continuity procedures.",
+      "objectives": [
+        "Client and stakeholder contacts and messages are prepared."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-07."
+    },
+    {
+      "control_id": "BCR-08",
+      "title": "Backup",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Back up cloud data periodically, protect its confidentiality, integrity and availability, and verify that it can be restored.",
+      "objectives": [
+        "Backups are encrypted and isolated.",
+        "Restore tests succeeded."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-08."
+    },
+    {
+      "control_id": "BCR-09",
+      "title": "Disaster Response Plan",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Maintain a disaster response plan for natural and man-made disasters, updated at least annually and after significant change.",
+      "objectives": [
+        "The plan is approved and updated within the year."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-09."
+    },
+    {
+      "control_id": "BCR-10",
+      "title": "Response Plan Exercise",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Exercise the disaster response plan annually or after significant change, including local emergency authorities where possible.",
+      "objectives": [
+        "Exercise results and improvements are recorded."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-10."
+    },
+    {
+      "control_id": "BCR-11",
+      "title": "Equipment Redundancy",
+      "control_family": "Business Continuity Management & Operational Resilience (BCR)",
+      "requirement": "Support critical equipment with redundant equipment placed at a reasonable minimum distance, following industry standards.",
+      "objectives": [
+        "Redundant equipment is separated by a suitable distance and tested."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set RTO and RPO commitments and require annual continuity testing, consistent with CSA CCM BCR-11."
+    },
+    {
+      "control_id": "CCC-01",
+      "title": "Change Management Policy and Procedures",
+      "control_family": "Change Control & Configuration Management (CCC)",
+      "requirement": "Document, approve, communicate and maintain policies for managing risks of changes to assets, whether managed internally or externally, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require controlled changes and advance notice of material changes, consistent with CSA CCM CCC-01."
+    },
+    {
+      "control_id": "CCC-02",
+      "title": "Quality Testing",
+      "control_family": "Change Control & Configuration Management (CCC)",
+      "requirement": "Follow a defined quality change control, approval and testing process with baselines, testing and release standards.",
+      "objectives": [
+        "Sampled changes show testing and approval before release."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require controlled changes and advance notice of material changes, consistent with CSA CCM CCC-02."
+    },
+    {
+      "control_id": "CCC-03",
+      "title": "Change Management Technology",
+      "control_family": "Change Control & Configuration Management (CCC)",
+      "requirement": "Manage the risks of applying changes to organizational assets, whether managed internally or externally.",
+      "objectives": [
+        "Changes to assets are risk-assessed and recorded."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require controlled changes and advance notice of material changes, consistent with CSA CCM CCC-03."
+    },
+    {
+      "control_id": "CCC-04",
+      "title": "Unauthorized Change Protection",
+      "control_family": "Change Control & Configuration Management (CCC)",
+      "requirement": "Restrict unauthorized addition, removal, update and management of assets.",
+      "objectives": [
+        "Only authorized staff can change production assets."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require controlled changes and advance notice of material changes, consistent with CSA CCM CCC-04."
+    },
+    {
+      "control_id": "CCC-05",
+      "title": "Change Agreements",
+      "control_family": "Change Control & Configuration Management (CCC)",
+      "requirement": "Limit changes that directly affect customer environments to explicitly authorized requests in service agreements.",
+      "objectives": [
+        "Agreements state which changes need customer authorization."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require controlled changes and advance notice of material changes, consistent with CSA CCM CCC-05."
+    },
+    {
+      "control_id": "CCC-06",
+      "title": "Change Management Baseline",
+      "control_family": "Change Control & Configuration Management (CCC)",
+      "requirement": "Set change management baselines for all authorized changes to assets.",
+      "objectives": [
+        "Baselines are documented for authorized changes."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require controlled changes and advance notice of material changes, consistent with CSA CCM CCC-06."
+    },
+    {
+      "control_id": "CCC-07",
+      "title": "Detection of Baseline Deviation",
+      "control_family": "Change Control & Configuration Management (CCC)",
+      "requirement": "Detect deviations from the baseline and notify stakeholders promptly.",
+      "objectives": [
+        "Deviation alerts reach stakeholders promptly."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require controlled changes and advance notice of material changes, consistent with CSA CCM CCC-07."
+    },
+    {
+      "control_id": "CCC-08",
+      "title": "Exception Management",
+      "control_family": "Change Control & Configuration Management (CCC)",
+      "requirement": "Manage exceptions, including emergencies, in the change and configuration process, aligned with the policy exception process.",
+      "objectives": [
+        "Emergency changes are documented and reviewed afterwards."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require controlled changes and advance notice of material changes, consistent with CSA CCM CCC-08."
+    },
+    {
+      "control_id": "CCC-09",
+      "title": "Change Restoration",
+      "control_family": "Change Control & Configuration Management (CCC)",
+      "requirement": "Define and maintain a process to roll back to a known good state after errors or security concerns.",
+      "objectives": [
+        "Rollback procedures are defined and tested."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require controlled changes and advance notice of material changes, consistent with CSA CCM CCC-09."
+    },
+    {
+      "control_id": "CEK-01",
+      "title": "Encryption and Key Management Policy and Procedures",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Document, approve, communicate and maintain cryptography, encryption and key management policies, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-01."
+    },
+    {
+      "control_id": "CEK-02",
+      "title": "CEK Roles and Responsibilities",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Define and implement roles and responsibilities for cryptography, encryption and key management.",
+      "objectives": [
+        "Key custodians and approvers are named, with duties separated."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-02."
+    },
+    {
+      "control_id": "CEK-03",
+      "title": "Data Encryption",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Protect data at rest and in transit using cryptographic libraries certified to approved standards.",
+      "objectives": [
+        "Client data is encrypted at rest and in transit.",
+        "Cryptographic modules hold current validation certificates."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Specify FIPS 140-2/3 KMS key separation and optional BYOK support."
+    },
+    {
+      "control_id": "CEK-04",
+      "title": "Encryption Algorithm",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Use encryption algorithms suited to data classification, risk and usability of the technology.",
+      "objectives": [
+        "Approved algorithms and key lengths are documented and enforced."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-04."
+    },
+    {
+      "control_id": "CEK-05",
+      "title": "Encryption Change Management",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Use a standard change process that covers review, approval, implementation and communication of cryptographic changes.",
+      "objectives": [
+        "Cryptographic changes show review and approval."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-05."
+    },
+    {
+      "control_id": "CEK-06",
+      "title": "Encryption Change Cost Benefit Analysis",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Manage cryptographic changes with full account of downstream effects, including residual risk, cost and benefit.",
+      "objectives": [
+        "Change records include impact, residual risk, cost and benefit."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-06."
+    },
+    {
+      "control_id": "CEK-07",
+      "title": "Encryption Risk Management",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Run an encryption and key management risk program covering assessment, treatment, context, monitoring and feedback.",
+      "objectives": [
+        "Encryption risks are assessed, treated and monitored."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-07."
+    },
+    {
+      "control_id": "CEK-08",
+      "title": "Customer Key Management Capability",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Providers must let customers manage their own data encryption keys.",
+      "objectives": [
+        "Customer-managed keys are available and documented."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-08."
+    },
+    {
+      "control_id": "CEK-09",
+      "title": "Encryption and Key Management Audit",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Audit encryption and key management systems, policies and processes in proportion to risk, at least annually and after security events.",
+      "objectives": [
+        "The latest key management audit is within 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-09."
+    },
+    {
+      "control_id": "CEK-10",
+      "title": "Key Generation",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Generate keys with industry-accepted libraries, specifying the algorithm strength and random number generator.",
+      "objectives": [
+        "Key generation uses approved random number generators."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-10."
+    },
+    {
+      "control_id": "CEK-11",
+      "title": "Key Purpose",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Manage secret and private keys that are provisioned for a unique purpose.",
+      "objectives": [
+        "Each key has a single documented purpose."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-11."
+    },
+    {
+      "control_id": "CEK-12",
+      "title": "Key Rotation",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Rotate keys according to a calculated cryptoperiod that considers disclosure risk and legal requirements.",
+      "objectives": [
+        "Cryptoperiods are defined, and rotation records match them."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-12."
+    },
+    {
+      "control_id": "CEK-13",
+      "title": "Key Revocation",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Revoke and remove keys before the end of their cryptoperiod when compromised or when an entity leaves.",
+      "objectives": [
+        "Revocation procedures are defined and tested."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-13."
+    },
+    {
+      "control_id": "CEK-14",
+      "title": "Key Destruction",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Destroy keys stored outside a secure environment and revoke keys in hardware security modules when no longer needed.",
+      "objectives": [
+        "Key destruction is recorded and complete."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-14."
+    },
+    {
+      "control_id": "CEK-15",
+      "title": "Key Activation",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Create keys in a pre-activated state when generated but not yet authorized for use.",
+      "objectives": [
+        "Pre-activated keys cannot be used until authorized."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-15."
+    },
+    {
+      "control_id": "CEK-16",
+      "title": "Key Suspension",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Monitor, review and approve key transitions to and from suspension.",
+      "objectives": [
+        "Suspension changes are approved and logged."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-16."
+    },
+    {
+      "control_id": "CEK-17",
+      "title": "Key Deactivation",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Deactivate keys at the end of their cryptoperiod.",
+      "objectives": [
+        "Expired keys are deactivated on time."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-17."
+    },
+    {
+      "control_id": "CEK-18",
+      "title": "Key Archival",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Manage archived keys in a secure repository with least-privilege access.",
+      "objectives": [
+        "Archived keys are protected with least-privilege access."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-18."
+    },
+    {
+      "control_id": "CEK-19",
+      "title": "Key Compromise",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Use compromised keys to encrypt only in controlled circumstances, and afterwards only to decrypt, never to encrypt.",
+      "objectives": [
+        "Procedures limit use of compromised keys to decryption."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-19."
+    },
+    {
+      "control_id": "CEK-20",
+      "title": "Key Recovery",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Assess the risk of operational continuity against the risk of exposing keying material if control of keys is lost.",
+      "objectives": [
+        "Recovery decisions weigh continuity against exposure."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-20."
+    },
+    {
+      "control_id": "CEK-21",
+      "title": "Key Inventory Management",
+      "control_family": "Cryptography, Encryption & Key Management (CEK)",
+      "requirement": "Track and report all cryptographic materials and changes in their status.",
+      "objectives": [
+        "The inventory lists all keys and certificates with status."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require validated encryption and managed keys, consistent with CSA CCM CEK-21."
+    },
+    {
+      "control_id": "DCS-01",
+      "title": "Off-Site Equipment Disposal Policy and Procedures",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Maintain policies for secure disposal of equipment used off-site. Where equipment is not physically destroyed, render data unrecoverable. Review at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-01."
+    },
+    {
+      "control_id": "DCS-02",
+      "title": "Off-Site Transfer Authorization Policy and Procedures",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Maintain policies for moving hardware, software or data off-site that require written or cryptographically verifiable authorization, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-02."
+    },
+    {
+      "control_id": "DCS-03",
+      "title": "Secure Area Policy and Procedures",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Maintain policies for a safe and secure working environment in offices, rooms and facilities, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-03."
+    },
+    {
+      "control_id": "DCS-04",
+      "title": "Secure Media Transportation Policy and Procedures",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Maintain policies for secure transport of physical media, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-04."
+    },
+    {
+      "control_id": "DCS-05",
+      "title": "Assets Classification",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Classify and document physical and logical assets according to business risk.",
+      "objectives": [
+        "Assets are classified by business risk."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-05."
+    },
+    {
+      "control_id": "DCS-06",
+      "title": "Assets Cataloguing and Tracking",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Catalogue and track all relevant physical and logical assets at provider sites in a secured system.",
+      "objectives": [
+        "Physical assets match the catalogue in a sample."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-06."
+    },
+    {
+      "control_id": "DCS-07",
+      "title": "Controlled Access Points",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Use physical perimeters to protect people, data and systems, with controls between administrative, processing and storage areas.",
+      "objectives": [
+        "Perimeters and barriers separate areas by sensitivity."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-07."
+    },
+    {
+      "control_id": "DCS-08",
+      "title": "Equipment Identification",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Use equipment identification as a method of connection authentication.",
+      "objectives": [
+        "Unidentified equipment cannot connect."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-08."
+    },
+    {
+      "control_id": "DCS-09",
+      "title": "Secure Area Authorization",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Allow only authorized people into secure areas, control all entry and exit points, and retain access records.",
+      "objectives": [
+        "Entry and exit records are retained and reviewed."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-09."
+    },
+    {
+      "control_id": "DCS-10",
+      "title": "Surveillance System",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Operate surveillance at the external perimeter and all entry and exit points to detect unauthorized attempts.",
+      "objectives": [
+        "Cameras cover the perimeter and all entry and exit points."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-10."
+    },
+    {
+      "control_id": "DCS-11",
+      "title": "Unauthorized Access Response Training",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Train data center staff to respond to unauthorized entry or exit attempts.",
+      "objectives": [
+        "Training records cover data center staff."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-11."
+    },
+    {
+      "control_id": "DCS-12",
+      "title": "Cabling Security",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Protect power and telecommunication cables from interception, interference and damage at all facilities.",
+      "objectives": [
+        "Cabling is protected and inspected."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-12."
+    },
+    {
+      "control_id": "DCS-13",
+      "title": "Environmental Systems",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Maintain and test environmental controls that keep temperature and humidity within accepted ranges.",
+      "objectives": [
+        "Environmental controls are monitored and tested."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-13."
+    },
+    {
+      "control_id": "DCS-14",
+      "title": "Secure Utilities",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Secure, monitor, maintain and test utility services at planned intervals.",
+      "objectives": [
+        "Utilities are tested at planned intervals."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-14."
+    },
+    {
+      "control_id": "DCS-15",
+      "title": "Equipment Location",
+      "control_family": "Datacenter Security (DCS)",
+      "requirement": "Keep critical equipment away from locations with a high probability of environmental risk events.",
+      "objectives": [
+        "Site risk assessments support equipment locations."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical and environmental protections at all data centers, consistent with CSA CCM DCS-15."
+    },
+    {
+      "control_id": "DSP-01",
+      "title": "Security and Privacy Policy and Procedures",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Maintain policies for classification, protection and handling of data through its life cycle under applicable law, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-01."
+    },
+    {
+      "control_id": "DSP-02",
+      "title": "Secure Disposal",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Dispose of data from storage media with accepted methods so that it cannot be recovered by forensic means.",
+      "objectives": [
+        "Disposal follows a recognized sanitization standard, with certificates."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-02."
+    },
+    {
+      "control_id": "DSP-03",
+      "title": "Data Inventory",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Maintain an inventory of at least sensitive and personal data.",
+      "objectives": [
+        "The inventory includes client personal and sensitive data."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-03."
+    },
+    {
+      "control_id": "DSP-04",
+      "title": "Data Classification",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Classify data by type and sensitivity.",
+      "objectives": [
+        "Client data has an assigned classification."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-04."
+    },
+    {
+      "control_id": "DSP-05",
+      "title": "Data Flow Documentation",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Document what data is processed, stored or transmitted and where, reviewed at least annually and after change.",
+      "objectives": [
+        "Data flow diagrams are current and include subprocessors."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-05."
+    },
+    {
+      "control_id": "DSP-06",
+      "title": "Data Ownership and Stewardship",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Document ownership and stewardship of relevant personal and sensitive data, reviewed at least annually.",
+      "objectives": [
+        "Each data set has a named owner and steward."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-06."
+    },
+    {
+      "control_id": "DSP-07",
+      "title": "Data Protection by Design and Default",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Build systems, products and practices on security by design and industry best practice.",
+      "objectives": [
+        "Security requirements are part of design."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-07."
+    },
+    {
+      "control_id": "DSP-08",
+      "title": "Data Privacy by Design and Default",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Build systems, products and practices on privacy by design, with privacy settings on by default as law requires.",
+      "objectives": [
+        "Default settings protect privacy."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-08."
+    },
+    {
+      "control_id": "DSP-09",
+      "title": "Data Protection Impact Assessment",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Carry out a data protection impact assessment to evaluate risks of processing personal data under applicable law.",
+      "objectives": [
+        "Impact assessments exist for high-risk processing."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-09."
+    },
+    {
+      "control_id": "DSP-10",
+      "title": "Sensitive Data Transfer",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Protect transfers of personal or sensitive data from unauthorized access, and process only within scope as law permits.",
+      "objectives": [
+        "Transfers are encrypted, authorized and lawful across borders."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-10."
+    },
+    {
+      "control_id": "DSP-11",
+      "title": "Personal Data Access, Reversal, Rectification and Deletion",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Let data subjects request access to, change or deletion of their personal data under applicable law.",
+      "objectives": [
+        "Requests can be fulfilled within legal and contractual deadlines."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-11."
+    },
+    {
+      "control_id": "DSP-12",
+      "title": "Limitation of Purpose in Personal Data Processing",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Process personal data only for the purposes declared to the data subject and as law allows.",
+      "objectives": [
+        "Processing records match the declared purposes."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-12."
+    },
+    {
+      "control_id": "DSP-13",
+      "title": "Personal Data Sub-processing",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Control the transfer and sub-processing of personal data within the service supply chain under applicable law.",
+      "objectives": [
+        "Sub-processing terms meet legal requirements."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-13."
+    },
+    {
+      "control_id": "DSP-14",
+      "title": "Disclosure of Data Sub-processors",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Disclose details of any sub-processor's access to personal or sensitive data to the data owner before processing starts.",
+      "objectives": [
+        "The sub-processor list is complete, and notice is given before changes."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-14."
+    },
+    {
+      "control_id": "DSP-15",
+      "title": "Limitation of Production Data Use",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Obtain the data owner's authorization and manage the risk before using production data in non-production environments.",
+      "objectives": [
+        "Production data is absent from test systems, or approved and masked."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-15."
+    },
+    {
+      "control_id": "DSP-16",
+      "title": "Data Retention and Deletion",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Retain, archive and delete data according to business requirements and applicable law.",
+      "objectives": [
+        "Retention and deletion settings match the contract."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-16."
+    },
+    {
+      "control_id": "DSP-17",
+      "title": "Sensitive Data Protection",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Protect sensitive data throughout its life cycle.",
+      "objectives": [
+        "Protections cover creation, use, sharing, storage and disposal."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-17."
+    },
+    {
+      "control_id": "DSP-18",
+      "title": "Disclosure Notification",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Have a procedure for handling law enforcement requests for personal data, and notify customers unless prohibited.",
+      "objectives": [
+        "The procedure requires legal review and customer notice."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-18."
+    },
+    {
+      "control_id": "DSP-19",
+      "title": "Data Location",
+      "control_family": "Data Security & Privacy Lifecycle Management (DSP)",
+      "requirement": "Specify and document the physical locations of data, including where it is processed or backed up.",
+      "objectives": [
+        "All storage, processing and backup locations are listed."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data life cycle protections and privacy support in the DPA, consistent with CSA CCM DSP-19."
+    },
+    {
+      "control_id": "GRC-01",
+      "title": "Governance Program Policy and Procedures",
+      "control_family": "Governance, Risk & Compliance (GRC)",
+      "requirement": "Maintain information governance policies sponsored by leadership, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a governed risk and compliance program with an accountable owner, consistent with CSA CCM GRC-01."
+    },
+    {
+      "control_id": "GRC-02",
+      "title": "Risk Management Program",
+      "control_family": "Governance, Risk & Compliance (GRC)",
+      "requirement": "Run a documented, leadership-sponsored enterprise risk program to identify, evaluate, own, treat and accept cloud security and privacy risks.",
+      "objectives": [
+        "Risks are recorded with owners and treatment.",
+        "Leadership reviews the program."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a governed risk and compliance program with an accountable owner, consistent with CSA CCM GRC-02."
+    },
+    {
+      "control_id": "GRC-03",
+      "title": "Organizational Policy Reviews",
+      "control_family": "Governance, Risk & Compliance (GRC)",
+      "requirement": "Review all relevant policies and procedures at least annually and after substantial change.",
+      "objectives": [
+        "All policies were reviewed within 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a governed risk and compliance program with an accountable owner, consistent with CSA CCM GRC-03."
+    },
+    {
+      "control_id": "GRC-04",
+      "title": "Policy Exception Process",
+      "control_family": "Governance, Risk & Compliance (GRC)",
+      "requirement": "Follow an approved exception process whenever a deviation from policy occurs.",
+      "objectives": [
+        "Exceptions are approved, time-limited and tracked."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a governed risk and compliance program with an accountable owner, consistent with CSA CCM GRC-04."
+    },
+    {
+      "control_id": "GRC-05",
+      "title": "Information Security Program",
+      "control_family": "Governance, Risk & Compliance (GRC)",
+      "requirement": "Run an information security program that covers all relevant CCM domains.",
+      "objectives": [
+        "The program maps to every relevant CCM domain."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a governed risk and compliance program with an accountable owner, consistent with CSA CCM GRC-05."
+    },
+    {
+      "control_id": "GRC-06",
+      "title": "Governance Responsibility Model",
+      "control_family": "Governance, Risk & Compliance (GRC)",
+      "requirement": "Define and document roles and responsibilities for governance, risk and assurance programs.",
+      "objectives": [
+        "A responsibility model names accountable roles."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a governed risk and compliance program with an accountable owner, consistent with CSA CCM GRC-06."
+    },
+    {
+      "control_id": "GRC-07",
+      "title": "Information System Regulatory Mapping",
+      "control_family": "Governance, Risk & Compliance (GRC)",
+      "requirement": "Identify and document all relevant standards, regulations, legal, contractual and statutory requirements.",
+      "objectives": [
+        "The register of requirements is complete and current."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a governed risk and compliance program with an accountable owner, consistent with CSA CCM GRC-07."
+    },
+    {
+      "control_id": "GRC-08",
+      "title": "Special Interest Groups",
+      "control_family": "Governance, Risk & Compliance (GRC)",
+      "requirement": "Maintain contact with cloud-related special interest groups and similar entities.",
+      "objectives": [
+        "Memberships or contacts are active."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a governed risk and compliance program with an accountable owner, consistent with CSA CCM GRC-08."
+    },
+    {
+      "control_id": "HRS-01",
+      "title": "Background Screening Policy and Procedures",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Maintain policies for background checks of new staff, contractors and third parties in proportion to data access and risk, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-01."
+    },
+    {
+      "control_id": "HRS-02",
+      "title": "Acceptable Use of Technology Policy and Procedures",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Maintain policies on acceptable use of organizationally owned or managed assets, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-02."
+    },
+    {
+      "control_id": "HRS-03",
+      "title": "Clean Desk Policy and Procedures",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Maintain policies requiring that unattended workspaces show no confidential data, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-03."
+    },
+    {
+      "control_id": "HRS-04",
+      "title": "Remote and Home Working Policy and Procedures",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Maintain policies to protect information accessed, processed or stored at remote sites, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-04."
+    },
+    {
+      "control_id": "HRS-05",
+      "title": "Asset Returns",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Document procedures for return of organizational assets by terminated employees.",
+      "objectives": [
+        "Sampled leavers returned all assets."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-05."
+    },
+    {
+      "control_id": "HRS-06",
+      "title": "Employment Termination",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Document and communicate roles and responsibilities for changes in employment.",
+      "objectives": [
+        "Joiner, mover and leaver duties are defined."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-06."
+    },
+    {
+      "control_id": "HRS-07",
+      "title": "Employment Agreement Process",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Have employees sign an agreement before they get access to systems and assets.",
+      "objectives": [
+        "Signed agreements predate access."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-07."
+    },
+    {
+      "control_id": "HRS-08",
+      "title": "Employment Agreement Content",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Include terms on adherence to information governance and security policies in employment agreements.",
+      "objectives": [
+        "Agreements include security policy terms."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-08."
+    },
+    {
+      "control_id": "HRS-09",
+      "title": "Personnel Roles and Responsibilities",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Document and communicate employees' security and privacy roles and responsibilities.",
+      "objectives": [
+        "Roles and responsibilities are documented and acknowledged."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-09."
+    },
+    {
+      "control_id": "HRS-10",
+      "title": "Non-Disclosure Agreements",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Identify, document and review confidentiality requirements at planned intervals.",
+      "objectives": [
+        "Signed NDAs cover staff and contractors with client data access."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-10."
+    },
+    {
+      "control_id": "HRS-11",
+      "title": "Security Awareness Training",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Maintain a security awareness training program for all employees with regular updates.",
+      "objectives": [
+        "Completion rates for the last year are tracked."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-11."
+    },
+    {
+      "control_id": "HRS-12",
+      "title": "Personal and Sensitive Data Awareness and Training",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Give employees with access to sensitive or personal data suitable training and regular updates.",
+      "objectives": [
+        "Staff handling personal data completed data protection training."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-12."
+    },
+    {
+      "control_id": "HRS-13",
+      "title": "Compliance User Responsibility",
+      "control_family": "Human Resources (HRS)",
+      "requirement": "Make employees aware of their duty to know and comply with policies and legal obligations.",
+      "objectives": [
+        "Staff acknowledge their compliance duties."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training, consistent with CSA CCM HRS-13."
+    },
+    {
+      "control_id": "IAM-01",
+      "title": "Identity and Access Management Policy and Procedures",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Maintain identity and access management policies, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-01."
+    },
+    {
+      "control_id": "IAM-02",
+      "title": "Strong Password Policy and Procedures",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Maintain strong password policies, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-02."
+    },
+    {
+      "control_id": "IAM-03",
+      "title": "Identity Inventory",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Manage, store and review system identities and their level of access.",
+      "objectives": [
+        "The identity inventory covers people and systems with access levels."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-03."
+    },
+    {
+      "control_id": "IAM-04",
+      "title": "Separation of Duties",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Apply separation of duties when implementing system access.",
+      "objectives": [
+        "Conflicting access combinations are prevented or detected."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-04."
+    },
+    {
+      "control_id": "IAM-05",
+      "title": "Least Privilege",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Apply least privilege when implementing system access.",
+      "objectives": [
+        "Sampled access matches job need."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-05."
+    },
+    {
+      "control_id": "IAM-06",
+      "title": "User Access Provisioning",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Follow a process that authorizes, records and communicates access changes to data and assets.",
+      "objectives": [
+        "Access requests show approval and records."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-06."
+    },
+    {
+      "control_id": "IAM-07",
+      "title": "User Access Changes and Revocation",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Remove or change access promptly for movers and leavers.",
+      "objectives": [
+        "Leaver access was removed within the defined time."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-07."
+    },
+    {
+      "control_id": "IAM-08",
+      "title": "User Access Review",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Review and revalidate access for least privilege and separation of duties at a frequency that matches risk.",
+      "objectives": [
+        "Reviews were completed on schedule, and exceptions fixed."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-08."
+    },
+    {
+      "control_id": "IAM-09",
+      "title": "Segregation of Privileged Access Roles",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Separate administrative access to data, encryption and key management, and logging.",
+      "objectives": [
+        "No single role controls data, keys and logs."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-09."
+    },
+    {
+      "control_id": "IAM-10",
+      "title": "Management of Privileged Access Roles",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Grant privileged roles for a limited time and prevent accumulation of segregated privileges.",
+      "objectives": [
+        "Privileged access is time-limited and recorded."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-10."
+    },
+    {
+      "control_id": "IAM-11",
+      "title": "CSCs Approval for Agreed Privileged Access Roles",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Let customers take part, where applicable, in granting agreed high-risk privileged access.",
+      "objectives": [
+        "Customer approval is available for agreed high-risk access."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-11."
+    },
+    {
+      "control_id": "IAM-12",
+      "title": "Safeguard Logs Integrity",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Make the logging infrastructure read-only for all with write access, including privileged roles, and control the ability to disable it through segregation of duties and break-glass procedures.",
+      "objectives": [
+        "Logs cannot be changed or disabled by administrators without detection."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-12."
+    },
+    {
+      "control_id": "IAM-13",
+      "title": "Uniquely Identifiable Users",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Identify users through unique IDs, or associate each user ID with an individual.",
+      "objectives": [
+        "No shared accounts are in use without attribution."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-13."
+    },
+    {
+      "control_id": "IAM-14",
+      "title": "Strong Authentication",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Authenticate access to systems and data with MFA, at least for privileged users and sensitive data. Use certificates or an equivalent for system identities.",
+      "objectives": [
+        "MFA is enforced for privileged and sensitive access.",
+        "System identities use certificates or an equivalent."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-14."
+    },
+    {
+      "control_id": "IAM-15",
+      "title": "Passwords Management",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Manage passwords securely.",
+      "objectives": [
+        "Passwords are hashed, vaulted and never sent in clear text."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-15."
+    },
+    {
+      "control_id": "IAM-16",
+      "title": "Authorization Mechanisms",
+      "control_family": "Identity & Access Management (IAM)",
+      "requirement": "Verify that access to data and system functions is authorized.",
+      "objectives": [
+        "Authorization checks are tested, including at API level."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege access, MFA and regular access reviews, consistent with CSA CCM IAM-16."
+    },
+    {
+      "control_id": "IPY-01",
+      "title": "Interoperability and Portability Policy and Procedures",
+      "control_family": "Interoperability & Portability (IPY)",
+      "requirement": "Maintain policies on communication between interfaces, information processing, development portability, and data exchange and persistence, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require export in standard formats and exit assistance, consistent with CSA CCM IPY-01."
+    },
+    {
+      "control_id": "IPY-02",
+      "title": "Application Interface Availability",
+      "control_family": "Interoperability & Portability (IPY)",
+      "requirement": "Give customers application interfaces to retrieve their data programmatically for interoperability and portability.",
+      "objectives": [
+        "Documented APIs let the client retrieve all its data."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require export in standard formats and exit assistance, consistent with CSA CCM IPY-02."
+    },
+    {
+      "control_id": "IPY-03",
+      "title": "Secure Interoperability and Portability Management",
+      "control_family": "Interoperability & Portability (IPY)",
+      "requirement": "Use cryptographically secure, standard network protocols for managing, importing and exporting data.",
+      "objectives": [
+        "Imports and exports use secure, standard protocols."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require export in standard formats and exit assistance, consistent with CSA CCM IPY-03."
+    },
+    {
+      "control_id": "IPY-04",
+      "title": "Data Portability Contractual Obligations",
+      "control_family": "Interoperability & Portability (IPY)",
+      "requirement": "Include terms in agreements on customers' access to data at termination: format, storage period, scope and deletion policy.",
+      "objectives": [
+        "The contract states format, retention, scope and deletion at termination."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require export in standard formats and exit assistance, consistent with CSA CCM IPY-04."
+    },
+    {
+      "control_id": "IVS-01",
+      "title": "Infrastructure and Virtualization Security Policy and Procedures",
+      "control_family": "Infrastructure & Virtualization Security (IVS)",
+      "requirement": "Maintain infrastructure and virtualization security policies, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require segmentation and hardened infrastructure, consistent with CSA CCM IVS-01."
+    },
+    {
+      "control_id": "IVS-02",
+      "title": "Capacity and Resource Planning",
+      "control_family": "Infrastructure & Virtualization Security (IVS)",
+      "requirement": "Plan and monitor availability, quality and capacity of resources to deliver the required performance.",
+      "objectives": [
+        "Capacity is monitored and forecast."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require segmentation and hardened infrastructure, consistent with CSA CCM IVS-02."
+    },
+    {
+      "control_id": "IVS-03",
+      "title": "Network Security",
+      "control_family": "Infrastructure & Virtualization Security (IVS)",
+      "requirement": "Monitor, encrypt and restrict communication between environments to authenticated and authorized connections, as the business justifies. Review the configuration at least annually, supported by documented justification of allowed services.",
+      "objectives": [
+        "Firewall and network rules are justified and reviewed annually.",
+        "Traffic between environments is encrypted and authenticated."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Document IaaS/PaaS Shared Responsibility Matrix and VPC isolation guarantees."
+    },
+    {
+      "control_id": "IVS-04",
+      "title": "OS Hardening and Base Controls",
+      "control_family": "Infrastructure & Virtualization Security (IVS)",
+      "requirement": "Harden host and guest operating systems, hypervisors and the infrastructure control plane according to best practice, supported by technical controls.",
+      "objectives": [
+        "Hosts, hypervisors and containers meet hardening baselines."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require segmentation and hardened infrastructure, consistent with CSA CCM IVS-04."
+    },
+    {
+      "control_id": "IVS-05",
+      "title": "Production and Non-Production Environments",
+      "control_family": "Infrastructure & Virtualization Security (IVS)",
+      "requirement": "Separate production and non-production environments.",
+      "objectives": [
+        "Environments use separate accounts, networks and credentials."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require segmentation and hardened infrastructure, consistent with CSA CCM IVS-05."
+    },
+    {
+      "control_id": "IVS-06",
+      "title": "Segmentation and Segregation",
+      "control_family": "Infrastructure & Virtualization Security (IVS)",
+      "requirement": "Design, deploy and configure applications and infrastructure so that provider and customer access, and access between tenants, are segmented, monitored and restricted.",
+      "objectives": [
+        "Tenant isolation is tested independently."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require segmentation and hardened infrastructure, consistent with CSA CCM IVS-06."
+    },
+    {
+      "control_id": "IVS-07",
+      "title": "Migration to Cloud Environments",
+      "control_family": "Infrastructure & Virtualization Security (IVS)",
+      "requirement": "Use secure, encrypted and approved channels when migrating servers, services, applications or data to the cloud.",
+      "objectives": [
+        "Migration channels are encrypted and approved."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require segmentation and hardened infrastructure, consistent with CSA CCM IVS-07."
+    },
+    {
+      "control_id": "IVS-08",
+      "title": "Network Architecture Documentation",
+      "control_family": "Infrastructure & Virtualization Security (IVS)",
+      "requirement": "Identify and document high-risk environments.",
+      "objectives": [
+        "High-risk environments appear in network documentation."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require segmentation and hardened infrastructure, consistent with CSA CCM IVS-08."
+    },
+    {
+      "control_id": "IVS-09",
+      "title": "Network Defense",
+      "control_family": "Infrastructure & Virtualization Security (IVS)",
+      "requirement": "Apply defense-in-depth techniques to protect against, detect and respond promptly to network attacks.",
+      "objectives": [
+        "DDoS protection, intrusion detection and filtering are active."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require segmentation and hardened infrastructure, consistent with CSA CCM IVS-09."
+    },
+    {
+      "control_id": "LOG-01",
+      "title": "Logging and Monitoring Policy and Procedures",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Maintain logging and monitoring policies, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-01."
+    },
+    {
+      "control_id": "LOG-02",
+      "title": "Audit Logs Protection",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Ensure the security and retention of audit logs.",
+      "objectives": [
+        "Retention meets contract and legal requirements.",
+        "Logs are encrypted and tamper-evident."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-02."
+    },
+    {
+      "control_id": "LOG-03",
+      "title": "Security Monitoring and Alerting",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Monitor security events in applications and infrastructure, and alert responsible stakeholders based on defined metrics.",
+      "objectives": [
+        "Alerts are defined, tuned and handled around the clock."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-03."
+    },
+    {
+      "control_id": "LOG-04",
+      "title": "Audit Logs Access and Accountability",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Restrict audit log access to authorized staff and keep records that identify who accessed them.",
+      "objectives": [
+        "Access to logs is limited and itself logged."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-04."
+    },
+    {
+      "control_id": "LOG-05",
+      "title": "Audit Logs Monitoring and Response",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Monitor audit logs for activity outside expected patterns, and review and act on anomalies through a defined process.",
+      "objectives": [
+        "Anomalies are investigated and documented."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-05."
+    },
+    {
+      "control_id": "LOG-06",
+      "title": "Clock Synchronization",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Use a reliable time source across all relevant systems.",
+      "objectives": [
+        "All systems use an approved time source."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-06."
+    },
+    {
+      "control_id": "LOG-07",
+      "title": "Logging Scope",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Decide which information, metadata and system events are logged, and review the scope at least annually or when threats change.",
+      "objectives": [
+        "Logging scope was reviewed within the year."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-07."
+    },
+    {
+      "control_id": "LOG-08",
+      "title": "Log Records",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Generate audit records that contain relevant security information.",
+      "objectives": [
+        "Records show who, what, when, where and outcome."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-08."
+    },
+    {
+      "control_id": "LOG-09",
+      "title": "Log Protection",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Protect audit records from unauthorized access, change and deletion.",
+      "objectives": [
+        "Log changes and deletions are prevented or detected."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-09."
+    },
+    {
+      "control_id": "LOG-10",
+      "title": "Encryption Monitoring and Reporting",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Monitor and report on cryptographic operations, encryption and key management.",
+      "objectives": [
+        "Cryptographic operations are monitored and reported."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-10."
+    },
+    {
+      "control_id": "LOG-11",
+      "title": "Transaction/Activity Logging",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Log and monitor key life cycle events so that use of keys can be audited.",
+      "objectives": [
+        "Key life cycle events can be audited."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-11."
+    },
+    {
+      "control_id": "LOG-12",
+      "title": "Access Control Logs",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Monitor and log physical access with an auditable access control system.",
+      "objectives": [
+        "Physical access logs can be audited."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-12."
+    },
+    {
+      "control_id": "LOG-13",
+      "title": "Failures and Anomalies Reporting",
+      "control_family": "Logging & Monitoring (LOG)",
+      "requirement": "Report monitoring system anomalies and failures and notify the accountable party immediately.",
+      "objectives": [
+        "Logging failures raise an immediate alert."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected logs, monitoring and log availability to the client, consistent with CSA CCM LOG-13."
+    },
+    {
+      "control_id": "SEF-01",
+      "title": "Security Incident Management Policy and Procedures",
+      "control_family": "Security Incident Management, E-Discovery & Cloud Forensics (SEF)",
+      "requirement": "Maintain policies for security incident management, e-discovery and cloud forensics, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require contractual breach notification and forensic cooperation, consistent with CSA CCM SEF-01."
+    },
+    {
+      "control_id": "SEF-02",
+      "title": "Service Management Policy and Procedures",
+      "control_family": "Security Incident Management, E-Discovery & Cloud Forensics (SEF)",
+      "requirement": "Maintain policies for timely management of security incidents, reviewed at least annually.",
+      "objectives": [
+        "Response time targets are defined and met."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require contractual breach notification and forensic cooperation, consistent with CSA CCM SEF-02."
+    },
+    {
+      "control_id": "SEF-03",
+      "title": "Incident Response Plans",
+      "control_family": "Security Incident Management, E-Discovery & Cloud Forensics (SEF)",
+      "requirement": "Maintain a security incident response plan that involves relevant internal departments, affected customers and critical supply chain relationships.",
+      "objectives": [
+        "The plan includes customers and critical suppliers.",
+        "The plan was approved within the year."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require contractual breach notification and forensic cooperation, consistent with CSA CCM SEF-03."
+    },
+    {
+      "control_id": "SEF-04",
+      "title": "Incident Response Testing",
+      "control_family": "Security Incident Management, E-Discovery & Cloud Forensics (SEF)",
+      "requirement": "Test incident response plans at planned intervals and after significant change.",
+      "objectives": [
+        "The latest test and improvements are documented."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require contractual breach notification and forensic cooperation, consistent with CSA CCM SEF-04."
+    },
+    {
+      "control_id": "SEF-05",
+      "title": "Incident Response Metrics",
+      "control_family": "Security Incident Management, E-Discovery & Cloud Forensics (SEF)",
+      "requirement": "Set and monitor metrics for security incidents.",
+      "objectives": [
+        "Metrics such as time to detect and contain are tracked."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require contractual breach notification and forensic cooperation, consistent with CSA CCM SEF-05."
+    },
+    {
+      "control_id": "SEF-06",
+      "title": "Event Triage Processes",
+      "control_family": "Security Incident Management, E-Discovery & Cloud Forensics (SEF)",
+      "requirement": "Define processes that support triage of security-related events.",
+      "objectives": [
+        "Triage criteria and severity levels are applied."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require contractual breach notification and forensic cooperation, consistent with CSA CCM SEF-06."
+    },
+    {
+      "control_id": "SEF-07",
+      "title": "Security Breach Notification",
+      "control_family": "Security Incident Management, E-Discovery & Cloud Forensics (SEF)",
+      "requirement": "Define and implement breach notification. Report actual and assumed breaches, including supply chain breaches, according to SLAs and law.",
+      "objectives": [
+        "Notification timing meets the contract and law.",
+        "Supply chain breaches are included."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require contractual breach notification and forensic cooperation, consistent with CSA CCM SEF-07."
+    },
+    {
+      "control_id": "SEF-08",
+      "title": "Points of Contact Maintenance",
+      "control_family": "Security Incident Management, E-Discovery & Cloud Forensics (SEF)",
+      "requirement": "Maintain contacts with regulators, law enforcement and other legal authorities.",
+      "objectives": [
+        "Contacts are current."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require contractual breach notification and forensic cooperation, consistent with CSA CCM SEF-08."
+    },
+    {
+      "control_id": "STA-01",
+      "title": "SSRM Policy and Procedures",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Maintain policies for applying the shared security responsibility model (SSRM), reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-01."
+    },
+    {
+      "control_id": "STA-02",
+      "title": "SSRM Supply Chain",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Apply, document and manage the SSRM throughout the supply chain for the cloud service.",
+      "objectives": [
+        "Shared responsibilities are documented for each supplier layer."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-02."
+    },
+    {
+      "control_id": "STA-03",
+      "title": "SSRM Guidance",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Give customers SSRM guidance on how it applies throughout the supply chain.",
+      "objectives": [
+        "Customers receive clear responsibility guidance."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-03."
+    },
+    {
+      "control_id": "STA-04",
+      "title": "SSRM Control Ownership",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "State shared ownership and applicability of all CCM controls under the SSRM for the service.",
+      "objectives": [
+        "Each CCM control is marked as provider, customer or shared."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-04."
+    },
+    {
+      "control_id": "STA-05",
+      "title": "SSRM Documentation Review",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Review and validate SSRM documentation for all cloud services used.",
+      "objectives": [
+        "SSRM documents for upstream cloud services were reviewed."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-05."
+    },
+    {
+      "control_id": "STA-06",
+      "title": "SSRM Control Implementation",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Implement, operate and assess the parts of the SSRM for which the organization is responsible.",
+      "objectives": [
+        "Controls owned by the organization are implemented and assessed."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-06."
+    },
+    {
+      "control_id": "STA-07",
+      "title": "Supply Chain Inventory",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Maintain an inventory of all supply chain relationships.",
+      "objectives": [
+        "The inventory includes all subprocessors and critical suppliers."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-07."
+    },
+    {
+      "control_id": "STA-08",
+      "title": "Supply Chain Risk Management",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Have providers periodically review risk factors for all organizations in their supply chain.",
+      "objectives": [
+        "Supplier risk reviews are current."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-08."
+    },
+    {
+      "control_id": "STA-09",
+      "title": "Primary Service and Contractual Agreement",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Include agreed terms in customer agreements: scope and location, security requirements, change management, logging, incident and communication procedures, audit rights, termination, interoperability and privacy.",
+      "objectives": [
+        "The agreement contains every listed term."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-09."
+    },
+    {
+      "control_id": "STA-10",
+      "title": "Supply Chain Agreement Review",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Review agreements between providers and customers at least annually.",
+      "objectives": [
+        "Agreements were reviewed within the year."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-10."
+    },
+    {
+      "control_id": "STA-11",
+      "title": "Internal Compliance Testing",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Run internal assessments of standards, policies, procedures and SLA conformity at least annually.",
+      "objectives": [
+        "Internal assessment results are available."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-11."
+    },
+    {
+      "control_id": "STA-12",
+      "title": "Supply Chain Service Agreement Compliance",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Require all supply chain providers to comply with security, confidentiality, access, privacy, audit, personnel and service level requirements.",
+      "objectives": [
+        "Supplier contracts contain the required obligations."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-12."
+    },
+    {
+      "control_id": "STA-13",
+      "title": "Supply Chain Governance Review",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Periodically review the IT governance policies of supply chain partners.",
+      "objectives": [
+        "Partner governance reviews are recorded."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-13."
+    },
+    {
+      "control_id": "STA-14",
+      "title": "Supply Chain Data Security Assessment",
+      "control_family": "Supply Chain Management, Transparency & Accountability (STA)",
+      "requirement": "Periodically run security assessments of all organizations in the supply chain.",
+      "objectives": [
+        "Supplier security assessments are current."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require subprocessor transparency and flow-down, consistent with CSA CCM STA-14."
+    },
+    {
+      "control_id": "TVM-01",
+      "title": "Threat and Vulnerability Management Policy and Procedures",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Maintain policies to identify, report and prioritize remediation of vulnerabilities, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-01."
+    },
+    {
+      "control_id": "TVM-02",
+      "title": "Malware Protection Policy and Procedures",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Maintain policies to protect against malware on managed assets, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-02."
+    },
+    {
+      "control_id": "TVM-03",
+      "title": "Vulnerability Remediation Schedule",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Enable scheduled and emergency responses to vulnerabilities based on identified risk.",
+      "objectives": [
+        "Deadlines by severity are defined and met.",
+        "Emergency patching is defined."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-03."
+    },
+    {
+      "control_id": "TVM-04",
+      "title": "Detection Updates",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Update detection tools, threat signatures and indicators of compromise at least weekly.",
+      "objectives": [
+        "Detection content is updated at least weekly."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-04."
+    },
+    {
+      "control_id": "TVM-05",
+      "title": "External Library Vulnerabilities",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Identify updates for applications that use third-party or open source libraries, according to the vulnerability management policy.",
+      "objectives": [
+        "Software composition analysis identifies vulnerable libraries."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-05."
+    },
+    {
+      "control_id": "TVM-06",
+      "title": "Penetration Testing",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Arrange periodic penetration tests by independent third parties.",
+      "objectives": [
+        "An independent test was completed within 12 months, and findings were closed."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-06."
+    },
+    {
+      "control_id": "TVM-07",
+      "title": "Vulnerability Identification",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Detect vulnerabilities on managed assets at least monthly.",
+      "objectives": [
+        "Scans run at least monthly on all assets."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-07."
+    },
+    {
+      "control_id": "TVM-08",
+      "title": "Vulnerability Prioritization",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Prioritize remediation by risk, using an industry-recognized framework.",
+      "objectives": [
+        "Prioritization uses a recognized scheme such as CVSS or EPSS."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-08."
+    },
+    {
+      "control_id": "TVM-09",
+      "title": "Vulnerability Management Reporting",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Track and report vulnerability identification and remediation, including stakeholder notification.",
+      "objectives": [
+        "Remediation status is reported to stakeholders."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-09."
+    },
+    {
+      "control_id": "TVM-10",
+      "title": "Vulnerability Management Metrics",
+      "control_family": "Threat & Vulnerability Management (TVM)",
+      "requirement": "Set, monitor and report metrics for vulnerability identification and remediation.",
+      "objectives": [
+        "Metrics show remediation performance over time."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Set severity-based remediation deadlines and require penetration test summaries, consistent with CSA CCM TVM-10."
+    },
+    {
+      "control_id": "UEM-01",
+      "title": "Endpoint Devices Policy and Procedures",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Maintain policies for all endpoints, reviewed at least annually.",
+      "objectives": [
+        "The policy and procedures are approved, communicated and in use.",
+        "The latest review took place within the last 12 months."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-01."
+    },
+    {
+      "control_id": "UEM-02",
+      "title": "Application and Service Approval",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Keep a list of approved services, applications and sources that endpoints may use to access or store organizational data.",
+      "objectives": [
+        "Unapproved applications are blocked or detected."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-02."
+    },
+    {
+      "control_id": "UEM-03",
+      "title": "Compatibility",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Validate endpoint compatibility with operating systems and applications.",
+      "objectives": [
+        "Compatibility testing is recorded."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-03."
+    },
+    {
+      "control_id": "UEM-04",
+      "title": "Endpoint Inventory",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Maintain an inventory of all endpoints that store or access company data.",
+      "objectives": [
+        "The inventory matches managed devices."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-04."
+    },
+    {
+      "control_id": "UEM-05",
+      "title": "Endpoint Management",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Enforce policies and controls on all endpoints allowed to access systems or handle organizational data.",
+      "objectives": [
+        "Unmanaged devices cannot reach client data."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-05."
+    },
+    {
+      "control_id": "UEM-06",
+      "title": "Automatic Lock Screen",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Configure automatic lock screens on all relevant interactive endpoints.",
+      "objectives": [
+        "Lock screens activate after the defined period."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-06."
+    },
+    {
+      "control_id": "UEM-07",
+      "title": "Operating Systems",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Manage endpoint operating system, patch and application changes through change management.",
+      "objectives": [
+        "Endpoints run supported, patched systems."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-07."
+    },
+    {
+      "control_id": "UEM-08",
+      "title": "Storage Encryption",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Protect information on managed endpoints with storage encryption.",
+      "objectives": [
+        "Disk encryption is enforced and reported."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-08."
+    },
+    {
+      "control_id": "UEM-09",
+      "title": "Anti-Malware Detection and Prevention",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Configure managed endpoints with anti-malware detection and prevention.",
+      "objectives": [
+        "Anti-malware or EDR is active on all endpoints."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-09."
+    },
+    {
+      "control_id": "UEM-10",
+      "title": "Software Firewall",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Configure managed endpoints with software firewalls.",
+      "objectives": [
+        "Endpoint firewalls are enforced."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-10."
+    },
+    {
+      "control_id": "UEM-11",
+      "title": "Data Loss Prevention",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Configure managed endpoints with data loss prevention according to risk.",
+      "objectives": [
+        "DLP rules cover client data."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-11."
+    },
+    {
+      "control_id": "UEM-12",
+      "title": "Remote Locate",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Enable remote location of all managed mobile endpoints.",
+      "objectives": [
+        "Remote locate is enabled."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-12."
+    },
+    {
+      "control_id": "UEM-13",
+      "title": "Remote Wipe",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Be able to delete company data remotely on managed endpoints.",
+      "objectives": [
+        "Remote wipe is enabled and tested."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-13."
+    },
+    {
+      "control_id": "UEM-14",
+      "title": "Third-Party Endpoint Security Posture",
+      "control_family": "Universal Endpoint Management (UEM)",
+      "requirement": "Keep suitable technical and contractual controls for third-party endpoints with access to organizational assets.",
+      "objectives": [
+        "Third-party devices meet defined requirements before access."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed, encrypted endpoints for staff with client data access, consistent with CSA CCM UEM-14."
+    }
+  ]
+}

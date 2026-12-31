@@ -1,0 +1,366 @@
+{
+  "standard_id": "CMMC_L1",
+  "name": "CMMC Level 1 (Foundational)",
+  "version": "CMMC 2.0 (32 CFR Part 170)",
+  "category": "Defense Industrial Base",
+  "source": "FAR 52.204-21(b)(1) via eCFR; objectives from SP 800-171A as mapped by 32 CFR 170.15, with FCI substituted for CUI.",
+  "controls": [
+    {
+      "control_id": "AC.L1-b.1.i",
+      "title": "Authorized Access Control",
+      "control_family": "Access Control",
+      "requirement": "Limit information system access to authorized users, processes acting on behalf of authorized users, or devices (including other information systems).",
+      "objectives": [
+        "3.1.1[a]: authorized users are identified.",
+        "3.1.1[b]: processes acting on behalf of authorized users are identified.",
+        "3.1.1[c]: devices (including other systems) authorized to connect to the system are identified.",
+        "3.1.1[d]: system access is limited to authorized users.",
+        "3.1.1[e]: system access is limited to processes acting on behalf of authorized users.",
+        "3.1.1[f]: system access is limited to authorized devices (including other systems)."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with FAR 52.204-21(b)(1)(i)."
+    },
+    {
+      "control_id": "AC.L1-b.1.ii",
+      "title": "Transaction & Function Control",
+      "control_family": "Access Control",
+      "requirement": "Limit information system access to the types of transactions and functions that authorized users are permitted to execute.",
+      "objectives": [
+        "3.1.2[a]: the types of transactions and functions that authorized users are permitted to execute are defined",
+        "3.1.2[b]: system access is limited to the defined types of transactions and functions for authorized users."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with FAR 52.204-21(b)(1)(ii)."
+    },
+    {
+      "control_id": "AC.L1-b.1.iii",
+      "title": "External Connections",
+      "control_family": "Access Control",
+      "requirement": "Verify and control/limit connections to and use of external information systems.",
+      "objectives": [
+        "3.1.20[a]: connections to external systems are identified.",
+        "3.1.20[b]: use of external systems is identified.",
+        "3.1.20[c]: connections to external systems are verified.",
+        "3.1.20[d]: use of external systems is verified.",
+        "3.1.20[e]: connections to external systems are controlled/limited.",
+        "3.1.20[f]: use of external systems is controlled/limited."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with FAR 52.204-21(b)(1)(iii)."
+    },
+    {
+      "control_id": "AC.L1-b.1.iv",
+      "title": "Control Public Information",
+      "control_family": "Access Control",
+      "requirement": "Control information posted or processed on publicly accessible information systems.",
+      "objectives": [
+        "3.1.22[a]: individuals authorized to post or process information on publicly accessible systems are identified.",
+        "3.1.22[b]: procedures to ensure FCI is not posted or processed on publicly accessible systems are identified.",
+        "3.1.22[c]: a review process in in place prior to posting of any content to publicly accessible systems.",
+        "3.1.22[d]: content on publicly accessible information systems is reviewed to ensure that it does not include FCI.",
+        "3.1.22[e]: mechanisms are in place to remove and address improper posting of FCI."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with FAR 52.204-21(b)(1)(iv)."
+    },
+    {
+      "control_id": "IA.L1-b.1.v",
+      "title": "Identification",
+      "control_family": "Identification and Authentication",
+      "requirement": "Identify information system users, processes acting on behalf of users, or devices.",
+      "objectives": [
+        "3.5.1[a]: system users are identified.",
+        "3.5.1[b]: processes acting on behalf of users are identified.",
+        "3.5.1[c]: devices accessing the system are identified."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with FAR 52.204-21(b)(1)(v)."
+    },
+    {
+      "control_id": "IA.L1-b.1.vi",
+      "title": "Authentication",
+      "control_family": "Identification and Authentication",
+      "requirement": "Authenticate (or verify) the identities of those users, processes, or devices, as a prerequisite to allowing access to organizational information systems.",
+      "objectives": [
+        "3.5.2[a]: the identity of each user is authenticated or verified as a prerequisite to system access.",
+        "3.5.2[b]: the identity of each process acting on behalf of a user is authenticated or verified as a prerequisite to system access.",
+        "3.5.2[c]: the identity of each device accessing or connecting to the system is authenticated or verified as a prerequisite to system access."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with FAR 52.204-21(b)(1)(vi)."
+    },
+    {
+      "control_id": "MP.L1-b.1.vii",
+      "title": "Media Disposal",
+      "control_family": "Media Protection",
+      "requirement": "Sanitize or destroy information system media containing Federal Contract Information before disposal or release for reuse.",
+      "objectives": [
+        "3.8.3[a]: system media containing FCI is sanitized or destroyed before disposal.",
+        "3.8.3[b]: system media containing FCI is sanitized before it is released for reuse."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with FAR 52.204-21(b)(1)(vii)."
+    },
+    {
+      "control_id": "PE.L1-b.1.viii",
+      "title": "Limit Physical Access",
+      "control_family": "Personnel Security",
+      "requirement": "Limit physical access to organizational information systems, equipment, and the respective operating environments to authorized individuals.",
+      "objectives": [
+        "3.10.1[a]: authorized individuals allowed physical access are identified.",
+        "3.10.1[b]: physical access to organizational systems is limited to authorized individuals.",
+        "3.10.1[c]: physical access to equipment is limited to authorized individuals.",
+        "3.10.1[d]: physical access to operating environments is limited to authorized individuals."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening before access, same-day revocation at termination and flow-down to contractors, consistent with FAR 52.204-21(b)(1)(viii)."
+    },
+    {
+      "control_id": "PE.L1-b.1.ix",
+      "title": "Manage Visitors & Physical Access",
+      "control_family": "Physical Protection",
+      "requirement": "Escort visitors and monitor visitor activity; maintain audit logs of physical access; and control and manage physical access devices.",
+      "objectives": [
+        "3.10.3[a]: visitors are escorted.",
+        "3.10.3[b]: visitor activity is monitored.",
+        "3.10.4: audit logs of physical access are maintained.",
+        "3.10.5[a]: physical access devices are identified.",
+        "3.10.5[b]: physical access devices are controlled.",
+        "3.10.5[c]: physical access devices are managed."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled, logged facility access and environmental safeguards, including at hosting providers, consistent with FAR 52.204-21(b)(1)(ix)."
+    },
+    {
+      "control_id": "SC.L1-b.1.x",
+      "title": "Boundary Protection",
+      "control_family": "System and Communications Protection",
+      "requirement": "Monitor, control, and protect organizational communications (i.e., information transmitted or received by organizational information systems) at the external boundaries and key internal boundaries of the information systems.",
+      "objectives": [
+        "3.13.1[a]: the external system boundary is defined.",
+        "3.13.1[b]: key internal system boundaries are defined.",
+        "3.13.1[c]: communications are monitored at the external system boundary.",
+        "3.13.1[d]: communications are monitored at key internal boundaries.",
+        "3.13.1[e]: communications are controlled at the external system boundary.",
+        "3.13.1[f]: communications are controlled at key internal boundaries.",
+        "3.13.1[g]: communications are protected at the external system boundary.",
+        "3.13.1[h]: communications are protected at key internal boundaries."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with FAR 52.204-21(b)(1)(x)."
+    },
+    {
+      "control_id": "SC.L1-b.1.xi",
+      "title": "Public-Access System Separation",
+      "control_family": "System and Communications Protection",
+      "requirement": "Implement subnetworks for publicly accessible system components that are physically or logically separated from internal networks.",
+      "objectives": [
+        "3.13.5[a]: publicly accessible system components are identified.",
+        "3.13.5[b]: subnetworks for publicly accessible system components are physically or logically separated from internal networks."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with FAR 52.204-21(b)(1)(xi)."
+    },
+    {
+      "control_id": "SI.L1-b.1.xii",
+      "title": "Flaw Remediation",
+      "control_family": "System and Information Integrity",
+      "requirement": "Identify, report, and correct information and information system flaws in a timely manner.",
+      "objectives": [
+        "3.14.1[a]: the time within which to identify system flaws is specified.",
+        "3.14.1[b]: system flaws are identified within the specified time frame.",
+        "3.14.1[c]: the time within which to report system flaws is specified.",
+        "3.14.1[d]: system flaws are reported within the specified time frame.",
+        "3.14.1[e]: the time within which to correct system flaws is specified.",
+        "3.14.1[f]: system flaws are corrected within the specified time frame."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with FAR 52.204-21(b)(1)(xii)."
+    },
+    {
+      "control_id": "SI.L1-b.1.xiii",
+      "title": "Malicious Code Protection",
+      "control_family": "System and Information Integrity",
+      "requirement": "Provide protection from malicious code at appropriate locations within organizational information systems.",
+      "objectives": [
+        "3.14.2[a]: designated locations for malicious code protection are identified.",
+        "3.14.2[b]: protection from malicious code at designated locations is provided."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with FAR 52.204-21(b)(1)(xiii)."
+    },
+    {
+      "control_id": "SI.L1-b.1.xiv",
+      "title": "Update Malicious Code Protection",
+      "control_family": "System and Information Integrity",
+      "requirement": "Update malicious code protection mechanisms when new releases are available.",
+      "objectives": [
+        "3.14.4: malicious code protection mechanisms are updated when new releases are available."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with FAR 52.204-21(b)(1)(xiv)."
+    },
+    {
+      "control_id": "SI.L1-b.1.xv",
+      "title": "System & File Scanning",
+      "control_family": "System and Information Integrity",
+      "requirement": "Perform periodic scans of the information system and real-time scans of files from external sources as files are downloaded, opened, or executed.",
+      "objectives": [
+        "3.14.5[a]: the frequency for malicious code scans is defined.",
+        "3.14.5[b]: malicious code scans are performed with the defined frequency.",
+        "3.14.5[c]: real-time malicious code scans of files from external sources as files are downloaded, opened, or executed are performed."
+      ],
+      "baseline_tags": [
+        "L1"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with FAR 52.204-21(b)(1)(xv)."
+    }
+  ]
+}

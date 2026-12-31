@@ -1,0 +1,71 @@
+{
+  "standard_id": "PRIVACY",
+  "name": "Global Privacy Baseline (GDPR / CCPA-CPRA / ISO 27701)",
+  "version": "2026.1",
+  "category": "Privacy & Data Protection",
+  "source": "Platform baseline carried over from the original catalog. See GDPR and CCPA_CPRA for full legal text.",
+  "controls": [
+    {
+      "control_id": "PRIV-01",
+      "title": "Data Processing Agreement (GDPR Art. 28 / CPRA Service Provider)",
+      "control_family": "Contracts & Transfers",
+      "requirement": "Processing of personal data must be governed by a binding DPA defining purpose limitation, explicit 'No Sale/Sharing' CPRA terms, and cross-border transfer safeguards (SCCs).",
+      "objectives": [
+        "A signed DPA defines purpose limits and processing instructions.",
+        "CPRA \"No Sale/Sharing\" terms are present where California data is processed.",
+        "Valid transfer safeguards, such as SCCs, cover each cross-border transfer."
+      ],
+      "baseline_tags": [],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Execute Standard DPA with EU SCCs and California CPRA 'Service Provider / No Sale' addendum."
+    },
+    {
+      "control_id": "PRIV-02",
+      "title": "Data Subject Rights (DSR) & Deletion SLA",
+      "control_family": "Data Subject Rights",
+      "requirement": "Vendor must support access, correction, opt-out, and deletion requests for personal data within 30 days (GDPR/CCPA statutory windows).",
+      "objectives": [
+        "Access, correction, opt-out and deletion requests are supported.",
+        "Requests are completed within 30 days.",
+        "Requests received directly by the vendor are passed to the client."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add 15-day Vendor DSR Assistance SLA to DPA to meet 30/45-day statutory deadlines."
+    },
+    {
+      "control_id": "PRIV-03",
+      "title": "Data Minimization, Retention & Pseudonymization (GDPR Art. 32)",
+      "control_family": "Data Lifecycle",
+      "requirement": "Personal data must be minimized to stated business purposes, masked/pseudonymized in non-production environments, and purged per documented retention schedules.",
+      "objectives": [
+        "Data collected is limited to the stated business purposes.",
+        "Personal data is masked or pseudonymized in non-production environments.",
+        "Data is purged according to a documented retention schedule."
+      ],
+      "baseline_tags": [],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Prohibit use of live production PII in staging/dev environments and set explicit retention limits."
+    }
+  ]
+}

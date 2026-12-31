@@ -1,0 +1,2526 @@
+{
+  "standard_id": "CMMC_L2",
+  "name": "CMMC Level 2 (Advanced)",
+  "version": "CMMC 2.0 (32 CFR Part 170)",
+  "category": "Defense Industrial Base",
+  "source": "SP 800-171 Rev. 2 requirements and SP 800-171A objectives; practice names from the DoD CMMC Level 2 Assessment Guide; severity follows the 5/3/1 point values in 32 CFR 170.24.",
+  "controls": [
+    {
+      "control_id": "AC.L2-3.1.1",
+      "title": "Authorized Access Control",
+      "control_family": "Access Control",
+      "requirement": "Limit system access to authorized users, processes acting on behalf of authorized users, and devices (including other systems).",
+      "objectives": [
+        "3.1.1[a]: authorized users are identified.",
+        "3.1.1[b]: processes acting on behalf of authorized users are identified.",
+        "3.1.1[c]: devices (including other systems) authorized to connect to the system are identified.",
+        "3.1.1[d]: system access is limited to authorized users.",
+        "3.1.1[e]: system access is limited to processes acting on behalf of authorized users.",
+        "3.1.1[f]: system access is limited to authorized devices (including other systems)."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.1."
+    },
+    {
+      "control_id": "AC.L2-3.1.2",
+      "title": "Transaction & Function Control",
+      "control_family": "Access Control",
+      "requirement": "Limit system access to the types of transactions and functions that authorized users are permitted to execute.",
+      "objectives": [
+        "3.1.2[a]: the types of transactions and functions that authorized users are permitted to execute are defined",
+        "3.1.2[b]: system access is limited to the defined types of transactions and functions for authorized users."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.2."
+    },
+    {
+      "control_id": "AC.L2-3.1.3",
+      "title": "Control CUI Flow",
+      "control_family": "Access Control",
+      "requirement": "Control the flow of CUI in accordance with approved authorizations.",
+      "objectives": [
+        "3.1.3[a]: information flow control policies are defined.",
+        "3.1.3[b]: methods and enforcement mechanisms for controlling the flow of CUI are defined.",
+        "3.1.3[c]: designated sources and destinations (e.g., networks, individuals, and devices) for CUI within systems and between interconnected systems are identified.",
+        "3.1.3[d]: authorizations for controlling the flow of CUI are defined.",
+        "3.1.3[e]: approved authorizations for controlling the flow of CUI are enforced."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.3."
+    },
+    {
+      "control_id": "AC.L2-3.1.4",
+      "title": "Separation of Duties",
+      "control_family": "Access Control",
+      "requirement": "Separate the duties of individuals to reduce the risk of malevolent activity without collusion.",
+      "objectives": [
+        "3.1.4[a]: the duties of individuals requiring separation to reduce the risk of malevolent activity are defined.",
+        "3.1.4[b]: organization-defined duties of individuals requiring separation are separated.",
+        "3.1.4[c]: separate accounts for individuals whose duties and accesses must be separated to reduce the risk of malevolent activity or collusion are established"
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.4."
+    },
+    {
+      "control_id": "AC.L2-3.1.5",
+      "title": "Least Privilege",
+      "control_family": "Access Control",
+      "requirement": "Employ the principle of least privilege, including for specific security functions and privileged accounts.",
+      "objectives": [
+        "3.1.5[a]: privileged accounts are identified.",
+        "3.1.5[b]: access to privileged accounts is authorized in accordance with the principle of least privilege.",
+        "3.1.5[c]: security functions are identified.",
+        "3.1.5[d]: access to security functions is authorized in accordance with the principle of least privilege."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.5."
+    },
+    {
+      "control_id": "AC.L2-3.1.6",
+      "title": "Non-Privileged Account Use",
+      "control_family": "Access Control",
+      "requirement": "Use non-privileged accounts or roles when accessing nonsecurity functions.",
+      "objectives": [
+        "3.1.6[a]: nonsecurity functions are identified.",
+        "3.1.6[b]: users are required to use non-privileged accounts or roles when accessing nonsecurity functions."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.6."
+    },
+    {
+      "control_id": "AC.L2-3.1.7",
+      "title": "Privileged Functions",
+      "control_family": "Access Control",
+      "requirement": "Prevent non-privileged users from executing privileged functions and capture the execution of such functions in audit logs.",
+      "objectives": [
+        "3.1.7[a]: privileged functions are defined.",
+        "3.1.7[b]: non-privileged users are defined.",
+        "3.1.7[c]: non-privileged users are prevented from executing privileged functions.",
+        "3.1.7[d]: the execution of privileged functions is captured in audit logs."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.7."
+    },
+    {
+      "control_id": "AC.L2-3.1.8",
+      "title": "Unsuccessful Logon Attempts",
+      "control_family": "Access Control",
+      "requirement": "Limit unsuccessful logon attempts.",
+      "objectives": [
+        "3.1.8[a]: the means of limiting unsuccessful logon attempts is defined.",
+        "3.1.8[b]: the defined means of limiting unsuccessful logon attempts is implemented."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.8."
+    },
+    {
+      "control_id": "AC.L2-3.1.9",
+      "title": "Privacy & Security Notices",
+      "control_family": "Access Control",
+      "requirement": "Provide privacy and security notices consistent with applicable CUI rules.",
+      "objectives": [
+        "3.1.9[a]: privacy and security notices required by CUI-specified rules are identified, consistent, and associated with the specific CUI category",
+        "3.1.9[b]: privacy and security notices are displayed."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.9."
+    },
+    {
+      "control_id": "AC.L2-3.1.10",
+      "title": "Session Lock",
+      "control_family": "Access Control",
+      "requirement": "Use session lock with pattern-hiding displays to prevent access and viewing of data after a period of inactivity.",
+      "objectives": [
+        "3.1.10[a]: the period of inactivity after which the system initiates a session lock is defined.",
+        "3.1.10[b]: access to the system and viewing of data is prevented by initiating a session lock after the defined period of inactivity.",
+        "3.1.10[c]: previously visible information is concealed via a pattern-hiding display after the defined period of inactivity."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.10."
+    },
+    {
+      "control_id": "AC.L2-3.1.11",
+      "title": "Session Termination",
+      "control_family": "Access Control",
+      "requirement": "Terminate (automatically) a user session after a defined condition.",
+      "objectives": [
+        "3.1.11[a]: conditions requiring a user session to terminate are defined.",
+        "3.1.11[b]: a user session is automatically terminated after any of the defined conditions occur."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.11."
+    },
+    {
+      "control_id": "AC.L2-3.1.12",
+      "title": "Control Remote Access",
+      "control_family": "Access Control",
+      "requirement": "Monitor and control remote access sessions.",
+      "objectives": [
+        "3.1.12[a]: remote access sessions are permitted.",
+        "3.1.12[b]: the types of permitted remote access are identified.",
+        "3.1.12[c]: remote access sessions are controlled.",
+        "3.1.12[d]: remote access sessions are monitored."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.12."
+    },
+    {
+      "control_id": "AC.L2-3.1.13",
+      "title": "Remote Access Confidentiality",
+      "control_family": "Access Control",
+      "requirement": "Employ cryptographic mechanisms to protect the confidentiality of remote access sessions.",
+      "objectives": [
+        "3.1.13[a]: cryptographic mechanisms to protect the confidentiality of remote access sessions are identified.",
+        "3.1.13[b]: cryptographic mechanisms to protect the confidentiality of remote access sessions are implemented."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.13."
+    },
+    {
+      "control_id": "AC.L2-3.1.14",
+      "title": "Remote Access Routing",
+      "control_family": "Access Control",
+      "requirement": "Route remote access via managed access control points.",
+      "objectives": [
+        "3.1.14[a]: managed access control points are identified and implemented.",
+        "3.1.14[b]: remote access is routed through managed network access control points."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.14."
+    },
+    {
+      "control_id": "AC.L2-3.1.15",
+      "title": "Privileged Remote Access",
+      "control_family": "Access Control",
+      "requirement": "Authorize remote execution of privileged commands and remote access to security-relevant information.",
+      "objectives": [
+        "3.1.15[a]: privileged commands authorized for remote execution are identified.",
+        "3.1.15[b]: security-relevant information authorized to be accessed remotely is identified.",
+        "3.1.15[c]: the execution of the identified privileged commands via remote access is authorized.",
+        "3.1.15[d]: access to the identified security-relevant information via remote access is authorized."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.15."
+    },
+    {
+      "control_id": "AC.L2-3.1.16",
+      "title": "Wireless Access Authorization",
+      "control_family": "Access Control",
+      "requirement": "Authorize wireless access prior to allowing such connections.",
+      "objectives": [
+        "3.1.16[a]: wireless access points are identified.",
+        "3.1.16[b]: wireless access is authorized prior to allowing such connections."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.16."
+    },
+    {
+      "control_id": "AC.L2-3.1.17",
+      "title": "Wireless Access Protection",
+      "control_family": "Access Control",
+      "requirement": "Protect wireless access using authentication and encryption.",
+      "objectives": [
+        "3.1.17[a]: wireless access to the system is protected using encryption.",
+        "3.1.17[b]: wireless access to the system is protected using authentication."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.17."
+    },
+    {
+      "control_id": "AC.L2-3.1.18",
+      "title": "Mobile Device Connection",
+      "control_family": "Access Control",
+      "requirement": "Control connection of mobile devices.",
+      "objectives": [
+        "3.1.18[a]: mobile devices that process, store, or transmit CUI are identified.",
+        "3.1.18[b]: the connection of mobile devices is authorized.",
+        "3.1.18[c]: mobile device connections are monitored and logged."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.18."
+    },
+    {
+      "control_id": "AC.L2-3.1.19",
+      "title": "Encrypt CUI on Mobile",
+      "control_family": "Access Control",
+      "requirement": "Encrypt CUI on mobile devices and mobile computing platforms.",
+      "objectives": [
+        "3.1.19[a]: mobile devices and mobile computing platforms that process, store, or transmit CUI are identified.",
+        "3.1.19[b]: encryption is employed to protect CUI on identified mobile devices and mobile computing platforms."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.19."
+    },
+    {
+      "control_id": "AC.L2-3.1.20",
+      "title": "External Connections",
+      "control_family": "Access Control",
+      "requirement": "Verify and control/limit connections to and use of external systems.",
+      "objectives": [
+        "3.1.20[a]: connections to external systems are identified.",
+        "3.1.20[b]: use of external systems is identified.",
+        "3.1.20[c]: connections to external systems are verified.",
+        "3.1.20[d]: use of external systems is verified.",
+        "3.1.20[e]: connections to external systems are controlled/limited.",
+        "3.1.20[f]: use of external systems is controlled/limited."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.20."
+    },
+    {
+      "control_id": "AC.L2-3.1.21",
+      "title": "Portable Storage Use",
+      "control_family": "Access Control",
+      "requirement": "Limit use of organizational portable storage devices on external systems.",
+      "objectives": [
+        "3.1.21[a]: use of organizational portable storage devices containing CUI on external systems is identified and documented.",
+        "3.1.21[b]: limits on the use of organizational portable storage devices containing CUI on external systems are defined.",
+        "3.1.21[c]: use of organizational portable storage devices containing CUI on external systems is limited as defined."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.21."
+    },
+    {
+      "control_id": "AC.L2-3.1.22",
+      "title": "Control Public Information",
+      "control_family": "Access Control",
+      "requirement": "Control CUI posted or processed on publicly accessible systems.",
+      "objectives": [
+        "3.1.22[a]: individuals authorized to post or process information on publicly accessible systems are identified.",
+        "3.1.22[b]: procedures to ensure CUI is not posted or processed on publicly accessible systems are identified.",
+        "3.1.22[c]: a review process in in place prior to posting of any content to publicly accessible systems.",
+        "3.1.22[d]: content on publicly accessible information systems is reviewed to ensure that it does not include CUI.",
+        "3.1.22[e]: mechanisms are in place to remove and address improper posting of CUI."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require least-privilege, uniquely attributable access with documented approval, periodic review and prompt revocation, consistent with CMMC practice AC.L2-3.1.22."
+    },
+    {
+      "control_id": "AT.L2-3.2.1",
+      "title": "Role-Based Risk Awareness",
+      "control_family": "Awareness and Training",
+      "requirement": "Ensure that managers, systems administrators, and users of organizational systems are made aware of the security risks associated with their activities and of the applicable policies, standards, and procedures related to the security of those systems.",
+      "objectives": [
+        "3.2.1[a]: security risks associated with organizational activities involving CUI are identified.",
+        "3.2.1[b]: policies, standards, and procedures related to the security of the system are identified.",
+        "3.2.1[c]: managers, systems administrators, and users of the system are made aware of the security risks associated with their activities.",
+        "3.2.1[d]: managers, systems administrators, and users of the system are made aware of the applicable policies, standards, and procedures related to the security of the system."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require role-based security and privacy training at hire and annually, with completion records available on request, consistent with CMMC practice AT.L2-3.2.1."
+    },
+    {
+      "control_id": "AT.L2-3.2.2",
+      "title": "Role-Based Training",
+      "control_family": "Awareness and Training",
+      "requirement": "Ensure that organizational personnel are adequately trained to carry out their assigned information security-related duties and responsibilities.",
+      "objectives": [
+        "3.2.2[a]: information security-related duties, roles, and responsibilities are defined.",
+        "3.2.2[b]: information security-related duties, roles, and responsibilities are assigned to designated personnel.",
+        "3.2.2[c]: personnel are adequately trained to carry out their assigned information security-related duties, roles, and responsibilities."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require role-based security and privacy training at hire and annually, with completion records available on request, consistent with CMMC practice AT.L2-3.2.2."
+    },
+    {
+      "control_id": "AT.L2-3.2.3",
+      "title": "Insider Threat Awareness",
+      "control_family": "Awareness and Training",
+      "requirement": "Provide security awareness training on recognizing and reporting potential indicators of insider threat.",
+      "objectives": [
+        "3.2.3[a]: potential indicators associated with insider threats are identified.",
+        "3.2.3[b]: security awareness training on recognizing and reporting potential indicators of insider threat is provided to managers and employees."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require role-based security and privacy training at hire and annually, with completion records available on request, consistent with CMMC practice AT.L2-3.2.3."
+    },
+    {
+      "control_id": "AU.L2-3.3.1",
+      "title": "System Auditing",
+      "control_family": "Audit and Accountability",
+      "requirement": "Create and retain system audit logs and records to the extent needed to enable the monitoring, analysis, investigation, and reporting of unlawful or unauthorized system activity.",
+      "objectives": [
+        "3.3.1[a]: audit logs needed (i.e., event types to be logged) to enable the monitoring, analysis, investigation, and reporting of unlawful or unauthorized system activity are specified.",
+        "3.3.1[b]: the content of audit records needed to support monitoring, analysis, investigation, and reporting of unlawful or unauthorized system activity is defined.",
+        "3.3.1[c]: audit records are created (generated).",
+        "3.3.1[d]: audit records, once created, contain the defined content.",
+        "3.3.1[e]: retention requirements for audit records are defined.",
+        "3.3.1[f]: audit records are retained as defined."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected, time-synchronized audit logs, defined retention and log availability for investigations, consistent with CMMC practice AU.L2-3.3.1."
+    },
+    {
+      "control_id": "AU.L2-3.3.2",
+      "title": "User Accountability",
+      "control_family": "Audit and Accountability",
+      "requirement": "Ensure that the actions of individual system users can be uniquely traced to those users so they can be held accountable for their actions.",
+      "objectives": [
+        "3.3.2[a]: the content of the audit records needed to support the ability to uniquely trace users to their actions is defined.",
+        "3.3.2[b]: audit records, once created, contain the defined content."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected, time-synchronized audit logs, defined retention and log availability for investigations, consistent with CMMC practice AU.L2-3.3.2."
+    },
+    {
+      "control_id": "AU.L2-3.3.3",
+      "title": "Event Review",
+      "control_family": "Audit and Accountability",
+      "requirement": "Review and update logged events.",
+      "objectives": [
+        "3.3.3[a]: a process for determining when to review logged events is defined.",
+        "3.3.3[b]: event types being logged are reviewed in accordance with the defined review process.",
+        "3.3.3[c]: event types being logged are updated based on the review."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected, time-synchronized audit logs, defined retention and log availability for investigations, consistent with CMMC practice AU.L2-3.3.3."
+    },
+    {
+      "control_id": "AU.L2-3.3.4",
+      "title": "Audit Failure Alerting",
+      "control_family": "Audit and Accountability",
+      "requirement": "Alert in the event of an audit logging process failure.",
+      "objectives": [
+        "3.3.4[a]: personnel or roles to be alerted in the event of an audit logging process failure are identified.",
+        "3.3.4[b]: types of audit logging process failures for which alert will be generated are defined.",
+        "3.3.4[c]: identified personnel or roles are alerted in the event of an audit logging process failure."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected, time-synchronized audit logs, defined retention and log availability for investigations, consistent with CMMC practice AU.L2-3.3.4."
+    },
+    {
+      "control_id": "AU.L2-3.3.5",
+      "title": "Audit Correlation",
+      "control_family": "Audit and Accountability",
+      "requirement": "Correlate audit record review, analysis, and reporting processes for investigation and response to indications of unlawful, unauthorized, suspicious, or unusual activity.",
+      "objectives": [
+        "3.3.5[a]: audit record review, analysis, and reporting processes for investigation and response to indications of unlawful, unauthorized, suspicious, or unusual activity are defined.",
+        "3.3.5[b]: defined audit record review, analysis, and reporting processes are correlated."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected, time-synchronized audit logs, defined retention and log availability for investigations, consistent with CMMC practice AU.L2-3.3.5."
+    },
+    {
+      "control_id": "AU.L2-3.3.6",
+      "title": "Reduction & Reporting",
+      "control_family": "Audit and Accountability",
+      "requirement": "Provide audit record reduction and report generation to support on-demand analysis and reporting.",
+      "objectives": [
+        "3.3.6[a]: an audit record reduction capability that supports on-demand analysis is provided.",
+        "3.3.6[b]: a report generation capability that supports on-demand reporting is provided."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected, time-synchronized audit logs, defined retention and log availability for investigations, consistent with CMMC practice AU.L2-3.3.6."
+    },
+    {
+      "control_id": "AU.L2-3.3.7",
+      "title": "Authoritative Time Source",
+      "control_family": "Audit and Accountability",
+      "requirement": "Provide a system capability that compares and synchronizes internal system clocks with an authoritative source to generate time stamps for audit records.",
+      "objectives": [
+        "3.3.7[a]: internal system clocks are used to generate time stamps for audit records.",
+        "3.3.7[b]: an authoritative source with which to compare and synchronize internal system clocks is specified.",
+        "3.3.7[c]: internal system clocks used to generate time stamps for audit records are compared to and synchronized with the specified authoritative time source."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected, time-synchronized audit logs, defined retention and log availability for investigations, consistent with CMMC practice AU.L2-3.3.7."
+    },
+    {
+      "control_id": "AU.L2-3.3.8",
+      "title": "Audit Protection",
+      "control_family": "Audit and Accountability",
+      "requirement": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion.",
+      "objectives": [
+        "3.3.8[a]: audit information is protected from unauthorized access.",
+        "3.3.8[b]: audit information is protected from unauthorized modification.",
+        "3.3.8[c]: audit information is protected from unauthorized deletion.",
+        "3.3.8[d]: audit logging tools are protected from unauthorized access.",
+        "3.3.8[e]: audit logging tools are protected from unauthorized modification.",
+        "3.3.8[f]: audit logging tools are protected from unauthorized deletion."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected, time-synchronized audit logs, defined retention and log availability for investigations, consistent with CMMC practice AU.L2-3.3.8."
+    },
+    {
+      "control_id": "AU.L2-3.3.9",
+      "title": "Audit Management",
+      "control_family": "Audit and Accountability",
+      "requirement": "Limit management of audit logging functionality to a subset of privileged users.",
+      "objectives": [
+        "3.3.9[a]: a subset of privileged users granted access to manage audit logging functionality is defined.",
+        "3.3.9[b]: management of audit logging functionality is limited to the defined subset of privileged users."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require protected, time-synchronized audit logs, defined retention and log availability for investigations, consistent with CMMC practice AU.L2-3.3.9."
+    },
+    {
+      "control_id": "CM.L2-3.4.1",
+      "title": "System Baselining",
+      "control_family": "Configuration Management",
+      "requirement": "Establish and maintain baseline configurations and inventories of organizational systems (including hardware, software, firmware, and documentation) throughout the respective system development life cycles.",
+      "objectives": [
+        "3.4.1[a]: a baseline configuration is established.",
+        "3.4.1[b]: the baseline configuration includes hardware, software, firmware, and documentation.",
+        "3.4.1[c]: the baseline configuration is maintained (reviewed and updated) throughout the system development life cycle.",
+        "3.4.1[d]: a system inventory is established.",
+        "3.4.1[e]: the system inventory includes hardware, software, firmware, and documentation.",
+        "3.4.1[f]: the inventory is maintained (reviewed and updated) throughout the system development life cycle."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require hardened baselines, controlled changes and a maintained component inventory, consistent with CMMC practice CM.L2-3.4.1."
+    },
+    {
+      "control_id": "CM.L2-3.4.2",
+      "title": "Security Configuration Enforcement",
+      "control_family": "Configuration Management",
+      "requirement": "Establish and enforce security configuration settings for information technology products employed in organizational systems.",
+      "objectives": [
+        "3.4.2[a]: security configuration settings for information technology products employed in the system are established and included in the baseline configuration.",
+        "3.4.2[b]: security configuration settings for information technology products employed in the system are enforced."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require hardened baselines, controlled changes and a maintained component inventory, consistent with CMMC practice CM.L2-3.4.2."
+    },
+    {
+      "control_id": "CM.L2-3.4.3",
+      "title": "System Change Management",
+      "control_family": "Configuration Management",
+      "requirement": "Track, review, approve or disapprove, and log changes to organizational systems.",
+      "objectives": [
+        "3.4.3[a]: changes to the system are tracked.",
+        "3.4.3[b]: changes to the system are reviewed.",
+        "3.4.3[c]: changes to the system are approved or disapproved.",
+        "3.4.3[d]: changes to the system are logged."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require hardened baselines, controlled changes and a maintained component inventory, consistent with CMMC practice CM.L2-3.4.3."
+    },
+    {
+      "control_id": "CM.L2-3.4.4",
+      "title": "Security Impact Analysis",
+      "control_family": "Configuration Management",
+      "requirement": "Analyze the security impact of changes prior to implementation.",
+      "objectives": [
+        "3.4.4: the security impact of changes to each organizational system is analyzed prior to implementation."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require hardened baselines, controlled changes and a maintained component inventory, consistent with CMMC practice CM.L2-3.4.4."
+    },
+    {
+      "control_id": "CM.L2-3.4.5",
+      "title": "Access Restrictions for Change",
+      "control_family": "Configuration Management",
+      "requirement": "Define, document, approve, and enforce physical and logical access restrictions associated with changes to organizational systems.",
+      "objectives": [
+        "3.4.5[a]: physical access restrictions associated with changes to the system are defined.",
+        "3.4.5[b]: physical access restrictions associated with changes to the system are documented.",
+        "3.4.5[c]: physical access restrictions associated with changes to the system are approved.",
+        "3.4.5[d]: physical access restrictions associated with changes to the system are enforced.",
+        "3.4.5[e]: logical access restrictions associated with changes to the system are defined.",
+        "3.4.5[f]: logical access restrictions associated with changes to the system are documented.",
+        "3.4.5[g]: logical access restrictions associated with changes to the system are approved.",
+        "3.4.5[h]: logical access restrictions associated with changes to the system are enforced."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require hardened baselines, controlled changes and a maintained component inventory, consistent with CMMC practice CM.L2-3.4.5."
+    },
+    {
+      "control_id": "CM.L2-3.4.6",
+      "title": "Least Functionality",
+      "control_family": "Configuration Management",
+      "requirement": "Employ the principle of least functionality by configuring organizational systems to provide only essential capabilities.",
+      "objectives": [
+        "3.4.6[a]: essential system capabilities are defined based on the principle of least functionality.",
+        "3.4.6[b]: the system is configured to provide only the defined essential capabilities."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require hardened baselines, controlled changes and a maintained component inventory, consistent with CMMC practice CM.L2-3.4.6."
+    },
+    {
+      "control_id": "CM.L2-3.4.7",
+      "title": "Nonessential Functionality",
+      "control_family": "Configuration Management",
+      "requirement": "Restrict, disable, or prevent the use of nonessential programs, functions, ports, protocols, and services.",
+      "objectives": [
+        "3.4.7[a]: essential programs are defined.",
+        "3.4.7[b]: the use of nonessential programs is defined.",
+        "3.4.7[c]: the use of nonessential programs is restricted, disabled, or prevented as defined.",
+        "3.4.7[d]: essential functions are defined.",
+        "3.4.7[e]: the use of nonessential functions is defined.",
+        "3.4.7[f]: the use of nonessential functions is restricted, disabled, or prevented as defined.",
+        "3.4.7[g]: essential ports are defined.",
+        "3.4.7[h]: the use of nonessential ports is defined.",
+        "3.4.7[i]: the use of nonessential ports is restricted, disabled, or prevented as defined.",
+        "3.4.7[j]: essential protocols are defined.",
+        "3.4.7[k]: the use of nonessential protocols is defined.",
+        "3.4.7[l]: the use of nonessential protocols is restricted, disabled, or prevented as defined.",
+        "3.4.7[m]: essential services are defined.",
+        "3.4.7[n]: the use of nonessential services is defined.",
+        "3.4.7[o]: the use of nonessential services is restricted, disabled, or prevented as defined."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require hardened baselines, controlled changes and a maintained component inventory, consistent with CMMC practice CM.L2-3.4.7."
+    },
+    {
+      "control_id": "CM.L2-3.4.8",
+      "title": "Application Execution Policy",
+      "control_family": "Configuration Management",
+      "requirement": "Apply deny-by-exception (blacklisting) policy to prevent the use of unauthorized software or deny-all, permit-by-exception (whitelisting) policy to allow the execution of authorized software.",
+      "objectives": [
+        "3.4.8[a]: a policy specifying whether whitelisting or blacklisting is to be implemented is specified.",
+        "3.4.8[b]: the software allowed to execute under whitelisting or denied use under blacklisting is specified.",
+        "3.4.8[c]: whitelisting to allow the execution of authorized software or blacklisting to prevent the use of unauthorized software is implemented as specified."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require hardened baselines, controlled changes and a maintained component inventory, consistent with CMMC practice CM.L2-3.4.8."
+    },
+    {
+      "control_id": "CM.L2-3.4.9",
+      "title": "User-Installed Software",
+      "control_family": "Configuration Management",
+      "requirement": "Control and monitor user-installed software.",
+      "objectives": [
+        "3.4.9[a]: a policy for controlling the installation of software by users is established.",
+        "3.4.9[b]: installation of software by users is controlled based on the established policy.",
+        "3.4.9[c]: installation of software by users is monitored."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require hardened baselines, controlled changes and a maintained component inventory, consistent with CMMC practice CM.L2-3.4.9."
+    },
+    {
+      "control_id": "IA.L2-3.5.1",
+      "title": "Identification",
+      "control_family": "Identification and Authentication",
+      "requirement": "Identify system users, processes acting on behalf of users, and devices.",
+      "objectives": [
+        "3.5.1[a]: system users are identified.",
+        "3.5.1[b]: processes acting on behalf of users are identified.",
+        "3.5.1[c]: devices accessing the system are identified."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.1."
+    },
+    {
+      "control_id": "IA.L2-3.5.2",
+      "title": "Authentication",
+      "control_family": "Identification and Authentication",
+      "requirement": "Authenticate (or verify) the identities of users, processes, or devices, as a prerequisite to allowing access to organizational systems",
+      "objectives": [
+        "3.5.2[a]: the identity of each user is authenticated or verified as a prerequisite to system access.",
+        "3.5.2[b]: the identity of each process acting on behalf of a user is authenticated or verified as a prerequisite to system access.",
+        "3.5.2[c]: the identity of each device accessing or connecting to the system is authenticated or verified as a prerequisite to system access."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.2."
+    },
+    {
+      "control_id": "IA.L2-3.5.3",
+      "title": "Multifactor Authentication",
+      "control_family": "Identification and Authentication",
+      "requirement": "Use multifactor authentication for local and network access to privileged accounts and for network access to non-privileged accounts.",
+      "objectives": [
+        "3.5.3[a]: privileged accounts are identified.",
+        "3.5.3[b]: multifactor authentication is implemented for local access to privileged accounts.",
+        "3.5.3[c]: multifactor authentication is implemented for network access to privileged accounts.",
+        "3.5.3[d]: multifactor authentication is implemented for network access to non-privileged accounts."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.3."
+    },
+    {
+      "control_id": "IA.L2-3.5.4",
+      "title": "Replay-Resistant Authentication",
+      "control_family": "Identification and Authentication",
+      "requirement": "Employ replay-resistant authentication mechanisms for network access to privileged and non-privileged accounts.",
+      "objectives": [
+        "3.5.4: replay-resistant authentication mechanisms are implemented for all network account access to privileged and non-privileged accounts."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.4."
+    },
+    {
+      "control_id": "IA.L2-3.5.5",
+      "title": "Identifier Reuse",
+      "control_family": "Identification and Authentication",
+      "requirement": "Prevent reuse of identifiers for a defined period.",
+      "objectives": [
+        "3.5.5[a]: a period within which identifiers cannot be reused is defined.",
+        "3.5.5[b]: reuse of identifiers is prevented within the defined period."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.5."
+    },
+    {
+      "control_id": "IA.L2-3.5.6",
+      "title": "Identifier Handling",
+      "control_family": "Identification and Authentication",
+      "requirement": "Disable identifiers after a defined period of inactivity.",
+      "objectives": [
+        "3.5.6[a]: a period of inactivity after which an identifier is disabled is defined.",
+        "3.5.6[b]: identifiers are disabled after the defined period of inactivity."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.6."
+    },
+    {
+      "control_id": "IA.L2-3.5.7",
+      "title": "Password Complexity",
+      "control_family": "Identification and Authentication",
+      "requirement": "Enforce a minimum password complexity and change of characters when new passwords are created.",
+      "objectives": [
+        "3.5.7[a]: password complexity requirements are defined.",
+        "3.5.7[b]: password change of character requirements are defined.",
+        "3.5.7[c]: minimum password complexity requirements as defined are enforced when new passwords are created.",
+        "3.5.7[d]: minimum password change of character requirements as defined are enforced when new passwords are created."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.7."
+    },
+    {
+      "control_id": "IA.L2-3.5.8",
+      "title": "Password Reuse",
+      "control_family": "Identification and Authentication",
+      "requirement": "Prohibit password reuse for a specified number of generations.",
+      "objectives": [
+        "3.5.8[a]: the number of generations during which a password cannot be reused is specified.",
+        "3.5.8[b]: reuse of passwords is prohibited during the specified number of generations."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.8."
+    },
+    {
+      "control_id": "IA.L2-3.5.9",
+      "title": "Temporary Passwords",
+      "control_family": "Identification and Authentication",
+      "requirement": "Allow temporary password use for system logons with an immediate change to a permanent password",
+      "objectives": [
+        "3.5.9: an immediate change to a permanent password is required when a temporary password is used for system logon."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.9."
+    },
+    {
+      "control_id": "IA.L2-3.5.10",
+      "title": "Cryptographically-Protected Passwords",
+      "control_family": "Identification and Authentication",
+      "requirement": "Store and transmit only cryptographically-protected passwords.",
+      "objectives": [
+        "3.5.10[a]: passwords are cryptographically protected in storage.",
+        "3.5.10[b]: passwords are cryptographically protected in transit."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.10."
+    },
+    {
+      "control_id": "IA.L2-3.5.11",
+      "title": "Obscure Feedback",
+      "control_family": "Identification and Authentication",
+      "requirement": "Obscure feedback of authentication information.",
+      "objectives": [
+        "3.5.11: authentication information is obscured during the authentication process."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require unique identities, phishing-resistant MFA and managed authenticators, consistent with CMMC practice IA.L2-3.5.11."
+    },
+    {
+      "control_id": "IR.L2-3.6.1",
+      "title": "Incident Handling",
+      "control_family": "Incident Response",
+      "requirement": "Establish an operational incident-handling capability for organizational systems that includes preparation, detection, analysis, containment, recovery, and user response activities.",
+      "objectives": [
+        "3.6.1[a]: an operational incident-handling capability is established.",
+        "3.6.1[b]: the operational incident-handling capability includes preparation.",
+        "3.6.1[c]: the operational incident-handling capability includes detection.",
+        "3.6.1[d]: the operational incident-handling capability includes analysis.",
+        "3.6.1[e]: the operational incident-handling capability includes containment.",
+        "3.6.1[f]: the operational incident-handling capability includes recovery.",
+        "3.6.1[g]: the operational incident-handling capability includes user response activities."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a tested incident response plan, contractual notification deadlines and cooperation with investigations, consistent with CMMC practice IR.L2-3.6.1."
+    },
+    {
+      "control_id": "IR.L2-3.6.2",
+      "title": "Incident Reporting",
+      "control_family": "Incident Response",
+      "requirement": "Track, document, and report incidents to designated officials and/or authorities both internal and external to the organization.",
+      "objectives": [
+        "3.6.2[a]: incidents are tracked.",
+        "3.6.2[b]: incidents are documented.",
+        "3.6.2[c]: authorities to whom incidents are to be reported are identified.",
+        "3.6.2[d]: organizational officials to whom incidents are to be reported are identified.",
+        "3.6.2[e]: identified authorities are notified of incidents.",
+        "3.6.2[f]: identified organizational officials are notified of incidents."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a tested incident response plan, contractual notification deadlines and cooperation with investigations, consistent with CMMC practice IR.L2-3.6.2."
+    },
+    {
+      "control_id": "IR.L2-3.6.3",
+      "title": "Incident Response Testing",
+      "control_family": "Incident Response",
+      "requirement": "Test the organizational incident response capability.",
+      "objectives": [
+        "3.6.3: the incident response capability is tested."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a tested incident response plan, contractual notification deadlines and cooperation with investigations, consistent with CMMC practice IR.L2-3.6.3."
+    },
+    {
+      "control_id": "MA.L2-3.7.1",
+      "title": "Perform Maintenance",
+      "control_family": "Maintenance",
+      "requirement": "Perform maintenance on organizational systems.",
+      "objectives": [
+        "3.7.1: system maintenance is performed."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require authorized, supervised and logged maintenance, including remote sessions, consistent with CMMC practice MA.L2-3.7.1."
+    },
+    {
+      "control_id": "MA.L2-3.7.2",
+      "title": "System Maintenance Control",
+      "control_family": "Maintenance",
+      "requirement": "Provide controls on the tools, techniques, mechanisms, and personnel used to conduct system maintenance.",
+      "objectives": [
+        "3.7.2[a]: tools used to conduct system maintenance are controlled.",
+        "3.7.2[b]: techniques used to conduct system maintenance are controlled.",
+        "3.7.2[c]: mechanisms used to conduct system maintenance are controlled.",
+        "3.7.2[d]: personnel used to conduct system maintenance are controlled."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require authorized, supervised and logged maintenance, including remote sessions, consistent with CMMC practice MA.L2-3.7.2."
+    },
+    {
+      "control_id": "MA.L2-3.7.3",
+      "title": "Equipment Sanitization",
+      "control_family": "Maintenance",
+      "requirement": "Ensure equipment removed for off-site maintenance is sanitized of any CUI.",
+      "objectives": [
+        "3.7.3: equipment to be removed from organizational spaces for off-site maintenance is sanitized of any CUI."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require authorized, supervised and logged maintenance, including remote sessions, consistent with CMMC practice MA.L2-3.7.3."
+    },
+    {
+      "control_id": "MA.L2-3.7.4",
+      "title": "Media Inspection",
+      "control_family": "Maintenance",
+      "requirement": "Check media containing diagnostic and test programs for malicious code before the media are used in organizational systems",
+      "objectives": [
+        "3.7.4: media containing diagnostic and test programs are checked for malicious code before being used in organizational systems that process, store, or transmit CUI."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require authorized, supervised and logged maintenance, including remote sessions, consistent with CMMC practice MA.L2-3.7.4."
+    },
+    {
+      "control_id": "MA.L2-3.7.5",
+      "title": "Nonlocal Maintenance",
+      "control_family": "Maintenance",
+      "requirement": "Require multifactor authentication to establish nonlocal maintenance sessions via external network connections and terminate such connections when nonlocal maintenance is complete.",
+      "objectives": [
+        "3.7.5[a]: multifactor authentication is required to establish nonlocal maintenance sessions via external network connections.",
+        "3.7.5[b]: nonlocal maintenance sessions established via external network connections are terminated when nonlocal maintenance is complete."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require authorized, supervised and logged maintenance, including remote sessions, consistent with CMMC practice MA.L2-3.7.5."
+    },
+    {
+      "control_id": "MA.L2-3.7.6",
+      "title": "Maintenance Personnel",
+      "control_family": "Maintenance",
+      "requirement": "Supervise the maintenance activities of maintenance personnel without required access authorization.",
+      "objectives": [
+        "3.7.6: maintenance personnel without required access authorization are supervised during maintenance activities."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require authorized, supervised and logged maintenance, including remote sessions, consistent with CMMC practice MA.L2-3.7.6."
+    },
+    {
+      "control_id": "MP.L2-3.8.1",
+      "title": "Media Protection",
+      "control_family": "Media Protection",
+      "requirement": "Protect (i.e., physically control and securely store) system media containing CUI, both paper and digital.",
+      "objectives": [
+        "3.8.1[a]: paper media containing CUI is physically controlled.",
+        "3.8.1[b]: digital media containing CUI is physically controlled.",
+        "3.8.1[c]: paper media containing CUI is securely stored.",
+        "3.8.1[d]: digital media containing CUI is securely stored."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with CMMC practice MP.L2-3.8.1."
+    },
+    {
+      "control_id": "MP.L2-3.8.2",
+      "title": "Media Access",
+      "control_family": "Media Protection",
+      "requirement": "Limit access to CUI on system media to authorized users.",
+      "objectives": [
+        "3.8.2: access to CUI on system media is limited to authorized users."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with CMMC practice MP.L2-3.8.2."
+    },
+    {
+      "control_id": "MP.L2-3.8.3",
+      "title": "Media Disposal",
+      "control_family": "Media Protection",
+      "requirement": "Sanitize or destroy system media containing CUI before disposal or release for reuse.",
+      "objectives": [
+        "3.8.3[a]: system media containing CUI is sanitized or destroyed before disposal.",
+        "3.8.3[b]: system media containing CUI is sanitized before it is released for reuse."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with CMMC practice MP.L2-3.8.3."
+    },
+    {
+      "control_id": "MP.L2-3.8.4",
+      "title": "Media Markings",
+      "control_family": "Media Protection",
+      "requirement": "Mark media with necessary CUI markings and distribution limitations.",
+      "objectives": [
+        "3.8.4[a]: media containing CUI is marked with applicable CUI markings.",
+        "3.8.4[b]: media containing CUI is marked with distribution limitations."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with CMMC practice MP.L2-3.8.4."
+    },
+    {
+      "control_id": "MP.L2-3.8.5",
+      "title": "Media Accountability",
+      "control_family": "Media Protection",
+      "requirement": "Control access to media containing CUI and maintain accountability for media during transport outside of controlled areas.",
+      "objectives": [
+        "3.8.5[a]: access to media containing CUI is controlled.",
+        "3.8.5[b]: accountability for media containing CUI is maintained during transport outside of controlled areas."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with CMMC practice MP.L2-3.8.5."
+    },
+    {
+      "control_id": "MP.L2-3.8.6",
+      "title": "Portable Storage Encryption",
+      "control_family": "Media Protection",
+      "requirement": "Implement cryptographic mechanisms to protect the confidentiality of CUI stored on digital media during transport unless otherwise protected by alternative physical safeguards.",
+      "objectives": [
+        "3.8.6: the confidentiality of CUI stored on digital media is protected during transport using cryptographic mechanisms or alternative physical safeguards."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with CMMC practice MP.L2-3.8.6."
+    },
+    {
+      "control_id": "MP.L2-3.8.7",
+      "title": "Removeable Media",
+      "control_family": "Media Protection",
+      "requirement": "Control the use of removable media on system components.",
+      "objectives": [
+        "3.8.7: the use of removable media on system components containing CUI is controlled."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with CMMC practice MP.L2-3.8.7."
+    },
+    {
+      "control_id": "MP.L2-3.8.8",
+      "title": "Shared Media",
+      "control_family": "Media Protection",
+      "requirement": "Prohibit the use of portable storage devices when such devices have no identifiable owner.",
+      "objectives": [
+        "3.8.8: the use of portable storage devices is prohibited when such devices have no identifiable owner."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with CMMC practice MP.L2-3.8.8."
+    },
+    {
+      "control_id": "MP.L2-3.8.9",
+      "title": "Protect Backups",
+      "control_family": "Media Protection",
+      "requirement": "Protect the confidentiality of backup CUI at storage locations.",
+      "objectives": [
+        "3.8.9: the confidentiality of backup CUI is protected at storage locations."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require protection, tracking and certified sanitization of media holding client data, consistent with CMMC practice MP.L2-3.8.9."
+    },
+    {
+      "control_id": "PS.L2-3.9.1",
+      "title": "Screen Individuals",
+      "control_family": "Personnel Security",
+      "requirement": "Screen individuals prior to authorizing access to organizational systems containing CUI.",
+      "objectives": [
+        "3.9.1: individuals are screened prior to authorizing access to organizational systems."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening before access, same-day revocation at termination and flow-down to contractors, consistent with CMMC practice PS.L2-3.9.1."
+    },
+    {
+      "control_id": "PS.L2-3.9.2",
+      "title": "Personnel Actions",
+      "control_family": "Personnel Security",
+      "requirement": "Ensure that organizational systems containing CUI are protected during and after personnel actions such as terminations and transfers.",
+      "objectives": [
+        "3.9.2[a]: a policy and/or process for terminating system access authorization and any credentials coincident with personnel actions is established.",
+        "3.9.2[b]: system access and credentials are terminated consistent with personnel actions such as termination or transfer.",
+        "3.9.2[c]: the system is protected during and after personnel transfer actions."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening before access, same-day revocation at termination and flow-down to contractors, consistent with CMMC practice PS.L2-3.9.2."
+    },
+    {
+      "control_id": "PE.L2-3.10.1",
+      "title": "Limit Physical Access",
+      "control_family": "Personnel Security",
+      "requirement": "Limit physical access to organizational systems, equipment, and the respective operating environments to authorized individuals.",
+      "objectives": [
+        "3.10.1[a]: authorized individuals allowed physical access are identified.",
+        "3.10.1[b]: physical access to organizational systems is limited to authorized individuals.",
+        "3.10.1[c]: physical access to equipment is limited to authorized individuals.",
+        "3.10.1[d]: physical access to operating environments is limited to authorized individuals."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening before access, same-day revocation at termination and flow-down to contractors, consistent with CMMC practice PE.L2-3.10.1."
+    },
+    {
+      "control_id": "PE.L2-3.10.2",
+      "title": "Monitor Facility",
+      "control_family": "Physical Protection",
+      "requirement": "Protect and monitor the physical facility and support infrastructure for organizational systems.",
+      "objectives": [
+        "3.10.2[a]: the physical facility where that system resides is protected.",
+        "3.10.2[b]: the support infrastructure for that system is protected.",
+        "3.10.2[c]: the physical facility where that system resides is monitored.",
+        "3.10.2[d]: the support infrastructure for that system is monitored."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled, logged facility access and environmental safeguards, including at hosting providers, consistent with CMMC practice PE.L2-3.10.2."
+    },
+    {
+      "control_id": "PE.L2-3.10.3",
+      "title": "Escort Visitors",
+      "control_family": "Physical Protection",
+      "requirement": "Escort visitors and monitor visitor activity.",
+      "objectives": [
+        "3.10.3[a]: visitors are escorted.",
+        "3.10.3[b]: visitor activity is monitored."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled, logged facility access and environmental safeguards, including at hosting providers, consistent with CMMC practice PE.L2-3.10.3."
+    },
+    {
+      "control_id": "PE.L2-3.10.4",
+      "title": "Physical Access Logs",
+      "control_family": "Physical Protection",
+      "requirement": "Maintain audit logs of physical access.",
+      "objectives": [
+        "3.10.4: audit logs of physical access are maintained."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled, logged facility access and environmental safeguards, including at hosting providers, consistent with CMMC practice PE.L2-3.10.4."
+    },
+    {
+      "control_id": "PE.L2-3.10.5",
+      "title": "Manage Physical Access",
+      "control_family": "Physical Protection",
+      "requirement": "Control and manage physical access devices.",
+      "objectives": [
+        "3.10.5[a]: physical access devices are identified.",
+        "3.10.5[b]: physical access devices are controlled.",
+        "3.10.5[c]: physical access devices are managed."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled, logged facility access and environmental safeguards, including at hosting providers, consistent with CMMC practice PE.L2-3.10.5."
+    },
+    {
+      "control_id": "PE.L2-3.10.6",
+      "title": "Alternative Work Sites",
+      "control_family": "Physical Protection",
+      "requirement": "Enforce safeguarding measures for CUI at alternate work sites.",
+      "objectives": [
+        "3.10.6[a]: safeguarding measures for CUI are defined for alternate work sites.",
+        "3.10.6[b]: safeguarding measures for CUI are enforced for alternate work sites."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require controlled, logged facility access and environmental safeguards, including at hosting providers, consistent with CMMC practice PE.L2-3.10.6."
+    },
+    {
+      "control_id": "RA.L2-3.11.1",
+      "title": "RIsk Assessments",
+      "control_family": "Risk Assessment",
+      "requirement": "Periodically assess the risk to organizational operations (including mission, functions, image, or reputation), organizational assets, and individuals, resulting from the operation of organizational systems and the associated processing, storage, or transmission of CUI",
+      "objectives": [
+        "3.11.1[a]: the frequency to assess risk to organizational operations, organizational assets, and individuals is defined.",
+        "3.11.1[b]: risk to organizational operations, organizational assets, and individuals resulting from the operation of an organizational system that processes, stores, or transmits CUI is assessed with the defined frequency."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require recurring risk assessment and vulnerability management with severity-based remediation deadlines, consistent with CMMC practice RA.L2-3.11.1."
+    },
+    {
+      "control_id": "RA.L2-3.11.2",
+      "title": "Vulnerability Scan",
+      "control_family": "Risk Assessment",
+      "requirement": "Scan for vulnerabilities in organizational systems and applications periodically and when new vulnerabilities affecting those systems and applications are identified.",
+      "objectives": [
+        "3.11.2[a]: the frequency to scan for vulnerabilities in an organizational system and its applications that process, store, or transmit CUI is defined.",
+        "3.11.2[b]: vulnerability scans are performed in an organizational system that processes, stores, or transmits CUI with the defined frequency.",
+        "3.11.2[c]: vulnerability scans are performed in an application that contains CUI with the defined frequency.",
+        "3.11.2[d]: vulnerability scans are performed in an organizational system that processes, stores, or transmits CUI when new vulnerabilities are identified.",
+        "3.11.2[e]: vulnerability scans are performed in an application that contains CUI when new vulnerabilities are identified."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require recurring risk assessment and vulnerability management with severity-based remediation deadlines, consistent with CMMC practice RA.L2-3.11.2."
+    },
+    {
+      "control_id": "RA.L2-3.11.3",
+      "title": "Vulnerability Remediation",
+      "control_family": "Risk Assessment",
+      "requirement": "Remediate vulnerabilities in accordance with risk assessments.",
+      "objectives": [
+        "3.11.3[a]: vulnerabilities are identified.",
+        "3.11.3[b]: vulnerabilities are remediated in accordance with risk assessments."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require recurring risk assessment and vulnerability management with severity-based remediation deadlines, consistent with CMMC practice RA.L2-3.11.3."
+    },
+    {
+      "control_id": "CA.L2-3.12.1",
+      "title": "Security Control Assessment",
+      "control_family": "Security Assessment",
+      "requirement": "Periodically assess the security controls in organizational systems to determine if the controls are effective in their application.",
+      "objectives": [
+        "3.12.1[a]: the frequency of security control assessments is defined.",
+        "3.12.1[b]: security controls are assessed with the defined frequency to determine if the controls are effective in their application."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assessment, delivery of results and tracked remediation of findings, consistent with CMMC practice CA.L2-3.12.1."
+    },
+    {
+      "control_id": "CA.L2-3.12.2",
+      "title": "operational Plan of Action",
+      "control_family": "Security Assessment",
+      "requirement": "Develop and implement plans of action designed to correct deficiencies and reduce or eliminate vulnerabilities in organizational systems",
+      "objectives": [
+        "3.12.2[a]: deficiencies and vulnerabilities to be addressed by the plan of action are identified.",
+        "3.12.2[b]: a plan of action is developed to correct identified deficiencies and reduce or eliminate identified vulnerabilities.",
+        "3.12.2[c]: the plan of action is implemented to correct identified deficiencies and reduce or eliminate identified vulnerabilities."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assessment, delivery of results and tracked remediation of findings, consistent with CMMC practice CA.L2-3.12.2."
+    },
+    {
+      "control_id": "CA.L2-3.12.3",
+      "title": "Security Control Monitoring",
+      "control_family": "Security Assessment",
+      "requirement": "Monitor security controls on an ongoing basis to ensure the continued effectiveness of the controls.",
+      "objectives": [
+        "3.12.3: security controls are monitored on an ongoing basis to ensure the continued effectiveness of those controls."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assessment, delivery of results and tracked remediation of findings, consistent with CMMC practice CA.L2-3.12.3."
+    },
+    {
+      "control_id": "CA.L2-3.12.4",
+      "title": "System Security Plan",
+      "control_family": "Security Assessment",
+      "requirement": "Develop, document, and periodically update system security plans that describe system boundaries, system environments of operation, how security requirements are implemented, and the relationships with or connections to other systems.",
+      "objectives": [
+        "3.12.4[a]: a system security plan is developed.",
+        "3.12.4[b]: the system boundary is described and documented in the system security plan.",
+        "3.12.4[c]: the system environment of operation is described and documented in the system security plan.",
+        "3.12.4[d]: the security requirements identified and approved by the designated authority as non-applicable are identified.",
+        "3.12.4[e]: the method of security requirement implementation is described and documented in the system security plan.",
+        "3.12.4[f]: the relationship with or connection to other systems is described and documented in the system security plan.",
+        "3.12.4[g]: the frequency to update the system security plan is defined.",
+        "3.12.4[h]: system security plan is updated with the defined frequency."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require independent annual assessment, delivery of results and tracked remediation of findings, consistent with CMMC practice CA.L2-3.12.4."
+    },
+    {
+      "control_id": "SC.L2-3.13.1",
+      "title": "Boundary Protection",
+      "control_family": "System and Communications Protection",
+      "requirement": "Monitor, control, and protect communications (i.e., information transmitted or received by organizational systems) at the external boundaries and key internal boundaries of organizational systems.",
+      "objectives": [
+        "3.13.1[a]: the external system boundary is defined.",
+        "3.13.1[b]: key internal system boundaries are defined.",
+        "3.13.1[c]: communications are monitored at the external system boundary.",
+        "3.13.1[d]: communications are monitored at key internal boundaries.",
+        "3.13.1[e]: communications are controlled at the external system boundary.",
+        "3.13.1[f]: communications are controlled at key internal boundaries.",
+        "3.13.1[g]: communications are protected at the external system boundary.",
+        "3.13.1[h]: communications are protected at key internal boundaries."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.1."
+    },
+    {
+      "control_id": "SC.L2-3.13.2",
+      "title": "Security Engineering",
+      "control_family": "System and Communications Protection",
+      "requirement": "Employ architectural designs, software development techniques, and systems engineering principles that promote effective information security within organizational systems.",
+      "objectives": [
+        "3.13.2[a]: architectural designs that promote effective information security are identified.",
+        "3.13.2[b]: software development techniques that promote effective information security are identified.",
+        "3.13.2[c]: systems engineering principles that promote effective information security are identified.",
+        "3.13.2[d]: identified architectural designs that promote effective information security are employed.",
+        "3.13.2[e]: identified software development techniques that promote effective information security are employed.",
+        "3.13.2[f]: identified systems engineering principles that promote effective information security are employed."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.2."
+    },
+    {
+      "control_id": "SC.L2-3.13.3",
+      "title": "Role Separation",
+      "control_family": "System and Communications Protection",
+      "requirement": "Separate user functionality from system management functionality.",
+      "objectives": [
+        "3.13.3[a]: user functionality is identified.",
+        "3.13.3[b]: system management functionality is identified.",
+        "3.13.3[c]: user functionality is separated from system management functionality."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.3."
+    },
+    {
+      "control_id": "SC.L2-3.13.4",
+      "title": "Shared Resource Control",
+      "control_family": "System and Communications Protection",
+      "requirement": "Prevent unauthorized and unintended information transfer via shared system resources.",
+      "objectives": [
+        "3.13.4: unauthorized and unintended information transfer via shared system resources is prevented."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.4."
+    },
+    {
+      "control_id": "SC.L2-3.13.5",
+      "title": "Public-Access System Separation",
+      "control_family": "System and Communications Protection",
+      "requirement": "Implement subnetworks for publicly accessible system components that are physically or logically separated from internal networks.",
+      "objectives": [
+        "3.13.5[a]: publicly accessible system components are identified.",
+        "3.13.5[b]: subnetworks for publicly accessible system components are physically or logically separated from internal networks."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.5."
+    },
+    {
+      "control_id": "SC.L2-3.13.6",
+      "title": "Network Communication by Exception",
+      "control_family": "System and Communications Protection",
+      "requirement": "Deny network communications traffic by default and allow network communications traffic by exception (i.e., deny all, permit by exception).",
+      "objectives": [
+        "3.13.6[a]: network communications traffic is denied by default.",
+        "3.13.6[b]: network communications traffic is allowed by exception."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.6."
+    },
+    {
+      "control_id": "SC.L2-3.13.7",
+      "title": "Split Tunneling",
+      "control_family": "System and Communications Protection",
+      "requirement": "Prevent remote devices from simultaneously establishing non-remote connections with organizational systems and communicating via some other connection to resources in external networks (i.e., split tunneling).",
+      "objectives": [
+        "3.13.7: remote devices are prevented from simultaneously establishing non-remote connections with the system and communicating via some other connection to resources in external networks (i.e., split tunneling)."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.7."
+    },
+    {
+      "control_id": "SC.L2-3.13.8",
+      "title": "Data in Transit",
+      "control_family": "System and Communications Protection",
+      "requirement": "Implement cryptographic mechanisms to prevent unauthorized disclosure of CUI during transmission unless otherwise protected by alternative physical safeguards.",
+      "objectives": [
+        "3.13.8[a]: cryptographic mechanisms intended to prevent unauthorized disclosure of CUI are identified.",
+        "3.13.8[b]: alternative physical safeguards intended to prevent unauthorized disclosure of CUI are identified.",
+        "3.13.8[c]: either cryptographic mechanisms or alternative physical safeguards are implemented to prevent unauthorized disclosure of CUI during transmission."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.8."
+    },
+    {
+      "control_id": "SC.L2-3.13.9",
+      "title": "Connections Termination",
+      "control_family": "System and Communications Protection",
+      "requirement": "Terminate network connections associated with communications sessions at the end of the sessions or after a defined period of inactivity.",
+      "objectives": [
+        "3.13.9[a]: a period of inactivity to terminate network connections associated with communications sessions is defined.",
+        "3.13.9[b]: network connections associated with communications sessions are terminated at the end of the sessions.",
+        "3.13.9[c]: network connections associated with communications sessions are terminated after the defined period of inactivity."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.9."
+    },
+    {
+      "control_id": "SC.L2-3.13.10",
+      "title": "Key Management",
+      "control_family": "System and Communications Protection",
+      "requirement": "Establish and manage cryptographic keys for cryptography employed in organizational systems.",
+      "objectives": [
+        "3.13.10[a]: cryptographic keys are established whenever cryptography is employed.",
+        "3.13.10[b]: cryptographic keys are managed whenever cryptography is employed."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.10."
+    },
+    {
+      "control_id": "SC.L2-3.13.11",
+      "title": "CUI Encryption",
+      "control_family": "System and Communications Protection",
+      "requirement": "Employ FIPS-validated cryptography when used to protect the confidentiality of CUI.",
+      "objectives": [
+        "3.13.11: FIPS-validated cryptography is employed to protect the confidentiality of CUI."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.11."
+    },
+    {
+      "control_id": "SC.L2-3.13.12",
+      "title": "Collaborative Device Control",
+      "control_family": "System and Communications Protection",
+      "requirement": "Prohibit remote activation of collaborative computing devices and provide indication of devices in use to users present at the device.",
+      "objectives": [
+        "3.13.12[a]: collaborative computing devices are identified.",
+        "3.13.12[b]: collaborative computing devices provide indication to users of devices in use.",
+        "3.13.12[c]: remote activation of collaborative computing devices is prohibited."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.12."
+    },
+    {
+      "control_id": "SC.L2-3.13.13",
+      "title": "Mobile Code",
+      "control_family": "System and Communications Protection",
+      "requirement": "Control and monitor the use of mobile code.",
+      "objectives": [
+        "3.13.13[a]: use of mobile code is controlled.",
+        "3.13.13[b]: use of mobile code is monitored."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.13."
+    },
+    {
+      "control_id": "SC.L2-3.13.14",
+      "title": "Voice over Internet Protocol",
+      "control_family": "System and Communications Protection",
+      "requirement": "Control and monitor the use of Voice over Internet Protocol (VoIP) technologies",
+      "objectives": [
+        "3.13.14[a]: use of Voice over Internet Protocol (VoIP) technologies is controlled.",
+        "3.13.14[b]: use of Voice over Internet Protocol (VoIP) technologies is monitored."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.14."
+    },
+    {
+      "control_id": "SC.L2-3.13.15",
+      "title": "Communications Authenticity",
+      "control_family": "System and Communications Protection",
+      "requirement": "Protect the authenticity of communications sessions",
+      "objectives": [
+        "3.13.15: the authenticity of communications sessions is protected."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.15."
+    },
+    {
+      "control_id": "SC.L2-3.13.16",
+      "title": "Data at Rest",
+      "control_family": "System and Communications Protection",
+      "requirement": "Protect the confidentiality of CUI at rest.",
+      "objectives": [
+        "3.13.16: the confidentiality of CUI at rest is protected."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require boundary protection, isolation and validated encryption in transit and at rest, consistent with CMMC practice SC.L2-3.13.16."
+    },
+    {
+      "control_id": "SI.L2-3.14.1",
+      "title": "Flaw Remediation",
+      "control_family": "System and Information Integrity",
+      "requirement": "Identify, report, and correct system flaws in a timely manner.",
+      "objectives": [
+        "3.14.1[a]: the time within which to identify system flaws is specified.",
+        "3.14.1[b]: system flaws are identified within the specified time frame.",
+        "3.14.1[c]: the time within which to report system flaws is specified.",
+        "3.14.1[d]: system flaws are reported within the specified time frame.",
+        "3.14.1[e]: the time within which to correct system flaws is specified.",
+        "3.14.1[f]: system flaws are corrected within the specified time frame."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with CMMC practice SI.L2-3.14.1."
+    },
+    {
+      "control_id": "SI.L2-3.14.2",
+      "title": "Malicious Code Protection",
+      "control_family": "System and Information Integrity",
+      "requirement": "Provide protection from malicious code at designated locations within organizational systems.",
+      "objectives": [
+        "3.14.2[a]: designated locations for malicious code protection are identified.",
+        "3.14.2[b]: protection from malicious code at designated locations is provided."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with CMMC practice SI.L2-3.14.2."
+    },
+    {
+      "control_id": "SI.L2-3.14.3",
+      "title": "Security Alerts & Advisories",
+      "control_family": "System and Information Integrity",
+      "requirement": "Monitor system security alerts and advisories and take action in response.",
+      "objectives": [
+        "3.14.3[a]: response actions to system security alerts and advisories are identified.",
+        "3.14.3[b]: system security alerts and advisories are monitored.",
+        "3.14.3[c]: actions in response to system security alerts and advisories are taken."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with CMMC practice SI.L2-3.14.3."
+    },
+    {
+      "control_id": "SI.L2-3.14.4",
+      "title": "Update Malicious Code Protection",
+      "control_family": "System and Information Integrity",
+      "requirement": "Update malicious code protection mechanisms when new releases are available.",
+      "objectives": [
+        "3.14.4: malicious code protection mechanisms are updated when new releases are available."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with CMMC practice SI.L2-3.14.4."
+    },
+    {
+      "control_id": "SI.L2-3.14.5",
+      "title": "System & File Scanning",
+      "control_family": "System and Information Integrity",
+      "requirement": "Perform periodic scans of organizational systems and real-time scans of files from external sources as files are downloaded, opened, or executed.",
+      "objectives": [
+        "3.14.5[a]: the frequency for malicious code scans is defined.",
+        "3.14.5[b]: malicious code scans are performed with the defined frequency.",
+        "3.14.5[c]: real-time malicious code scans of files from external sources as files are downloaded, opened, or executed are performed."
+      ],
+      "baseline_tags": [
+        "L1",
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with CMMC practice SI.L2-3.14.5."
+    },
+    {
+      "control_id": "SI.L2-3.14.6",
+      "title": "Monitor Communications for Attacks",
+      "control_family": "System and Information Integrity",
+      "requirement": "Monitor organizational systems, including inbound and outbound communications traffic, to detect attacks and indicators of potential attacks",
+      "objectives": [
+        "3.14.6[a]: the system is monitored to detect attacks and indicators of potential attacks.",
+        "3.14.6[b]: inbound communications traffic is monitored to detect attacks and indicators of potential attacks.",
+        "3.14.6[c]: outbound communications traffic is monitored to detect attacks and indicators of potential attacks."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with CMMC practice SI.L2-3.14.6."
+    },
+    {
+      "control_id": "SI.L2-3.14.7",
+      "title": "Identify Unauthorized Use",
+      "control_family": "System and Information Integrity",
+      "requirement": "Identify unauthorized use of organizational systems.",
+      "objectives": [
+        "3.14.7[a]: authorized use of the system is defined.",
+        "3.14.7[b]: unauthorized use of the system is identified."
+      ],
+      "baseline_tags": [
+        "L2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely flaw remediation, malicious code protection and continuous monitoring, consistent with CMMC practice SI.L2-3.14.7."
+    }
+  ]
+}

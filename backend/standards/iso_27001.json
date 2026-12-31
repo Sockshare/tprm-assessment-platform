@@ -1,0 +1,2607 @@
+{
+  "standard_id": "ISO_27001",
+  "name": "ISO/IEC 27001 Information Security Management",
+  "version": "2022 (incl. Amendment 1:2024)",
+  "category": "Information Security Management",
+  "source": "ISO/IEC 27001:2022 clause and Annex A numbering. Requirement text and objectives are original summaries written for this platform, not the publisher's text; consult the licensed publication for authoritative wording.",
+  "controls": [
+    {
+      "control_id": "4.1",
+      "title": "Understanding the Organization and Its Context",
+      "control_family": "Clause 4 — Context of the Organization",
+      "requirement": "Determine the internal and external issues that affect the purpose of the organization and the results expected of its information security management system (ISMS), including whether climate change is relevant.",
+      "objectives": [
+        "Relevant issues are documented and kept current.",
+        "The relevance of climate change has been considered."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a valid accredited ISO/IEC 27001 certificate whose scope covers the client services (Clause 4.1)."
+    },
+    {
+      "control_id": "4.2",
+      "title": "Needs and Expectations of Interested Parties",
+      "control_family": "Clause 4 — Context of the Organization",
+      "requirement": "Determine which interested parties matter to the ISMS, what they require, and which requirements the ISMS will address.",
+      "objectives": [
+        "Interested parties, including clients and regulators, are listed with their requirements.",
+        "Requirements addressed through the ISMS are identified."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a valid accredited ISO/IEC 27001 certificate whose scope covers the client services (Clause 4.2)."
+    },
+    {
+      "control_id": "4.3",
+      "title": "Scope of the ISMS",
+      "control_family": "Clause 4 — Context of the Organization",
+      "requirement": "Set and document the boundaries of the ISMS, considering context, requirements, and interfaces with activities done by others.",
+      "objectives": [
+        "The documented scope covers the services, locations and systems used for the client.",
+        "Dependencies on outsourced activities are identified."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a valid accredited ISO/IEC 27001 certificate whose scope covers the client services (Clause 4.3)."
+    },
+    {
+      "control_id": "4.4",
+      "title": "Information Security Management System",
+      "control_family": "Clause 4 — Context of the Organization",
+      "requirement": "Establish, run, maintain and continually improve the ISMS, including its processes and their interactions.",
+      "objectives": [
+        "ISMS processes and their interactions are defined.",
+        "Evidence shows the ISMS operating over time."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a valid accredited ISO/IEC 27001 certificate whose scope covers the client services (Clause 4.4)."
+    },
+    {
+      "control_id": "5.1",
+      "title": "Leadership and Commitment",
+      "control_family": "Clause 5 — Leadership",
+      "requirement": "Top management leads and supports the ISMS by aligning it with strategy, integrating it into processes, providing resources and promoting improvement.",
+      "objectives": [
+        "Management actions, resources and communications supporting the ISMS are evidenced."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require evidence of management commitment and accountable security ownership (ISO/IEC 27001 Clause 5.1)."
+    },
+    {
+      "control_id": "5.2",
+      "title": "Policy",
+      "control_family": "Clause 5 — Leadership",
+      "requirement": "Top management sets an information security policy that suits the organization, frames objectives, and commits to meeting requirements and improving. The policy is documented, communicated and available.",
+      "objectives": [
+        "An approved policy contains the required commitments.",
+        "The policy is communicated internally and available to interested parties."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require evidence of management commitment and accountable security ownership (ISO/IEC 27001 Clause 5.2)."
+    },
+    {
+      "control_id": "5.3",
+      "title": "Organizational Roles, Responsibilities and Authorities",
+      "control_family": "Clause 5 — Leadership",
+      "requirement": "Top management assigns and communicates security roles, including who ensures ISMS conformity and who reports on its performance.",
+      "objectives": [
+        "Security roles are documented and communicated.",
+        "ISMS performance is reported to top management."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require evidence of management commitment and accountable security ownership (ISO/IEC 27001 Clause 5.3)."
+    },
+    {
+      "control_id": "6.1.1",
+      "title": "Actions to Address Risks and Opportunities: General",
+      "control_family": "Clause 6 — Planning",
+      "requirement": "Plan actions for the risks and opportunities that affect the ISMS, integrate them into its processes, and evaluate whether they work.",
+      "objectives": [
+        "Risks and opportunities are identified with planned actions.",
+        "The effectiveness of actions is evaluated."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained risk assessment, treatment plan and Statement of Applicability (ISO/IEC 27001 Clause 6.1.1)."
+    },
+    {
+      "control_id": "6.1.2",
+      "title": "Information Security Risk Assessment",
+      "control_family": "Clause 6 — Planning",
+      "requirement": "Define and apply a risk assessment process with acceptance criteria that gives consistent, valid and comparable results. Identify, analyze and evaluate risks to confidentiality, integrity and availability, with owners.",
+      "objectives": [
+        "Risk criteria are documented.",
+        "Risks have owners, likelihood, consequences and levels.",
+        "Risks are prioritized for treatment."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained risk assessment, treatment plan and Statement of Applicability (ISO/IEC 27001 Clause 6.1.2)."
+    },
+    {
+      "control_id": "6.1.3",
+      "title": "Information Security Risk Treatment",
+      "control_family": "Clause 6 — Planning",
+      "requirement": "Choose risk treatment options and controls, compare them with Annex A, produce a Statement of Applicability with justifications, and obtain risk owners' approval of the plan and residual risk.",
+      "objectives": [
+        "The Statement of Applicability justifies inclusions and exclusions and shows implementation status.",
+        "Risk owners approved the treatment plan and residual risks."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained risk assessment, treatment plan and Statement of Applicability (ISO/IEC 27001 Clause 6.1.3)."
+    },
+    {
+      "control_id": "6.2",
+      "title": "Information Security Objectives and Planning",
+      "control_family": "Clause 6 — Planning",
+      "requirement": "Set measurable security objectives at relevant levels that match the policy, and plan what will be done, by whom, by when, with what resources and how results are evaluated.",
+      "objectives": [
+        "Objectives are measurable, monitored, communicated and updated.",
+        "Plans define actions, resources, owners, dates and evaluation."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained risk assessment, treatment plan and Statement of Applicability (ISO/IEC 27001 Clause 6.2)."
+    },
+    {
+      "control_id": "6.3",
+      "title": "Planning of Changes",
+      "control_family": "Clause 6 — Planning",
+      "requirement": "Carry out changes to the ISMS in a planned way.",
+      "objectives": [
+        "Recent ISMS changes were planned before implementation."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained risk assessment, treatment plan and Statement of Applicability (ISO/IEC 27001 Clause 6.3)."
+    },
+    {
+      "control_id": "7.1",
+      "title": "Resources",
+      "control_family": "Clause 7 — Support",
+      "requirement": "Determine and provide the resources the ISMS needs.",
+      "objectives": [
+        "Budget and staffing for security are allocated and reviewed."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require trained staff, defined communications and controlled documentation (ISO/IEC 27001 Clause 7.1)."
+    },
+    {
+      "control_id": "7.2",
+      "title": "Competence",
+      "control_family": "Clause 7 — Support",
+      "requirement": "Determine the competence needed for work affecting security, ensure people have it, act to close gaps, and keep evidence.",
+      "objectives": [
+        "Competence requirements and records exist for security roles.",
+        "Actions to close gaps are evaluated."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require trained staff, defined communications and controlled documentation (ISO/IEC 27001 Clause 7.2)."
+    },
+    {
+      "control_id": "7.3",
+      "title": "Awareness",
+      "control_family": "Clause 7 — Support",
+      "requirement": "Make people aware of the security policy, their contribution to the ISMS, and the consequences of not conforming.",
+      "objectives": [
+        "Staff can describe the policy and their responsibilities."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require trained staff, defined communications and controlled documentation (ISO/IEC 27001 Clause 7.3)."
+    },
+    {
+      "control_id": "7.4",
+      "title": "Communication",
+      "control_family": "Clause 7 — Support",
+      "requirement": "Determine what is communicated about the ISMS internally and externally, when, with whom and how.",
+      "objectives": [
+        "A communication plan covers internal and external parties."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require trained staff, defined communications and controlled documentation (ISO/IEC 27001 Clause 7.4)."
+    },
+    {
+      "control_id": "7.5.1",
+      "title": "Documented Information: General",
+      "control_family": "Clause 7 — Support",
+      "requirement": "Keep the documentation required by the standard and by the organization for an effective ISMS.",
+      "objectives": [
+        "All mandatory documents and records exist."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require trained staff, defined communications and controlled documentation (ISO/IEC 27001 Clause 7.5.1)."
+    },
+    {
+      "control_id": "7.5.2",
+      "title": "Creating and Updating Documented Information",
+      "control_family": "Clause 7 — Support",
+      "requirement": "Give documents suitable identification, format, review and approval.",
+      "objectives": [
+        "Documents show identification, version, review and approval."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require trained staff, defined communications and controlled documentation (ISO/IEC 27001 Clause 7.5.2)."
+    },
+    {
+      "control_id": "7.5.3",
+      "title": "Control of Documented Information",
+      "control_family": "Clause 7 — Support",
+      "requirement": "Control documents so that they are available, suitable and protected, including distribution, storage, change control, retention and external documents.",
+      "objectives": [
+        "Access, versions, retention and disposal of documents are controlled."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require trained staff, defined communications and controlled documentation (ISO/IEC 27001 Clause 7.5.3)."
+    },
+    {
+      "control_id": "8.1",
+      "title": "Operational Planning and Control",
+      "control_family": "Clause 8 — Operation",
+      "requirement": "Plan, implement and control the processes needed to meet requirements, control planned changes, review unintended ones, and control externally provided processes, products and services.",
+      "objectives": [
+        "Process criteria and evidence of control exist.",
+        "Outsourced processes relevant to the ISMS are controlled."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require evidence that risk assessments and treatment operate as planned (ISO/IEC 27001 Clause 8.1)."
+    },
+    {
+      "control_id": "8.2",
+      "title": "Performing Information Security Risk Assessment",
+      "control_family": "Clause 8 — Operation",
+      "requirement": "Carry out risk assessments at planned intervals or when significant changes occur, and keep the results.",
+      "objectives": [
+        "Risk assessments were performed on schedule and after significant changes."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require evidence that risk assessments and treatment operate as planned (ISO/IEC 27001 Clause 8.2)."
+    },
+    {
+      "control_id": "8.3",
+      "title": "Implementing Information Security Risk Treatment",
+      "control_family": "Clause 8 — Operation",
+      "requirement": "Implement the risk treatment plan and keep the results.",
+      "objectives": [
+        "Treatment actions are complete or on track, with records."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require evidence that risk assessments and treatment operate as planned (ISO/IEC 27001 Clause 8.3)."
+    },
+    {
+      "control_id": "9.1",
+      "title": "Monitoring, Measurement, Analysis and Evaluation",
+      "control_family": "Clause 9 — Performance Evaluation",
+      "requirement": "Determine what to monitor and measure, the methods, timing and responsibilities, and evaluate security performance and ISMS effectiveness.",
+      "objectives": [
+        "Metrics, methods, owners and timing are defined.",
+        "Results are analyzed and retained."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual surveillance audit results and internal audit summaries (ISO/IEC 27001 Clause 9.1)."
+    },
+    {
+      "control_id": "9.2.1",
+      "title": "Internal Audit: General",
+      "control_family": "Clause 9 — Performance Evaluation",
+      "requirement": "Carry out internal audits at planned intervals to check that the ISMS conforms and is effectively implemented.",
+      "objectives": [
+        "Internal audits covered the organization's own requirements and the standard."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual surveillance audit results and internal audit summaries (ISO/IEC 27001 Clause 9.2.1)."
+    },
+    {
+      "control_id": "9.2.2",
+      "title": "Internal Audit Program",
+      "control_family": "Clause 9 — Performance Evaluation",
+      "requirement": "Plan and maintain an audit program with frequency, methods, responsibilities and reporting, define criteria and scope, and use objective auditors.",
+      "objectives": [
+        "The audit program reflects process importance and earlier results.",
+        "Auditors are objective, and results go to management."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual surveillance audit results and internal audit summaries (ISO/IEC 27001 Clause 9.2.2)."
+    },
+    {
+      "control_id": "9.3.1",
+      "title": "Management Review: General",
+      "control_family": "Clause 9 — Performance Evaluation",
+      "requirement": "Top management reviews the ISMS at planned intervals for suitability, adequacy and effectiveness.",
+      "objectives": [
+        "Management reviews were held at planned intervals."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual surveillance audit results and internal audit summaries (ISO/IEC 27001 Clause 9.3.1)."
+    },
+    {
+      "control_id": "9.3.2",
+      "title": "Management Review Inputs",
+      "control_family": "Clause 9 — Performance Evaluation",
+      "requirement": "Reviews consider earlier actions, changes in issues and interested party needs, performance trends, feedback, risk results and improvement opportunities.",
+      "objectives": [
+        "Review records cover every required input."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual surveillance audit results and internal audit summaries (ISO/IEC 27001 Clause 9.3.2)."
+    },
+    {
+      "control_id": "9.3.3",
+      "title": "Management Review Results",
+      "control_family": "Clause 9 — Performance Evaluation",
+      "requirement": "Reviews produce decisions on improvement and changes to the ISMS, kept as evidence.",
+      "objectives": [
+        "Decisions and actions are recorded and tracked."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual surveillance audit results and internal audit summaries (ISO/IEC 27001 Clause 9.3.3)."
+    },
+    {
+      "control_id": "10.1",
+      "title": "Continual Improvement",
+      "control_family": "Clause 10 — Improvement",
+      "requirement": "Continually improve the suitability, adequacy and effectiveness of the ISMS.",
+      "objectives": [
+        "Improvements are identified and implemented."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require corrective action plans for nonconformities that affect client services (ISO/IEC 27001 Clause 10.1)."
+    },
+    {
+      "control_id": "10.2",
+      "title": "Nonconformity and Corrective Action",
+      "control_family": "Clause 10 — Improvement",
+      "requirement": "React to nonconformities, deal with consequences, remove causes, review effectiveness and keep records.",
+      "objectives": [
+        "Nonconformities have root causes, corrective actions and effectiveness reviews.",
+        "Certification audit nonconformities are closed."
+      ],
+      "baseline_tags": [
+        "ISMS Clauses"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require corrective action plans for nonconformities that affect client services (ISO/IEC 27001 Clause 10.2)."
+    },
+    {
+      "control_id": "A.5.1",
+      "title": "Policies for Information Security",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Define, approve, publish and communicate a security policy and topic-specific policies, obtain acknowledgment, and review them at planned intervals and after significant change.",
+      "objectives": [
+        "Policies are approved, communicated and acknowledged.",
+        "Reviews are current."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.1."
+    },
+    {
+      "control_id": "A.5.2",
+      "title": "Information Security Roles and Responsibilities",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Define and allocate security roles and responsibilities to suit the organization.",
+      "objectives": [
+        "Responsibilities are documented and assigned to named roles."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.2."
+    },
+    {
+      "control_id": "A.5.3",
+      "title": "Segregation of Duties",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Separate conflicting duties and areas of responsibility.",
+      "objectives": [
+        "Conflicting duties are identified and separated or compensated."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.3."
+    },
+    {
+      "control_id": "A.5.4",
+      "title": "Management Responsibilities",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Management requires all personnel to apply security according to the organization's policies and procedures.",
+      "objectives": [
+        "Managers brief, support and hold staff to security requirements."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.4."
+    },
+    {
+      "control_id": "A.5.5",
+      "title": "Contact with Authorities",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Establish and maintain contact with relevant authorities.",
+      "objectives": [
+        "Contacts and triggers for contacting authorities are documented."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.5."
+    },
+    {
+      "control_id": "A.5.6",
+      "title": "Contact with Special Interest Groups",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Maintain contact with security forums, special interest groups and professional associations.",
+      "objectives": [
+        "Memberships or feeds are active and used."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.6."
+    },
+    {
+      "control_id": "A.5.7",
+      "title": "Threat Intelligence",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Collect and analyze information about security threats to produce threat intelligence.",
+      "objectives": [
+        "Threat intelligence is collected, analyzed and used in controls."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.7."
+    },
+    {
+      "control_id": "A.5.8",
+      "title": "Information Security in Project Management",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Build information security into project management.",
+      "objectives": [
+        "Projects include security risk assessment and requirements."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.8."
+    },
+    {
+      "control_id": "A.5.9",
+      "title": "Inventory of Information and Other Associated Assets",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Develop and maintain an inventory of information and associated assets, with owners.",
+      "objectives": [
+        "The inventory is accurate and each asset has an owner.",
+        "Assets holding client data are identified."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.9."
+    },
+    {
+      "control_id": "A.5.10",
+      "title": "Acceptable Use of Information and Other Associated Assets",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Define, document and implement rules for acceptable use and handling of information and associated assets.",
+      "objectives": [
+        "Acceptable use rules are acknowledged by users."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.10."
+    },
+    {
+      "control_id": "A.5.11",
+      "title": "Return of Assets",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Personnel and other parties return the organization's assets when their employment, contract or agreement changes or ends.",
+      "objectives": [
+        "Return of assets is recorded for sampled leavers."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.11."
+    },
+    {
+      "control_id": "A.5.12",
+      "title": "Classification of Information",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Classify information by its security needs, based on confidentiality, integrity, availability and interested party requirements.",
+      "objectives": [
+        "A classification scheme is defined and applied to client data."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.12."
+    },
+    {
+      "control_id": "A.5.13",
+      "title": "Labelling of Information",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Develop and implement labelling procedures that match the classification scheme.",
+      "objectives": [
+        "Sampled information is labelled correctly."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.13."
+    },
+    {
+      "control_id": "A.5.14",
+      "title": "Information Transfer",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Set rules, procedures or agreements for transferring information within the organization and with others.",
+      "objectives": [
+        "Transfer methods are approved and protected.",
+        "Agreements cover transfers with external parties."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.14."
+    },
+    {
+      "control_id": "A.5.15",
+      "title": "Access Control",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Set and implement rules for physical and logical access based on business and security requirements.",
+      "objectives": [
+        "The access policy applies need-to-know and least privilege.",
+        "Sampled access matches the rules."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.15."
+    },
+    {
+      "control_id": "A.5.16",
+      "title": "Identity Management",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Manage the full life cycle of identities.",
+      "objectives": [
+        "Identities are unique, assigned to one person or entity, and removed when no longer needed."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.16."
+    },
+    {
+      "control_id": "A.5.17",
+      "title": "Authentication Information",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Control the allocation and management of authentication information, including advising people on handling it.",
+      "objectives": [
+        "Issuance, change and storage of credentials are controlled.",
+        "Default credentials are changed."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.17."
+    },
+    {
+      "control_id": "A.5.18",
+      "title": "Access Rights",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Provision, review, change and remove access rights according to the access policy.",
+      "objectives": [
+        "Access is approved by owners and reviewed regularly.",
+        "Rights are removed at termination or change."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.18."
+    },
+    {
+      "control_id": "A.5.19",
+      "title": "Information Security in Supplier Relationships",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Define and implement processes to manage security risks from use of suppliers' products or services.",
+      "objectives": [
+        "Suppliers are identified, risk-rated and assessed."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.19."
+    },
+    {
+      "control_id": "A.5.20",
+      "title": "Addressing Information Security within Supplier Agreements",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Set and agree security requirements with each supplier according to the relationship.",
+      "objectives": [
+        "Sampled supplier agreements contain security, incident, audit and termination terms."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.20."
+    },
+    {
+      "control_id": "A.5.21",
+      "title": "Managing Information Security in the ICT Supply Chain",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Define and implement processes to manage security risks in the ICT product and service supply chain.",
+      "objectives": [
+        "Requirements flow down to subcontractors.",
+        "Component origin and integrity are verified."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.21."
+    },
+    {
+      "control_id": "A.5.22",
+      "title": "Monitoring, Review and Change Management of Supplier Services",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Regularly monitor, review, evaluate and manage changes in suppliers' security practices and service delivery.",
+      "objectives": [
+        "Supplier performance and assurance reports are reviewed.",
+        "Supplier changes are assessed for risk."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.22."
+    },
+    {
+      "control_id": "A.5.23",
+      "title": "Information Security for Use of Cloud Services",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Set processes for acquiring, using, managing and exiting cloud services according to security requirements.",
+      "objectives": [
+        "Shared responsibilities are defined for each cloud service.",
+        "Exit plans exist."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.23."
+    },
+    {
+      "control_id": "A.5.24",
+      "title": "Incident Management Planning and Preparation",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Plan and prepare for incidents by defining processes, roles and responsibilities.",
+      "objectives": [
+        "An incident management plan with roles is approved and communicated."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.24."
+    },
+    {
+      "control_id": "A.5.25",
+      "title": "Assessment and Decision on Security Events",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Assess security events and decide whether to classify them as incidents.",
+      "objectives": [
+        "Classification criteria are defined and applied."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.25."
+    },
+    {
+      "control_id": "A.5.26",
+      "title": "Response to Information Security Incidents",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Respond to incidents according to documented procedures.",
+      "objectives": [
+        "Incident records show containment, evidence, escalation and communication, including to clients."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.26."
+    },
+    {
+      "control_id": "A.5.27",
+      "title": "Learning from Information Security Incidents",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Use knowledge from incidents to strengthen controls.",
+      "objectives": [
+        "Post-incident reviews lead to control improvements."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.27."
+    },
+    {
+      "control_id": "A.5.28",
+      "title": "Collection of Evidence",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Set and implement procedures to identify, collect, acquire and preserve evidence of security events.",
+      "objectives": [
+        "Procedures protect chain of custody."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.28."
+    },
+    {
+      "control_id": "A.5.29",
+      "title": "Information Security during Disruption",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Plan how to keep security at a suitable level during disruption.",
+      "objectives": [
+        "Continuity plans include security controls and are tested."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.29."
+    },
+    {
+      "control_id": "A.5.30",
+      "title": "ICT Readiness for Business Continuity",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Plan, implement, maintain and test ICT readiness based on continuity objectives.",
+      "objectives": [
+        "RTO and RPO are defined and achieved in tests."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.30."
+    },
+    {
+      "control_id": "A.5.31",
+      "title": "Legal, Statutory, Regulatory and Contractual Requirements",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Identify, document and keep current the security-related legal and contractual requirements and how they are met.",
+      "objectives": [
+        "A register of requirements is maintained, including cryptography rules."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.31."
+    },
+    {
+      "control_id": "A.5.32",
+      "title": "Intellectual Property Rights",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Implement procedures to protect intellectual property rights.",
+      "objectives": [
+        "Software licenses are tracked and compliant."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.32."
+    },
+    {
+      "control_id": "A.5.33",
+      "title": "Protection of Records",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Protect records from loss, destruction, falsification, and unauthorized access or release.",
+      "objectives": [
+        "Retention schedules and protections cover sampled records."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.33."
+    },
+    {
+      "control_id": "A.5.34",
+      "title": "Privacy and Protection of PII",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Identify and meet requirements for privacy and protection of PII under laws, regulations and contracts.",
+      "objectives": [
+        "PII processing is documented and protected.",
+        "Privacy responsibilities are assigned."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.34."
+    },
+    {
+      "control_id": "A.5.35",
+      "title": "Independent Review of Information Security",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Have the approach to security independently reviewed at planned intervals and after significant change.",
+      "objectives": [
+        "Independent review reports are current and acted on."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.35."
+    },
+    {
+      "control_id": "A.5.36",
+      "title": "Compliance with Policies, Rules and Standards",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Regularly review compliance with the organization's security policies and standards.",
+      "objectives": [
+        "Compliance reviews and corrective actions are recorded."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.36."
+    },
+    {
+      "control_id": "A.5.37",
+      "title": "Documented Operating Procedures",
+      "control_family": "Annex A.5 — Organizational Controls",
+      "requirement": "Document operating procedures for information processing facilities and make them available to those who need them.",
+      "objectives": [
+        "Procedures are current and available to operators."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require organizational security controls and flow-down consistent with ISO/IEC 27001 Annex A.5.37."
+    },
+    {
+      "control_id": "A.6.1",
+      "title": "Screening",
+      "control_family": "Annex A.6 — People Controls",
+      "requirement": "Check the backgrounds of candidates before they join and on an ongoing basis, in proportion to risk and within the law.",
+      "objectives": [
+        "Screening is complete for sampled staff with client data access."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training consistent with ISO/IEC 27001 Annex A.6.1."
+    },
+    {
+      "control_id": "A.6.2",
+      "title": "Terms and Conditions of Employment",
+      "control_family": "Annex A.6 — People Controls",
+      "requirement": "State security responsibilities of both parties in employment agreements.",
+      "objectives": [
+        "Sampled agreements contain security responsibilities."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training consistent with ISO/IEC 27001 Annex A.6.2."
+    },
+    {
+      "control_id": "A.6.3",
+      "title": "Information Security Awareness, Education and Training",
+      "control_family": "Annex A.6 — People Controls",
+      "requirement": "Give personnel and relevant others suitable awareness, education, training and policy updates for their role.",
+      "objectives": [
+        "Training completion is tracked and current."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training consistent with ISO/IEC 27001 Annex A.6.3."
+    },
+    {
+      "control_id": "A.6.4",
+      "title": "Disciplinary Process",
+      "control_family": "Annex A.6 — People Controls",
+      "requirement": "Formalize and communicate a disciplinary process for security policy violations.",
+      "objectives": [
+        "The process is documented, communicated and used."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training consistent with ISO/IEC 27001 Annex A.6.4."
+    },
+    {
+      "control_id": "A.6.5",
+      "title": "Responsibilities after Termination or Change of Employment",
+      "control_family": "Annex A.6 — People Controls",
+      "requirement": "Define, enforce and communicate security duties that remain after employment ends or changes.",
+      "objectives": [
+        "Continuing duties are communicated at exit."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training consistent with ISO/IEC 27001 Annex A.6.5."
+    },
+    {
+      "control_id": "A.6.6",
+      "title": "Confidentiality or Non-Disclosure Agreements",
+      "control_family": "Annex A.6 — People Controls",
+      "requirement": "Identify, document, review and sign confidentiality agreements with personnel and others.",
+      "objectives": [
+        "Signed agreements exist for sampled staff and third parties."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training consistent with ISO/IEC 27001 Annex A.6.6."
+    },
+    {
+      "control_id": "A.6.7",
+      "title": "Remote Working",
+      "control_family": "Annex A.6 — People Controls",
+      "requirement": "Implement security measures for personnel working remotely.",
+      "objectives": [
+        "Remote working rules and technical protections are in place."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training consistent with ISO/IEC 27001 Annex A.6.7."
+    },
+    {
+      "control_id": "A.6.8",
+      "title": "Information Security Event Reporting",
+      "control_family": "Annex A.6 — People Controls",
+      "requirement": "Provide a way for personnel to report observed or suspected security events promptly.",
+      "objectives": [
+        "A reporting channel exists and staff know it."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require screening, confidentiality terms and training consistent with ISO/IEC 27001 Annex A.6.8."
+    },
+    {
+      "control_id": "A.7.1",
+      "title": "Physical Security Perimeters",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Define and use security perimeters to protect areas with information and associated assets.",
+      "objectives": [
+        "Perimeters are defined and physically sound."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.1."
+    },
+    {
+      "control_id": "A.7.2",
+      "title": "Physical Entry",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Protect secure areas with suitable entry controls and access points.",
+      "objectives": [
+        "Entry is authorized and logged, and visitors are controlled."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.2."
+    },
+    {
+      "control_id": "A.7.3",
+      "title": "Securing Offices, Rooms and Facilities",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Design and implement physical security for offices, rooms and facilities.",
+      "objectives": [
+        "Sensitive rooms are secured and not advertised."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.3."
+    },
+    {
+      "control_id": "A.7.4",
+      "title": "Physical Security Monitoring",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Monitor premises continuously for unauthorized physical access.",
+      "objectives": [
+        "CCTV, alarms or guards operate, with retained records."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.4."
+    },
+    {
+      "control_id": "A.7.5",
+      "title": "Protecting against Physical and Environmental Threats",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Design and implement protection against natural disasters and other physical threats.",
+      "objectives": [
+        "Fire, flood, power and similar protections are maintained."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.5."
+    },
+    {
+      "control_id": "A.7.6",
+      "title": "Working in Secure Areas",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Design and implement rules for working in secure areas.",
+      "objectives": [
+        "Secure area rules are documented and followed."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.6."
+    },
+    {
+      "control_id": "A.7.7",
+      "title": "Clear Desk and Clear Screen",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Define and enforce clear desk and clear screen rules.",
+      "objectives": [
+        "Rules are enforced, and screens lock automatically."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.7."
+    },
+    {
+      "control_id": "A.7.8",
+      "title": "Equipment Siting and Protection",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Site equipment securely and protect it.",
+      "objectives": [
+        "Equipment placement reduces environmental and access risks."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.8."
+    },
+    {
+      "control_id": "A.7.9",
+      "title": "Security of Assets Off-Premises",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Protect assets used off-site.",
+      "objectives": [
+        "Off-site devices are authorized, tracked and encrypted."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.9."
+    },
+    {
+      "control_id": "A.7.10",
+      "title": "Storage Media",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Manage storage media through acquisition, use, transport and disposal according to classification.",
+      "objectives": [
+        "Media are tracked, protected in transport and securely disposed of."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.10."
+    },
+    {
+      "control_id": "A.7.11",
+      "title": "Supporting Utilities",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Protect information processing facilities from power failures and other utility disruptions.",
+      "objectives": [
+        "Backup power and utilities are tested."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.11."
+    },
+    {
+      "control_id": "A.7.12",
+      "title": "Cabling Security",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Protect power and data cables from interception, interference and damage.",
+      "objectives": [
+        "Cabling is protected and access to it is controlled."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.12."
+    },
+    {
+      "control_id": "A.7.13",
+      "title": "Equipment Maintenance",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Maintain equipment correctly to keep information available, intact and confidential.",
+      "objectives": [
+        "Maintenance is authorized, scheduled and recorded."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.13."
+    },
+    {
+      "control_id": "A.7.14",
+      "title": "Secure Disposal or Reuse of Equipment",
+      "control_family": "Annex A.7 — Physical Controls",
+      "requirement": "Verify that equipment with storage media has had sensitive data and licensed software removed or overwritten before disposal or reuse.",
+      "objectives": [
+        "Sanitization records or certificates exist for sampled equipment."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS"
+      ],
+      "suggested_addendum": "Require physical protections at vendor and hosting facilities consistent with ISO/IEC 27001 Annex A.7.14."
+    },
+    {
+      "control_id": "A.8.1",
+      "title": "User Endpoint Devices",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Protect information stored on, processed by or reachable from user endpoint devices.",
+      "objectives": [
+        "Endpoints are managed, encrypted and patched."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.1."
+    },
+    {
+      "control_id": "A.8.2",
+      "title": "Privileged Access Rights",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Restrict and manage the allocation and use of privileged access rights.",
+      "objectives": [
+        "Privileged access is approved, time-limited where possible, logged and reviewed."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.2."
+    },
+    {
+      "control_id": "A.8.3",
+      "title": "Information Access Restriction",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Restrict access to information and associated assets according to the access policy.",
+      "objectives": [
+        "Technical restrictions match the policy."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.3."
+    },
+    {
+      "control_id": "A.8.4",
+      "title": "Access to Source Code",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Manage read and write access to source code, development tools and libraries.",
+      "objectives": [
+        "Write access is limited and changes are reviewed."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.4."
+    },
+    {
+      "control_id": "A.8.5",
+      "title": "Secure Authentication",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Implement secure authentication technologies and procedures based on access restrictions and policy.",
+      "objectives": [
+        "MFA protects remote, privileged and client data access."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.5."
+    },
+    {
+      "control_id": "A.8.6",
+      "title": "Capacity Management",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Monitor and adjust resource use in line with current and expected capacity needs.",
+      "objectives": [
+        "Capacity is monitored and forecast."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.6."
+    },
+    {
+      "control_id": "A.8.7",
+      "title": "Protection against Malware",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Implement malware protection supported by user awareness.",
+      "objectives": [
+        "Anti-malware is active, current and monitored."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.7."
+    },
+    {
+      "control_id": "A.8.8",
+      "title": "Management of Technical Vulnerabilities",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Obtain information on technical vulnerabilities, evaluate exposure and take suitable action.",
+      "objectives": [
+        "Scans run regularly, and remediation meets defined deadlines.",
+        "Penetration test findings are closed."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.8."
+    },
+    {
+      "control_id": "A.8.9",
+      "title": "Configuration Management",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Establish, document, implement, monitor and review configurations of hardware, software, services and networks.",
+      "objectives": [
+        "Baselines are defined, and deviations are detected."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.9."
+    },
+    {
+      "control_id": "A.8.10",
+      "title": "Information Deletion",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Delete information in systems, devices and media when no longer required.",
+      "objectives": [
+        "Deletion follows retention periods and contract terms.",
+        "Suppliers confirm deletion."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.10."
+    },
+    {
+      "control_id": "A.8.11",
+      "title": "Data Masking",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Use data masking according to the access policy, business needs and law.",
+      "objectives": [
+        "Sensitive data is masked or pseudonymized in non-production use."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.11."
+    },
+    {
+      "control_id": "A.8.12",
+      "title": "Data Leakage Prevention",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Apply measures to prevent leakage from systems, networks and devices that handle sensitive information.",
+      "objectives": [
+        "Leakage channels are identified, monitored and blocked."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.12."
+    },
+    {
+      "control_id": "A.8.13",
+      "title": "Information Backup",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Maintain and regularly test backups of information, software and systems.",
+      "objectives": [
+        "Backups are protected, and restore tests succeed."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.13."
+    },
+    {
+      "control_id": "A.8.14",
+      "title": "Redundancy of Information Processing Facilities",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Build in enough redundancy to meet availability requirements.",
+      "objectives": [
+        "Failover is designed and tested."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.14."
+    },
+    {
+      "control_id": "A.8.15",
+      "title": "Logging",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Produce, store, protect and analyze logs of activities, exceptions, faults and other relevant events.",
+      "objectives": [
+        "Logs cover key events and are protected from tampering."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.15."
+    },
+    {
+      "control_id": "A.8.16",
+      "title": "Monitoring Activities",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Monitor networks, systems and applications for anomalous behavior and act on possible incidents.",
+      "objectives": [
+        "Monitoring is continuous, and alerts are investigated."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.16."
+    },
+    {
+      "control_id": "A.8.17",
+      "title": "Clock Synchronization",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Synchronize system clocks with approved time sources.",
+      "objectives": [
+        "Systems use approved time sources."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.17."
+    },
+    {
+      "control_id": "A.8.18",
+      "title": "Use of Privileged Utility Programs",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Restrict and tightly control utility programs that can override controls.",
+      "objectives": [
+        "Use is limited, authorized and logged."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.18."
+    },
+    {
+      "control_id": "A.8.19",
+      "title": "Installation of Software on Operational Systems",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Manage software installation on operational systems securely.",
+      "objectives": [
+        "Only authorized staff install approved, tested software."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.19."
+    },
+    {
+      "control_id": "A.8.20",
+      "title": "Network Security",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Secure, manage and control networks and network devices.",
+      "objectives": [
+        "Networks are documented, hardened and monitored."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.20."
+    },
+    {
+      "control_id": "A.8.21",
+      "title": "Security of Network Services",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Identify, implement and monitor security features, service levels and requirements of network services.",
+      "objectives": [
+        "Network service agreements contain security requirements."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.21."
+    },
+    {
+      "control_id": "A.8.22",
+      "title": "Segregation of Networks",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Separate groups of services, users and systems within networks.",
+      "objectives": [
+        "Client environments are separated from corporate and other tenants."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.22."
+    },
+    {
+      "control_id": "A.8.23",
+      "title": "Web Filtering",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Manage access to external websites to reduce exposure to malicious content.",
+      "objectives": [
+        "Malicious categories are blocked."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.23."
+    },
+    {
+      "control_id": "A.8.24",
+      "title": "Use of Cryptography",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Define and implement rules for effective cryptography, including key management.",
+      "objectives": [
+        "Approved algorithms protect data in transit and at rest.",
+        "Keys are managed through their life cycle."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.24."
+    },
+    {
+      "control_id": "A.8.25",
+      "title": "Secure Development Life Cycle",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Set and apply rules for secure development of software and systems.",
+      "objectives": [
+        "Security activities are defined for each life cycle stage."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.25."
+    },
+    {
+      "control_id": "A.8.26",
+      "title": "Application Security Requirements",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Identify, specify and approve security requirements when developing or acquiring applications.",
+      "objectives": [
+        "Security requirements are documented and approved."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.26."
+    },
+    {
+      "control_id": "A.8.27",
+      "title": "Secure System Architecture and Engineering Principles",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Establish, document, maintain and apply secure engineering principles.",
+      "objectives": [
+        "Principles such as defense in depth and zero trust are applied in designs."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.27."
+    },
+    {
+      "control_id": "A.8.28",
+      "title": "Secure Coding",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Apply secure coding principles to software development.",
+      "objectives": [
+        "Coding standards, reviews and analysis tools are used."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.28."
+    },
+    {
+      "control_id": "A.8.29",
+      "title": "Security Testing in Development and Acceptance",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Define and implement security testing in the development life cycle.",
+      "objectives": [
+        "Security tests are passed before release."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.29."
+    },
+    {
+      "control_id": "A.8.30",
+      "title": "Outsourced Development",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Direct, monitor and review outsourced development.",
+      "objectives": [
+        "Contracts and reviews enforce secure development by outsourcers."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.30."
+    },
+    {
+      "control_id": "A.8.31",
+      "title": "Separation of Development, Test and Production Environments",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Separate and secure development, test and production environments.",
+      "objectives": [
+        "Environments are separated with distinct access."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.31."
+    },
+    {
+      "control_id": "A.8.32",
+      "title": "Change Management",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Apply change management to information processing facilities and systems.",
+      "objectives": [
+        "Changes are assessed, tested, approved and recorded."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.32."
+    },
+    {
+      "control_id": "A.8.33",
+      "title": "Test Information",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Select, protect and manage test information suitably.",
+      "objectives": [
+        "Production data is not used in tests without approval and masking."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.33."
+    },
+    {
+      "control_id": "A.8.34",
+      "title": "Protection of Information Systems during Audit Testing",
+      "control_family": "Annex A.8 — Technological Controls",
+      "requirement": "Plan and agree audit tests of operational systems between testers and management.",
+      "objectives": [
+        "Audit tests are agreed and limited to protect operations."
+      ],
+      "baseline_tags": [
+        "Annex A"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require technical safeguards consistent with ISO/IEC 27001 Annex A.8.34."
+    }
+  ]
+}

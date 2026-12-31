@@ -1,0 +1,1372 @@
+{
+  "standard_id": "TPRM_BASELINE",
+  "name": "TPRM Vendor Baseline (SIG / CAIQ-Aligned)",
+  "version": "2026.2",
+  "category": "Third-Party Risk",
+  "source": "Platform baseline written for this product.",
+  "controls": [
+    {
+      "control_id": "TPRM-01",
+      "title": "72-Hour Breach Notification SLA",
+      "control_family": "Incident & Breach Notification",
+      "requirement": "Vendor must commit to notifying the client within 72 hours (or less) of confirming a security incident affecting client data.",
+      "objectives": [
+        "The contract states a notification deadline of 72 hours or less.",
+        "The trigger covers confirmed incidents at the vendor and its subprocessors.",
+        "The vendor's incident plan names client notification as a step."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Insert 72-Hour Security Incident & Breach Notification SLA into MSA/Security Exhibit."
+    },
+    {
+      "control_id": "TPRM-05",
+      "title": "Breach Notice Content and Ongoing Updates",
+      "control_family": "Incident & Breach Notification",
+      "requirement": "Notices must describe the incident, affected data and individuals, containment, remediation and a contact, with regular updates until closure.",
+      "objectives": [
+        "The notice template contains every element.",
+        "Update frequency is defined."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Insert contract language covering Breach Notice Content and Ongoing Updates."
+    },
+    {
+      "control_id": "TPRM-06",
+      "title": "Incident Cooperation, Forensics and Evidence Preservation",
+      "control_family": "Incident & Breach Notification",
+      "requirement": "Vendor must cooperate with client investigations, preserve logs and evidence, and provide a root cause report within an agreed period.",
+      "objectives": [
+        "Cooperation and evidence duties are contractual.",
+        "A root cause report deadline is set."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Insert contract language covering Incident Cooperation, Forensics and Evidence Preservation."
+    },
+    {
+      "control_id": "TPRM-07",
+      "title": "Breach Cost Responsibility",
+      "control_family": "Incident & Breach Notification",
+      "requirement": "Vendor must bear reasonable costs of a breach it causes, including notification, credit monitoring, forensics and regulatory response.",
+      "objectives": [
+        "Covered costs are listed.",
+        "Breach liability sits outside or above the general liability cap."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Insert contract language covering Breach Cost Responsibility."
+    },
+    {
+      "control_id": "TPRM-08",
+      "title": "Incident Response Plan and Annual Test",
+      "control_family": "Incident & Breach Notification",
+      "requirement": "Vendor must maintain an incident response plan and test it at least annually.",
+      "objectives": [
+        "The plan was approved within 12 months.",
+        "The latest exercise results and actions are available."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Insert contract language covering Incident Response Plan and Annual Test."
+    },
+    {
+      "control_id": "TPRM-02",
+      "title": "Subprocessor Disclosure & 30-Day Notice",
+      "control_family": "Subprocessors & Fourth Parties",
+      "requirement": "Vendor must maintain an up-to-date list of 4th-party subprocessors and provide at least 30 days advance notice before onboarding new subprocessors handling client data.",
+      "objectives": [
+        "The list shows name, purpose, data and location.",
+        "Notice of at least 30 days is contractual, with a delivery method."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Subprocessor Flow-Down & 30-Day Advance Notice clause to DPA."
+    },
+    {
+      "control_id": "TPRM-09",
+      "title": "Right to Object to Subprocessors",
+      "control_family": "Subprocessors & Fourth Parties",
+      "requirement": "The client may object to a new subprocessor on reasonable grounds, and terminate without penalty if the objection is not resolved.",
+      "objectives": [
+        "Objection and termination rights are contractual."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add subprocessor terms covering Right to Object to Subprocessors to the DPA."
+    },
+    {
+      "control_id": "TPRM-10",
+      "title": "Subprocessor Flow-Down and Liability",
+      "control_family": "Subprocessors & Fourth Parties",
+      "requirement": "Vendor must bind subprocessors in writing to obligations at least as protective as its own and remain fully liable for them.",
+      "objectives": [
+        "Sampled subprocessor contracts contain equivalent terms.",
+        "Vendor liability for subprocessors is explicit."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add subprocessor terms covering Subprocessor Flow-Down and Liability to the DPA."
+    },
+    {
+      "control_id": "TPRM-11",
+      "title": "Fourth-Party Due Diligence and Monitoring",
+      "control_family": "Subprocessors & Fourth Parties",
+      "requirement": "Vendor must assess subprocessors before engagement and at least annually.",
+      "objectives": [
+        "Assessment records exist for critical subprocessors.",
+        "Issues are tracked to closure."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add subprocessor terms covering Fourth-Party Due Diligence and Monitoring to the DPA."
+    },
+    {
+      "control_id": "TPRM-12",
+      "title": "Concentration and Critical Dependency Disclosure",
+      "control_family": "Subprocessors & Fourth Parties",
+      "requirement": "Vendor must disclose critical dependencies, such as hosting providers and single points of failure, and its plans if one fails.",
+      "objectives": [
+        "Critical dependencies and alternatives are documented."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add subprocessor terms covering Concentration and Critical Dependency Disclosure to the DPA."
+    },
+    {
+      "control_id": "TPRM-03",
+      "title": "Cyber Liability Insurance & Right-to-Audit",
+      "control_family": "Insurance & Financial Resilience",
+      "requirement": "Vendor must maintain cyber liability insurance (minimum $5M for Tier 1) and grant annual audit rights or deliver a current SOC 2 Type II report.",
+      "objectives": [
+        "A current certificate shows the required limit.",
+        "Audit rights or a current SOC 2 Type II report are in place."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Cyber Insurance Minimum ($5M) and Annual Right-to-Audit / SOC 2 Delivery clause."
+    },
+    {
+      "control_id": "TPRM-13",
+      "title": "Insurance Certificate and Cancellation Notice",
+      "control_family": "Insurance & Financial Resilience",
+      "requirement": "Vendor must provide certificates each year, notify the client before cancellation or material reduction, and keep claims-made cover for an agreed period after termination.",
+      "objectives": [
+        "Certificates are current.",
+        "Notice and tail coverage terms are contractual."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add insurance and financial terms covering Insurance Certificate and Cancellation Notice."
+    },
+    {
+      "control_id": "TPRM-14",
+      "title": "Cyber Policy Coverage Scope",
+      "control_family": "Insurance & Financial Resilience",
+      "requirement": "Cyber cover must include breach response, regulatory fines where insurable, business interruption, ransomware and third-party liability, with material exclusions disclosed.",
+      "objectives": [
+        "Policy summary lists coverage and exclusions.",
+        "Security conditions of the policy are met."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add insurance and financial terms covering Cyber Policy Coverage Scope."
+    },
+    {
+      "control_id": "TPRM-15",
+      "title": "Technology Errors & Omissions and General Liability",
+      "control_family": "Insurance & Financial Resilience",
+      "requirement": "Vendor must maintain technology E&O, commercial general liability and workers' compensation insurance suited to the services.",
+      "objectives": [
+        "Certificates show each policy and limit."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add insurance and financial terms covering Technology Errors & Omissions and General Liability."
+    },
+    {
+      "control_id": "TPRM-16",
+      "title": "Financial Viability",
+      "control_family": "Insurance & Financial Resilience",
+      "requirement": "Vendor must show that it is financially stable enough to deliver for the contract term and notify the client of material adverse change.",
+      "objectives": [
+        "Financial statements or a viability rating were reviewed within 12 months."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add insurance and financial terms covering Financial Viability."
+    },
+    {
+      "control_id": "TPRM-17",
+      "title": "Right to Audit",
+      "control_family": "Audit Rights & Assurance",
+      "requirement": "The client, its regulators and appointed auditors may audit the vendor's controls at least annually and after a security incident, with reasonable notice.",
+      "objectives": [
+        "Audit scope, notice, frequency and cost are contractual.",
+        "Audits for cause after incidents are allowed."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add audit and assurance terms covering Right to Audit."
+    },
+    {
+      "control_id": "TPRM-18",
+      "title": "Independent Assurance Reports",
+      "control_family": "Audit Rights & Assurance",
+      "requirement": "Vendor must deliver a current SOC 2 Type II, ISO 27001 certificate or equivalent each year, with bridge letters for gaps.",
+      "objectives": [
+        "The report period, scope and opinion cover the client's services.",
+        "Exceptions and user entity controls were reviewed."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add audit and assurance terms covering Independent Assurance Reports."
+    },
+    {
+      "control_id": "TPRM-19",
+      "title": "Penetration Test Summary",
+      "control_family": "Audit Rights & Assurance",
+      "requirement": "Vendor must have an independent penetration test at least annually and share a summary with remediation status.",
+      "objectives": [
+        "The summary is under 12 months old.",
+        "Critical and high findings are closed or have dates."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add audit and assurance terms covering Penetration Test Summary."
+    },
+    {
+      "control_id": "TPRM-20",
+      "title": "Security Questionnaire and Evidence Response",
+      "control_family": "Audit Rights & Assurance",
+      "requirement": "Vendor must answer security questionnaires such as SIG or CAIQ accurately, with evidence, within an agreed period.",
+      "objectives": [
+        "Responses are complete, dated and signed off."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add audit and assurance terms covering Security Questionnaire and Evidence Response."
+    },
+    {
+      "control_id": "TPRM-21",
+      "title": "Remediation of Assessment Findings",
+      "control_family": "Audit Rights & Assurance",
+      "requirement": "Vendor must fix assessment findings by severity: Critical within 30 days, High within 60, Medium within 90, or agree a plan.",
+      "objectives": [
+        "A remediation plan has owners and dates.",
+        "Overdue items are escalated."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add audit and assurance terms covering Remediation of Assessment Findings."
+    },
+    {
+      "control_id": "TPRM-22",
+      "title": "Availability SLA and Service Credits",
+      "control_family": "Service Levels & Resilience",
+      "requirement": "Vendor must commit to a measurable availability level, with defined measurement, exclusions, reporting and service credits.",
+      "objectives": [
+        "The SLA states percentage, period, exclusions and credits.",
+        "Actual performance for the last 12 months was reviewed."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add service level and resilience terms covering Availability SLA and Service Credits."
+    },
+    {
+      "control_id": "TPRM-23",
+      "title": "Support Response and Resolution Times",
+      "control_family": "Service Levels & Resilience",
+      "requirement": "Vendor must commit to response and resolution targets by severity, with escalation contacts.",
+      "objectives": [
+        "Targets by severity are contractual.",
+        "Performance is reported."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add service level and resilience terms covering Support Response and Resolution Times."
+    },
+    {
+      "control_id": "TPRM-24",
+      "title": "Recovery Objectives",
+      "control_family": "Service Levels & Resilience",
+      "requirement": "Vendor must commit to recovery time and recovery point objectives that meet the client's needs.",
+      "objectives": [
+        "RTO and RPO are contractual and match business impact.",
+        "Test results show they were achieved."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add service level and resilience terms covering Recovery Objectives."
+    },
+    {
+      "control_id": "TPRM-25",
+      "title": "Business Continuity and Disaster Recovery Testing",
+      "control_family": "Service Levels & Resilience",
+      "requirement": "Vendor must maintain continuity and recovery plans, test them at least annually, and share a summary.",
+      "objectives": [
+        "The latest test is under 12 months old, with gaps addressed."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add service level and resilience terms covering Business Continuity and Disaster Recovery Testing."
+    },
+    {
+      "control_id": "TPRM-26",
+      "title": "Backup Integrity and Isolation",
+      "control_family": "Service Levels & Resilience",
+      "requirement": "Vendor must back up client data, keep an isolated or immutable copy, and test restores.",
+      "objectives": [
+        "An isolated copy exists.",
+        "Restore tests succeeded in the last 12 months."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add service level and resilience terms covering Backup Integrity and Isolation."
+    },
+    {
+      "control_id": "TPRM-27",
+      "title": "Chronic SLA Failure and Termination Right",
+      "control_family": "Service Levels & Resilience",
+      "requirement": "The client may terminate without penalty after repeated or severe service level failures.",
+      "objectives": [
+        "The threshold for chronic failure is defined."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add service level and resilience terms covering Chronic SLA Failure and Termination Right."
+    },
+    {
+      "control_id": "TPRM-28",
+      "title": "Maintenance and Change Notification",
+      "control_family": "Service Levels & Resilience",
+      "requirement": "Vendor must give advance notice of planned maintenance and of material changes that affect security, functions or integration.",
+      "objectives": [
+        "Notice periods are contractual."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add service level and resilience terms covering Maintenance and Change Notification."
+    },
+    {
+      "control_id": "TPRM-29",
+      "title": "Data Processing Agreement",
+      "control_family": "Data Protection & Privacy",
+      "requirement": "A signed DPA must govern personal data, stating purpose, instructions, data types, security, subprocessors, rights support and deletion.",
+      "objectives": [
+        "A signed DPA covers the actual processing.",
+        "Regulatory addenda such as SCCs, CPRA terms or a BAA are included where needed."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add data protection terms covering Data Processing Agreement to the DPA."
+    },
+    {
+      "control_id": "TPRM-30",
+      "title": "Data Ownership and Use Limitation",
+      "control_family": "Data Protection & Privacy",
+      "requirement": "The client owns its data. Vendor may use it only to provide the services, and not for sale, advertising, profiling or product development without written consent.",
+      "objectives": [
+        "Ownership and use limits are contractual.",
+        "Aggregated or de-identified use is defined or prohibited."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add data protection terms covering Data Ownership and Use Limitation to the DPA."
+    },
+    {
+      "control_id": "TPRM-31",
+      "title": "Data Location and Cross-Border Transfer",
+      "control_family": "Data Protection & Privacy",
+      "requirement": "Vendor must disclose where data is stored, processed and accessed, and may not move it without notice and valid transfer safeguards.",
+      "objectives": [
+        "All locations, including support access, are listed.",
+        "Transfer mechanisms are valid."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add data protection terms covering Data Location and Cross-Border Transfer to the DPA."
+    },
+    {
+      "control_id": "TPRM-32",
+      "title": "Data Inventory and Classification",
+      "control_family": "Data Protection & Privacy",
+      "requirement": "Vendor must know which client data it holds and where, and protect it according to classification.",
+      "objectives": [
+        "The inventory shows client data elements, systems and classification."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add data protection terms covering Data Inventory and Classification to the DPA."
+    },
+    {
+      "control_id": "TPRM-33",
+      "title": "Data Subject Request Assistance",
+      "control_family": "Data Protection & Privacy",
+      "requirement": "Vendor must help the client answer data subject requests within an agreed period and forward requests received directly.",
+      "objectives": [
+        "Assistance deadlines are contractual.",
+        "The process has been tested."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add data protection terms covering Data Subject Request Assistance to the DPA."
+    },
+    {
+      "control_id": "TPRM-34",
+      "title": "Government and Legal Demand Notification",
+      "control_family": "Data Protection & Privacy",
+      "requirement": "Vendor must notify the client before disclosing data to authorities, unless prohibited by law, and disclose only what is required.",
+      "objectives": [
+        "The procedure requires legal review and notice."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add data protection terms covering Government and Legal Demand Notification to the DPA."
+    },
+    {
+      "control_id": "TPRM-35",
+      "title": "Encryption in Transit and at Rest",
+      "control_family": "Security Controls",
+      "requirement": "Vendor must encrypt client data in transit with TLS 1.2 or later and at rest with AES-256 or equivalent, with managed keys.",
+      "objectives": [
+        "Configuration evidence shows both protections.",
+        "Key management and rotation are documented."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering Encryption in Transit and at Rest."
+    },
+    {
+      "control_id": "TPRM-36",
+      "title": "MFA and Privileged Access",
+      "control_family": "Security Controls",
+      "requirement": "Vendor must enforce MFA for remote, administrative and client data access, and manage privileged access by least privilege.",
+      "objectives": [
+        "MFA enforcement is evidenced.",
+        "Privileged access is approved, logged and reviewed quarterly."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering MFA and Privileged Access."
+    },
+    {
+      "control_id": "TPRM-37",
+      "title": "Access Reviews and Prompt Revocation",
+      "control_family": "Security Controls",
+      "requirement": "Vendor must review access to client data at least quarterly and revoke access within 24 hours of termination.",
+      "objectives": [
+        "Quarterly reviews are recorded.",
+        "Sampled leavers were removed on time."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering Access Reviews and Prompt Revocation."
+    },
+    {
+      "control_id": "TPRM-38",
+      "title": "Tenant Isolation",
+      "control_family": "Security Controls",
+      "requirement": "Vendor must logically separate client data from other customers' data and test the separation.",
+      "objectives": [
+        "Isolation design is documented.",
+        "Penetration testing covers cross-tenant access."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering Tenant Isolation."
+    },
+    {
+      "control_id": "TPRM-39",
+      "title": "Vulnerability and Patch Management",
+      "control_family": "Security Controls",
+      "requirement": "Vendor must scan regularly and fix vulnerabilities by severity: Critical within 15 days, High within 30, and sooner if exploited.",
+      "objectives": [
+        "Scan and patch reports show the deadlines were met."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering Vulnerability and Patch Management."
+    },
+    {
+      "control_id": "TPRM-40",
+      "title": "Logging, Monitoring and Log Access",
+      "control_family": "Security Controls",
+      "requirement": "Vendor must log and monitor access to client data, retain logs for at least 12 months, and provide relevant logs on request.",
+      "objectives": [
+        "Retention and monitoring are evidenced.",
+        "Log access is contractual."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering Logging, Monitoring and Log Access."
+    },
+    {
+      "control_id": "TPRM-41",
+      "title": "Secure Development and Change Management",
+      "control_family": "Security Controls",
+      "requirement": "Vendor must follow a secure development life cycle with code review, security testing and controlled changes.",
+      "objectives": [
+        "Process documents and sampled changes show the controls."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering Secure Development and Change Management."
+    },
+    {
+      "control_id": "TPRM-42",
+      "title": "Software Bill of Materials and Vulnerability Disclosure",
+      "control_family": "Security Controls",
+      "requirement": "Vendor must keep a software bill of materials, monitor components and operate a vulnerability disclosure process.",
+      "objectives": [
+        "An SBOM is available on request.",
+        "A disclosure policy is published."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering Software Bill of Materials and Vulnerability Disclosure."
+    },
+    {
+      "control_id": "TPRM-43",
+      "title": "Physical and Hosting Security",
+      "control_family": "Security Controls",
+      "requirement": "Vendor must protect facilities and hosting sites that hold client data, or show the hosting provider's assurance reports.",
+      "objectives": [
+        "Hosting assurance reports are current."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering Physical and Hosting Security."
+    },
+    {
+      "control_id": "TPRM-44",
+      "title": "Endpoint Protection",
+      "control_family": "Security Controls",
+      "requirement": "Vendor devices with access to client data must be managed, encrypted, patched and protected with EDR.",
+      "objectives": [
+        "Device compliance reports cover staff with client data access."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add Security Exhibit terms covering Endpoint Protection."
+    },
+    {
+      "control_id": "TPRM-45",
+      "title": "Background Screening",
+      "control_family": "Personnel",
+      "requirement": "Vendor must screen staff and contractors with access to client data or systems, within the law, before access.",
+      "objectives": [
+        "Screening is evidenced for sampled staff."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add personnel terms covering Background Screening."
+    },
+    {
+      "control_id": "TPRM-46",
+      "title": "Security and Privacy Training",
+      "control_family": "Personnel",
+      "requirement": "Vendor must train staff at hire and at least annually.",
+      "objectives": [
+        "Completion rates for the last 12 months are available."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add personnel terms covering Security and Privacy Training."
+    },
+    {
+      "control_id": "TPRM-47",
+      "title": "Confidentiality Agreements",
+      "control_family": "Personnel",
+      "requirement": "Staff and contractors with access to client data must be bound by confidentiality duties that outlast their engagement.",
+      "objectives": [
+        "Signed agreements exist for sampled staff."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add personnel terms covering Confidentiality Agreements."
+    },
+    {
+      "control_id": "TPRM-48",
+      "title": "Security Program and Accountable Owner",
+      "control_family": "Governance & Compliance",
+      "requirement": "Vendor must maintain a written security program based on a recognized framework, with a named executive owner and annual review.",
+      "objectives": [
+        "Policies were approved within 12 months.",
+        "A CISO or equivalent is named."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add governance terms covering Security Program and Accountable Owner."
+    },
+    {
+      "control_id": "TPRM-49",
+      "title": "Compliance with Laws and Regulatory Change",
+      "control_family": "Governance & Compliance",
+      "requirement": "Vendor must comply with applicable law, support the client's regulatory duties, and notify the client if it can no longer comply.",
+      "objectives": [
+        "Applicable laws are identified.",
+        "Notice of inability to comply is contractual."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add governance terms covering Compliance with Laws and Regulatory Change."
+    },
+    {
+      "control_id": "TPRM-50",
+      "title": "Sanctions, Anti-Corruption and Ethics",
+      "control_family": "Governance & Compliance",
+      "requirement": "Vendor must comply with sanctions, anti-bribery, modern slavery and ethical sourcing rules.",
+      "objectives": [
+        "Sanctions screening is clear.",
+        "An ethics policy is in place."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add governance terms covering Sanctions, Anti-Corruption and Ethics."
+    },
+    {
+      "control_id": "TPRM-51",
+      "title": "Change of Control and Assignment",
+      "control_family": "Governance & Compliance",
+      "requirement": "Vendor must notify the client of a merger, acquisition or assignment. The client may reassess or terminate.",
+      "objectives": [
+        "Notice and termination rights are contractual."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add governance terms covering Change of Control and Assignment."
+    },
+    {
+      "control_id": "TPRM-52",
+      "title": "Liability Cap and Indemnification",
+      "control_family": "Governance & Compliance",
+      "requirement": "Vendor must indemnify the client for data breaches, privacy violations and IP infringement, with liability limits suited to the data at risk.",
+      "objectives": [
+        "A higher cap or no cap applies to data breaches.",
+        "Indemnities are explicit."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add governance terms covering Liability Cap and Indemnification."
+    },
+    {
+      "control_id": "TPRM-53",
+      "title": "Risk Tiering and Reassessment Schedule",
+      "control_family": "Governance & Compliance",
+      "requirement": "The vendor is assigned an inherent risk tier that sets assessment depth and frequency: at least annually for Tier 1, and after trigger events.",
+      "objectives": [
+        "The tier is documented with a rationale.",
+        "The next review date is set."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add governance terms covering Risk Tiering and Reassessment Schedule."
+    },
+    {
+      "control_id": "TPRM-04",
+      "title": "Offboarding & Certified Data Destruction",
+      "control_family": "Offboarding & Data Destruction",
+      "requirement": "Upon contract termination, vendor must securely return or purge all client data within 30 days and issue a signed Certificate of Data Destruction.",
+      "objectives": [
+        "The 30-day deadline and certificate are contractual.",
+        "The certificate states data, systems, method, date and signatory.",
+        "Destruction follows NIST SP 800-88 or an equivalent."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Insert 30-Day Data Return & Certificate of Destruction clause into Termination terms."
+    },
+    {
+      "control_id": "TPRM-54",
+      "title": "Data Return in a Usable Format",
+      "control_family": "Offboarding & Data Destruction",
+      "requirement": "Vendor must return client data in a common, documented format before deletion, at no unreasonable cost.",
+      "objectives": [
+        "Format, method and cost are contractual.",
+        "A test export succeeded."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add termination terms covering Data Return in a Usable Format."
+    },
+    {
+      "control_id": "TPRM-55",
+      "title": "Backup and Subprocessor Data Deletion",
+      "control_family": "Offboarding & Data Destruction",
+      "requirement": "Deletion must reach backups, archives, logs and subprocessors, with a stated deadline for backup expiry and protection until then.",
+      "objectives": [
+        "The backup expiry period is documented.",
+        "Subprocessor deletion is confirmed."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add termination terms covering Backup and Subprocessor Data Deletion."
+    },
+    {
+      "control_id": "TPRM-56",
+      "title": "Access and Integration Revocation at Exit",
+      "control_family": "Offboarding & Data Destruction",
+      "requirement": "All vendor access, accounts, API keys, tokens, certificates and network connections must be revoked at termination.",
+      "objectives": [
+        "An exit checklist covers every access path.",
+        "Revocation is verified and logged."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add termination terms covering Access and Integration Revocation at Exit."
+    },
+    {
+      "control_id": "TPRM-57",
+      "title": "Transition Assistance",
+      "control_family": "Offboarding & Data Destruction",
+      "requirement": "Vendor must provide reasonable transition assistance and continue service for an agreed period after termination.",
+      "objectives": [
+        "Transition period, scope and rates are contractual."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add termination terms covering Transition Assistance."
+    },
+    {
+      "control_id": "TPRM-58",
+      "title": "Exit Plan and Escrow",
+      "control_family": "Offboarding & Data Destruction",
+      "requirement": "Critical vendors must have a documented exit plan, and source code or environment escrow where replacement is difficult.",
+      "objectives": [
+        "The exit plan was reviewed within 12 months.",
+        "Escrow release conditions are defined where used."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add termination terms covering Exit Plan and Escrow."
+    },
+    {
+      "control_id": "TPRM-59",
+      "title": "Return of Assets and Surviving Obligations",
+      "control_family": "Offboarding & Data Destruction",
+      "requirement": "Vendor must return client equipment and credentials, and confidentiality, data protection and audit duties must survive termination.",
+      "objectives": [
+        "Asset return is recorded.",
+        "Survival clauses are explicit."
+      ],
+      "baseline_tags": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Add termination terms covering Return of Assets and Surviving Obligations."
+    }
+  ]
+}

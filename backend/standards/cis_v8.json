@@ -1,0 +1,3415 @@
+{
+  "standard_id": "CIS_V8",
+  "name": "CIS Critical Security Controls",
+  "version": "v8",
+  "category": "Security Best Practice",
+  "source": "CIS Controls v8 safeguard numbering, titles and implementation groups (Center for Internet Security). Requirement text and objectives are original summaries written for this platform, not the publisher's text; consult the licensed publication for authoritative wording.",
+  "controls": [
+    {
+      "control_id": "1.1",
+      "title": "Establish and Maintain Detailed Enterprise Asset Inventory",
+      "control_family": "CIS Control 1 — Inventory and Control of Enterprise Assets",
+      "requirement": "Keep an accurate, current inventory of every enterprise asset that can store or process data, including user devices, network devices, IoT and servers, wherever located. Record addresses, name, owner, department and approval status, and review it at least twice a year.",
+      "objectives": [
+        "The inventory holds the required attributes for a sample of assets.",
+        "Reviews took place at least every six months."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained asset inventory, consistent with CIS Safeguard 1.1."
+    },
+    {
+      "control_id": "1.2",
+      "title": "Address Unauthorized Assets",
+      "control_family": "CIS Control 1 — Inventory and Control of Enterprise Assets",
+      "requirement": "Run a process, at least weekly, that removes, blocks or quarantines assets that are not authorized.",
+      "objectives": [
+        "Unauthorized assets found in the last quarter were handled within a week."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained asset inventory, consistent with CIS Safeguard 1.2."
+    },
+    {
+      "control_id": "1.3",
+      "title": "Utilize an Active Discovery Tool",
+      "control_family": "CIS Control 1 — Inventory and Control of Enterprise Assets",
+      "requirement": "Run an active discovery tool at least daily to find assets connected to the network.",
+      "objectives": [
+        "Discovery is scheduled daily and covers all network ranges."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained asset inventory, consistent with CIS Safeguard 1.3."
+    },
+    {
+      "control_id": "1.4",
+      "title": "Use Dynamic Host Configuration Protocol (DHCP) Logging to Update Enterprise Asset Inventory",
+      "control_family": "CIS Control 1 — Inventory and Control of Enterprise Assets",
+      "requirement": "Use DHCP logs or IP address management data to update the asset inventory at least weekly.",
+      "objectives": [
+        "DHCP or IPAM data feeds the inventory weekly."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained asset inventory, consistent with CIS Safeguard 1.4."
+    },
+    {
+      "control_id": "1.5",
+      "title": "Use a Passive Asset Discovery Tool",
+      "control_family": "CIS Control 1 — Inventory and Control of Enterprise Assets",
+      "requirement": "Use passive discovery to find connected assets, and update the inventory from its results at least weekly.",
+      "objectives": [
+        "Passive discovery results are reconciled with the inventory weekly."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained asset inventory, consistent with CIS Safeguard 1.5."
+    },
+    {
+      "control_id": "2.1",
+      "title": "Establish and Maintain a Software Inventory",
+      "control_family": "CIS Control 2 — Inventory and Control of Software Assets",
+      "requirement": "Keep a detailed inventory of licensed software on enterprise assets with title, publisher, install date and business purpose, and review it at least twice a year.",
+      "objectives": [
+        "The inventory holds the required attributes.",
+        "Reviews took place at least every six months."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained software inventory, consistent with CIS Safeguard 2.1."
+    },
+    {
+      "control_id": "2.2",
+      "title": "Ensure Authorized Software is Currently Supported",
+      "control_family": "CIS Control 2 — Inventory and Control of Software Assets",
+      "requirement": "Authorize only software that its supplier still supports. Document an exception with mitigations for any unsupported software that is needed, and review support status at least monthly.",
+      "objectives": [
+        "No unsupported software runs without a documented exception.",
+        "Monthly support reviews are recorded."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained software inventory, consistent with CIS Safeguard 2.2."
+    },
+    {
+      "control_id": "2.3",
+      "title": "Address Unauthorized Software",
+      "control_family": "CIS Control 2 — Inventory and Control of Software Assets",
+      "requirement": "Remove unauthorized software or document an exception for it, reviewing at least monthly.",
+      "objectives": [
+        "Unauthorized software was removed or excepted within the monthly cycle."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained software inventory, consistent with CIS Safeguard 2.3."
+    },
+    {
+      "control_id": "2.4",
+      "title": "Utilize Automated Software Inventory Tools",
+      "control_family": "CIS Control 2 — Inventory and Control of Software Assets",
+      "requirement": "Automate the discovery and documentation of installed software where possible.",
+      "objectives": [
+        "Automated inventory tools cover in-scope assets."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained software inventory, consistent with CIS Safeguard 2.4."
+    },
+    {
+      "control_id": "2.5",
+      "title": "Allowlist Authorized Software",
+      "control_family": "CIS Control 2 — Inventory and Control of Software Assets",
+      "requirement": "Use technical controls such as allowlisting so that only authorized software can run, and reassess at least twice a year.",
+      "objectives": [
+        "Allowlisting is enforced and unauthorized software is blocked in a test."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained software inventory, consistent with CIS Safeguard 2.5."
+    },
+    {
+      "control_id": "2.6",
+      "title": "Allowlist Authorized Libraries",
+      "control_family": "CIS Control 2 — Inventory and Control of Software Assets",
+      "requirement": "Allow only authorized software libraries to load into system processes, block others, and reassess at least twice a year.",
+      "objectives": [
+        "Library loading controls are enforced and reviewed."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained software inventory, consistent with CIS Safeguard 2.6."
+    },
+    {
+      "control_id": "2.7",
+      "title": "Allowlist Authorized Scripts",
+      "control_family": "CIS Control 2 — Inventory and Control of Software Assets",
+      "requirement": "Allow only authorized scripts to run, using controls such as signing and version control, and reassess at least twice a year.",
+      "objectives": [
+        "Unsigned or unapproved scripts are blocked."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require a maintained software inventory, consistent with CIS Safeguard 2.7."
+    },
+    {
+      "control_id": "3.1",
+      "title": "Establish and Maintain a Data Management Process",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Maintain a data management process that covers sensitivity, ownership, handling, retention limits and disposal, reviewed at least annually.",
+      "objectives": [
+        "The process is documented, approved and reviewed within the last year."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.1."
+    },
+    {
+      "control_id": "3.2",
+      "title": "Establish and Maintain a Data Inventory",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Maintain an inventory of data, covering at least sensitive data, and review it at least annually.",
+      "objectives": [
+        "Sensitive data stores, including client data, appear in the inventory."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.2."
+    },
+    {
+      "control_id": "3.3",
+      "title": "Configure Data Access Control Lists",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Set access permissions on file systems, databases and applications according to need to know.",
+      "objectives": [
+        "Permissions on sampled sensitive stores match approved need."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.3."
+    },
+    {
+      "control_id": "3.4",
+      "title": "Enforce Data Retention",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Retain data according to defined minimum and maximum periods.",
+      "objectives": [
+        "Retention settings match the documented periods."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.4."
+    },
+    {
+      "control_id": "3.5",
+      "title": "Securely Dispose of Data",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Dispose of data securely, using methods suited to its sensitivity.",
+      "objectives": [
+        "Disposal records or certificates exist for sampled disposals."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.5."
+    },
+    {
+      "control_id": "3.6",
+      "title": "Encrypt Data on End-User Devices",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Encrypt data on end-user devices that hold sensitive data.",
+      "objectives": [
+        "Full-disk encryption is enforced and reported centrally."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.6."
+    },
+    {
+      "control_id": "3.7",
+      "title": "Establish and Maintain a Data Classification Scheme",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Maintain a data classification scheme and review it at least annually.",
+      "objectives": [
+        "Labels are defined and applied to sampled data."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.7."
+    },
+    {
+      "control_id": "3.8",
+      "title": "Document Data Flows",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Document data flows, including flows to service providers, and review them annually or after significant change.",
+      "objectives": [
+        "Current data flow diagrams include service providers."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.8."
+    },
+    {
+      "control_id": "3.9",
+      "title": "Encrypt Data on Removable Media",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Encrypt data on removable media.",
+      "objectives": [
+        "Removable media are blocked or encrypted by policy enforcement."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.9."
+    },
+    {
+      "control_id": "3.10",
+      "title": "Encrypt Sensitive Data in Transit",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Encrypt sensitive data in transit using current protocols such as TLS or SSH.",
+      "objectives": [
+        "Scans show only approved protocols and cipher suites."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.10."
+    },
+    {
+      "control_id": "3.11",
+      "title": "Encrypt Sensitive Data At Rest",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Encrypt sensitive data at rest on servers, applications and databases. Storage-layer encryption is the minimum, and application-layer encryption adds protection.",
+      "objectives": [
+        "Encryption at rest is enabled on every sensitive store.",
+        "Keys are managed separately from the data."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.11."
+    },
+    {
+      "control_id": "3.12",
+      "title": "Segment Data Processing and Storage Based on Sensitivity",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Separate data processing and storage by sensitivity, and keep sensitive data off lower-sensitivity assets.",
+      "objectives": [
+        "Segmentation separates sensitive systems from others."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.12."
+    },
+    {
+      "control_id": "3.13",
+      "title": "Deploy a Data Loss Prevention Solution",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Use an automated tool, such as data loss prevention, to identify sensitive data stored, processed or transmitted, including at service providers, and update the inventory.",
+      "objectives": [
+        "DLP covers endpoints and key egress points."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.13."
+    },
+    {
+      "control_id": "3.14",
+      "title": "Log Sensitive Data Access",
+      "control_family": "CIS Control 3 — Data Protection",
+      "requirement": "Log access to sensitive data, including changes and disposal.",
+      "objectives": [
+        "Access, modification and deletion events are logged for sensitive stores."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require data protection and encryption, consistent with CIS Safeguard 3.14."
+    },
+    {
+      "control_id": "4.1",
+      "title": "Establish and Maintain a Secure Configuration Process",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Maintain a secure configuration process for devices, servers, operating systems and applications, reviewed annually or after significant change.",
+      "objectives": [
+        "Hardening baselines exist for each platform.",
+        "Compliance with baselines is measured."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.1."
+    },
+    {
+      "control_id": "4.2",
+      "title": "Establish and Maintain a Secure Configuration Process for Network Infrastructure",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Maintain a secure configuration process for network devices, reviewed annually or after significant change.",
+      "objectives": [
+        "Network baselines exist and drift is detected."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.2."
+    },
+    {
+      "control_id": "4.3",
+      "title": "Configure Automatic Session Locking on Enterprise Assets",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Lock sessions automatically after inactivity: at most 15 minutes on general-purpose systems and 2 minutes on mobile devices.",
+      "objectives": [
+        "Lock settings meet the limits on sampled devices."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.3."
+    },
+    {
+      "control_id": "4.4",
+      "title": "Implement and Manage a Firewall on Servers",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Run and manage a firewall on servers where supported.",
+      "objectives": [
+        "Host firewalls or equivalent rules are active on sampled servers."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.4."
+    },
+    {
+      "control_id": "4.5",
+      "title": "Implement and Manage a Firewall on End-User Devices",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Run a host firewall on end-user devices that denies traffic by default.",
+      "objectives": [
+        "Default-deny rules are enforced on sampled devices."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.5."
+    },
+    {
+      "control_id": "4.6",
+      "title": "Securely Manage Enterprise Assets and Software",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Manage assets and software securely, using version-controlled configuration and secure protocols. Avoid Telnet and HTTP unless essential.",
+      "objectives": [
+        "Administration uses SSH, HTTPS or equivalent only."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.6."
+    },
+    {
+      "control_id": "4.7",
+      "title": "Manage Default Accounts on Enterprise Assets and Software",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Manage default accounts, such as root and administrator, by disabling them or making them unusable.",
+      "objectives": [
+        "No default credentials work on sampled systems."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.7."
+    },
+    {
+      "control_id": "4.8",
+      "title": "Uninstall or Disable Unnecessary Services on Enterprise Assets and Software",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Remove or disable services that are not needed.",
+      "objectives": [
+        "Open services on sampled systems are all justified."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.8."
+    },
+    {
+      "control_id": "4.9",
+      "title": "Configure Trusted DNS Servers on Enterprise Assets",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Configure assets to use trusted DNS servers.",
+      "objectives": [
+        "DNS settings point only to approved resolvers."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.9."
+    },
+    {
+      "control_id": "4.10",
+      "title": "Enforce Automatic Device Lockout on Portable End-User Devices",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Lock portable devices after a set number of failed logins: no more than 20 on laptops and 10 on phones and tablets.",
+      "objectives": [
+        "Lockout thresholds are enforced on sampled devices."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.10."
+    },
+    {
+      "control_id": "4.11",
+      "title": "Enforce Remote Wipe Capability on Portable End-User Devices",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Be able to remotely wipe enterprise data from enterprise-owned portable devices when needed.",
+      "objectives": [
+        "Remote wipe is enabled and has been tested."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.11."
+    },
+    {
+      "control_id": "4.12",
+      "title": "Separate Enterprise Workspaces on Mobile End-User Devices",
+      "control_family": "CIS Control 4 — Secure Configuration of Enterprise Assets and Software",
+      "requirement": "Use separate enterprise workspaces on mobile devices where supported.",
+      "objectives": [
+        "Work profiles separate enterprise and personal data."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure configuration, consistent with CIS Safeguard 4.12."
+    },
+    {
+      "control_id": "5.1",
+      "title": "Establish and Maintain an Inventory of Accounts",
+      "control_family": "CIS Control 5 — Account Management",
+      "requirement": "Keep an inventory of all user and administrator accounts, with name, username, start and stop dates and department. Validate active accounts at least quarterly.",
+      "objectives": [
+        "Quarterly account validations are recorded."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed accounts, consistent with CIS Safeguard 5.1."
+    },
+    {
+      "control_id": "5.2",
+      "title": "Use Unique Passwords",
+      "control_family": "CIS Control 5 — Account Management",
+      "requirement": "Use unique passwords: at least 8 characters with MFA and 14 without.",
+      "objectives": [
+        "Password policy settings enforce the minimum lengths and uniqueness."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed accounts, consistent with CIS Safeguard 5.2."
+    },
+    {
+      "control_id": "5.3",
+      "title": "Disable Dormant Accounts",
+      "control_family": "CIS Control 5 — Account Management",
+      "requirement": "Delete or disable accounts after 45 days without activity, where supported.",
+      "objectives": [
+        "No enabled account in the sample is inactive beyond 45 days."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed accounts, consistent with CIS Safeguard 5.3."
+    },
+    {
+      "control_id": "5.4",
+      "title": "Restrict Administrator Privileges to Dedicated Administrator Accounts",
+      "control_family": "CIS Control 5 — Account Management",
+      "requirement": "Restrict administrator rights to dedicated administrator accounts, and do everyday work from standard accounts.",
+      "objectives": [
+        "Administrators hold separate accounts for privileged tasks."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed accounts, consistent with CIS Safeguard 5.4."
+    },
+    {
+      "control_id": "5.5",
+      "title": "Establish and Maintain an Inventory of Service Accounts",
+      "control_family": "CIS Control 5 — Account Management",
+      "requirement": "Keep an inventory of service accounts with owner, review date and purpose, and review them at least quarterly.",
+      "objectives": [
+        "Every service account has an owner and a recent review."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed accounts, consistent with CIS Safeguard 5.5."
+    },
+    {
+      "control_id": "5.6",
+      "title": "Centralize Account Management",
+      "control_family": "CIS Control 5 — Account Management",
+      "requirement": "Manage accounts centrally through a directory or identity service.",
+      "objectives": [
+        "In-scope systems authenticate through the central service."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require managed accounts, consistent with CIS Safeguard 5.6."
+    },
+    {
+      "control_id": "6.1",
+      "title": "Establish an Access Granting Process",
+      "control_family": "CIS Control 6 — Access Control Management",
+      "requirement": "Follow a documented process, preferably automated, to grant access on hire, new rights or role change.",
+      "objectives": [
+        "Sampled grants show approval before access."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require MFA and controlled access, consistent with CIS Safeguard 6.1."
+    },
+    {
+      "control_id": "6.2",
+      "title": "Establish an Access Revoking Process",
+      "control_family": "CIS Control 6 — Access Control Management",
+      "requirement": "Follow a documented process, preferably automated, to revoke access immediately on termination, rights removal or role change. Disable rather than delete where audit trails matter.",
+      "objectives": [
+        "Sampled leavers lost access immediately."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require MFA and controlled access, consistent with CIS Safeguard 6.2."
+    },
+    {
+      "control_id": "6.3",
+      "title": "Require MFA for Externally-Exposed Applications",
+      "control_family": "CIS Control 6 — Access Control Management",
+      "requirement": "Require MFA on all externally exposed applications, including third-party ones, where supported.",
+      "objectives": [
+        "MFA is enforced for every externally exposed application."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require MFA and controlled access, consistent with CIS Safeguard 6.3."
+    },
+    {
+      "control_id": "6.4",
+      "title": "Require MFA for Remote Network Access",
+      "control_family": "CIS Control 6 — Access Control Management",
+      "requirement": "Require MFA for remote network access.",
+      "objectives": [
+        "Remote access fails without MFA."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require MFA and controlled access, consistent with CIS Safeguard 6.4."
+    },
+    {
+      "control_id": "6.5",
+      "title": "Require MFA for Administrative Access",
+      "control_family": "CIS Control 6 — Access Control Management",
+      "requirement": "Require MFA for all administrative access, on-site or through a provider, where supported.",
+      "objectives": [
+        "All administrative paths enforce MFA."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require MFA and controlled access, consistent with CIS Safeguard 6.5."
+    },
+    {
+      "control_id": "6.6",
+      "title": "Establish and Maintain an Inventory of Authentication and Authorization Systems",
+      "control_family": "CIS Control 6 — Access Control Management",
+      "requirement": "Keep an inventory of authentication and authorization systems, including hosted ones, reviewed at least annually.",
+      "objectives": [
+        "The inventory is complete and reviewed within the year."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require MFA and controlled access, consistent with CIS Safeguard 6.6."
+    },
+    {
+      "control_id": "6.7",
+      "title": "Centralize Access Control",
+      "control_family": "CIS Control 6 — Access Control Management",
+      "requirement": "Centralize access control through a directory or SSO provider where supported.",
+      "objectives": [
+        "In-scope assets use SSO or the directory."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require MFA and controlled access, consistent with CIS Safeguard 6.7."
+    },
+    {
+      "control_id": "6.8",
+      "title": "Define and Maintain Role-Based Access Control",
+      "control_family": "CIS Control 6 — Access Control Management",
+      "requirement": "Define and maintain role-based access with documented rights for each role, and review access at least annually.",
+      "objectives": [
+        "Role definitions are documented.",
+        "Access reviews were completed and exceptions fixed."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require MFA and controlled access, consistent with CIS Safeguard 6.8."
+    },
+    {
+      "control_id": "7.1",
+      "title": "Establish and Maintain a Vulnerability Management Process",
+      "control_family": "CIS Control 7 — Continuous Vulnerability Management",
+      "requirement": "Maintain a documented vulnerability management process, reviewed annually or after significant change.",
+      "objectives": [
+        "The process is current and defines scope, roles and timelines."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely vulnerability remediation, consistent with CIS Safeguard 7.1."
+    },
+    {
+      "control_id": "7.2",
+      "title": "Establish and Maintain a Remediation Process",
+      "control_family": "CIS Control 7 — Continuous Vulnerability Management",
+      "requirement": "Maintain a risk-based remediation process, reviewed at least monthly.",
+      "objectives": [
+        "Remediation deadlines by severity are defined and tracked."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely vulnerability remediation, consistent with CIS Safeguard 7.2."
+    },
+    {
+      "control_id": "7.3",
+      "title": "Perform Automated Operating System Patch Management",
+      "control_family": "CIS Control 7 — Continuous Vulnerability Management",
+      "requirement": "Patch operating systems automatically at least monthly.",
+      "objectives": [
+        "Patch reports show monthly coverage and handling of failures."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely vulnerability remediation, consistent with CIS Safeguard 7.3."
+    },
+    {
+      "control_id": "7.4",
+      "title": "Perform Automated Application Patch Management",
+      "control_family": "CIS Control 7 — Continuous Vulnerability Management",
+      "requirement": "Patch applications automatically at least monthly.",
+      "objectives": [
+        "Patch reports show monthly application coverage."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely vulnerability remediation, consistent with CIS Safeguard 7.4."
+    },
+    {
+      "control_id": "7.5",
+      "title": "Perform Automated Vulnerability Scans of Internal Enterprise Assets",
+      "control_family": "CIS Control 7 — Continuous Vulnerability Management",
+      "requirement": "Scan internal assets at least quarterly, with authenticated and unauthenticated scans.",
+      "objectives": [
+        "Quarterly internal scan reports cover all assets."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely vulnerability remediation, consistent with CIS Safeguard 7.5."
+    },
+    {
+      "control_id": "7.6",
+      "title": "Perform Automated Vulnerability Scans of Externally-Exposed Enterprise Assets",
+      "control_family": "CIS Control 7 — Continuous Vulnerability Management",
+      "requirement": "Scan externally exposed assets at least monthly.",
+      "objectives": [
+        "Monthly external scan reports cover all exposed assets."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely vulnerability remediation, consistent with CIS Safeguard 7.6."
+    },
+    {
+      "control_id": "7.7",
+      "title": "Remediate Detected Vulnerabilities",
+      "control_family": "CIS Control 7 — Continuous Vulnerability Management",
+      "requirement": "Fix detected vulnerabilities at least monthly, following the remediation process.",
+      "objectives": [
+        "Sampled findings were fixed within the defined deadlines."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require timely vulnerability remediation, consistent with CIS Safeguard 7.7."
+    },
+    {
+      "control_id": "8.1",
+      "title": "Establish and Maintain an Audit Log Management Process",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Maintain a log management process that covers collection, review and retention, reviewed annually or after significant change.",
+      "objectives": [
+        "The process is documented and current."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.1."
+    },
+    {
+      "control_id": "8.2",
+      "title": "Collect Audit Logs",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Collect audit logs across enterprise assets as the process requires.",
+      "objectives": [
+        "Logging is enabled on sampled assets."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.2."
+    },
+    {
+      "control_id": "8.3",
+      "title": "Ensure Adequate Audit Log Storage",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Provide enough log storage to meet the process.",
+      "objectives": [
+        "Storage capacity is monitored and meets retention needs."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.3."
+    },
+    {
+      "control_id": "8.4",
+      "title": "Standardize Time Synchronization",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Synchronize time using at least two sources where supported.",
+      "objectives": [
+        "Sampled systems use approved time sources."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.4."
+    },
+    {
+      "control_id": "8.5",
+      "title": "Collect Detailed Audit Logs",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Collect detailed logs for assets with sensitive data, including source, date, user, time and addresses.",
+      "objectives": [
+        "Log entries contain the required fields."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.5."
+    },
+    {
+      "control_id": "8.6",
+      "title": "Collect DNS Query Audit Logs",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Collect DNS query logs where appropriate.",
+      "objectives": [
+        "DNS query logs are available for investigation."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.6."
+    },
+    {
+      "control_id": "8.7",
+      "title": "Collect URL Request Audit Logs",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Collect URL request logs where appropriate.",
+      "objectives": [
+        "URL request logs are available for investigation."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.7."
+    },
+    {
+      "control_id": "8.8",
+      "title": "Collect Command-Line Audit Logs",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Collect command-line logs, for example from PowerShell, Bash and remote terminals.",
+      "objectives": [
+        "Command-line activity is logged on sampled systems."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.8."
+    },
+    {
+      "control_id": "8.9",
+      "title": "Centralize Audit Logs",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Centralize log collection and retention as far as possible.",
+      "objectives": [
+        "In-scope sources forward to the central platform."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.9."
+    },
+    {
+      "control_id": "8.10",
+      "title": "Retain Audit Logs",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Retain audit logs for at least 90 days.",
+      "objectives": [
+        "Logs from 90 days ago can be retrieved."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.10."
+    },
+    {
+      "control_id": "8.11",
+      "title": "Conduct Audit Log Reviews",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Review logs at least weekly for anomalies that may indicate a threat.",
+      "objectives": [
+        "Weekly reviews and follow-up actions are recorded."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.11."
+    },
+    {
+      "control_id": "8.12",
+      "title": "Collect Service Provider Logs",
+      "control_family": "CIS Control 8 — Audit Log Management",
+      "requirement": "Collect service provider logs where supported, such as authentication, data and user management events.",
+      "objectives": [
+        "Provider logs are ingested or available on request."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require centralized, retained audit logs, consistent with CIS Safeguard 8.12."
+    },
+    {
+      "control_id": "9.1",
+      "title": "Ensure Use of Only Fully Supported Browsers and Email Clients",
+      "control_family": "CIS Control 9 — Email and Web Browser Protections",
+      "requirement": "Allow only fully supported browsers and email clients, on the latest version.",
+      "objectives": [
+        "Installed versions are current and supported."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require email and browser protection, consistent with CIS Safeguard 9.1."
+    },
+    {
+      "control_id": "9.2",
+      "title": "Use DNS Filtering Services",
+      "control_family": "CIS Control 9 — Email and Web Browser Protections",
+      "requirement": "Use DNS filtering to block known malicious domains.",
+      "objectives": [
+        "DNS filtering applies to all assets, including remote ones."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require email and browser protection, consistent with CIS Safeguard 9.2."
+    },
+    {
+      "control_id": "9.3",
+      "title": "Maintain and Enforce Network-Based URL Filters",
+      "control_family": "CIS Control 9 — Email and Web Browser Protections",
+      "requirement": "Enforce and update network URL filters to block malicious or unapproved sites.",
+      "objectives": [
+        "URL filtering is active and updated."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require email and browser protection, consistent with CIS Safeguard 9.3."
+    },
+    {
+      "control_id": "9.4",
+      "title": "Restrict Unnecessary or Unauthorized Browser and Email Client Extensions",
+      "control_family": "CIS Control 9 — Email and Web Browser Protections",
+      "requirement": "Restrict unauthorized or unnecessary browser and email extensions.",
+      "objectives": [
+        "Extension installation is controlled by policy."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require email and browser protection, consistent with CIS Safeguard 9.4."
+    },
+    {
+      "control_id": "9.5",
+      "title": "Implement DMARC",
+      "control_family": "CIS Control 9 — Email and Web Browser Protections",
+      "requirement": "Implement DMARC, supported by SPF and DKIM, to reduce spoofing.",
+      "objectives": [
+        "DMARC, SPF and DKIM records are published and enforced."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require email and browser protection, consistent with CIS Safeguard 9.5."
+    },
+    {
+      "control_id": "9.6",
+      "title": "Block Unnecessary File Types",
+      "control_family": "CIS Control 9 — Email and Web Browser Protections",
+      "requirement": "Block unnecessary file types at the email gateway.",
+      "objectives": [
+        "Blocked file types are configured at the gateway."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require email and browser protection, consistent with CIS Safeguard 9.6."
+    },
+    {
+      "control_id": "9.7",
+      "title": "Deploy and Maintain Email Server Anti-Malware Protections",
+      "control_family": "CIS Control 9 — Email and Web Browser Protections",
+      "requirement": "Protect email servers with anti-malware such as attachment scanning or sandboxing.",
+      "objectives": [
+        "Attachments are scanned or sandboxed."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require email and browser protection, consistent with CIS Safeguard 9.7."
+    },
+    {
+      "control_id": "10.1",
+      "title": "Deploy and Maintain Anti-Malware Software",
+      "control_family": "CIS Control 10 — Malware Defenses",
+      "requirement": "Deploy and maintain anti-malware software on all enterprise assets.",
+      "objectives": [
+        "Coverage reports show active protection on all assets."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require malware defenses, consistent with CIS Safeguard 10.1."
+    },
+    {
+      "control_id": "10.2",
+      "title": "Configure Automatic Anti-Malware Signature Updates",
+      "control_family": "CIS Control 10 — Malware Defenses",
+      "requirement": "Update anti-malware signatures automatically.",
+      "objectives": [
+        "Signature age on sampled assets is current."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require malware defenses, consistent with CIS Safeguard 10.2."
+    },
+    {
+      "control_id": "10.3",
+      "title": "Disable Autorun and Autoplay for Removable Media",
+      "control_family": "CIS Control 10 — Malware Defenses",
+      "requirement": "Disable autorun and autoplay for removable media.",
+      "objectives": [
+        "Autorun is disabled by policy."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require malware defenses, consistent with CIS Safeguard 10.3."
+    },
+    {
+      "control_id": "10.4",
+      "title": "Configure Automatic Anti-Malware Scanning of Removable Media",
+      "control_family": "CIS Control 10 — Malware Defenses",
+      "requirement": "Scan removable media automatically.",
+      "objectives": [
+        "Automatic scanning is enabled."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require malware defenses, consistent with CIS Safeguard 10.4."
+    },
+    {
+      "control_id": "10.5",
+      "title": "Enable Anti-Exploitation Features",
+      "control_family": "CIS Control 10 — Malware Defenses",
+      "requirement": "Enable operating system anti-exploitation features where possible.",
+      "objectives": [
+        "Exploit protection is enabled on sampled assets."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require malware defenses, consistent with CIS Safeguard 10.5."
+    },
+    {
+      "control_id": "10.6",
+      "title": "Centrally Manage Anti-Malware Software",
+      "control_family": "CIS Control 10 — Malware Defenses",
+      "requirement": "Manage anti-malware software centrally.",
+      "objectives": [
+        "A central console reports status and policy."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require malware defenses, consistent with CIS Safeguard 10.6."
+    },
+    {
+      "control_id": "10.7",
+      "title": "Use Behavior-Based Anti-Malware Software",
+      "control_family": "CIS Control 10 — Malware Defenses",
+      "requirement": "Use behavior-based anti-malware software.",
+      "objectives": [
+        "Behavior-based detection or EDR is active."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require malware defenses, consistent with CIS Safeguard 10.7."
+    },
+    {
+      "control_id": "11.1",
+      "title": "Establish and Maintain a Data Recovery Process",
+      "control_family": "CIS Control 11 — Data Recovery",
+      "requirement": "Maintain a data recovery process covering scope, priorities and backup security, reviewed annually or after significant change.",
+      "objectives": [
+        "The process defines scope, priorities and protection of backups."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require tested, isolated backups, consistent with CIS Safeguard 11.1."
+    },
+    {
+      "control_id": "11.2",
+      "title": "Perform Automated Backups",
+      "control_family": "CIS Control 11 — Data Recovery",
+      "requirement": "Back up in-scope assets automatically at least weekly, or more often for sensitive data.",
+      "objectives": [
+        "Backup logs show successful scheduled jobs."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require tested, isolated backups, consistent with CIS Safeguard 11.2."
+    },
+    {
+      "control_id": "11.3",
+      "title": "Protect Recovery Data",
+      "control_family": "CIS Control 11 — Data Recovery",
+      "requirement": "Protect recovery data with controls equal to those for the original.",
+      "objectives": [
+        "Backups are encrypted and access-controlled."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require tested, isolated backups, consistent with CIS Safeguard 11.3."
+    },
+    {
+      "control_id": "11.4",
+      "title": "Establish and Maintain an Isolated Instance of Recovery Data",
+      "control_family": "CIS Control 11 — Data Recovery",
+      "requirement": "Keep an isolated copy of recovery data, such as offline, cloud or off-site.",
+      "objectives": [
+        "At least one copy cannot be altered from production."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require tested, isolated backups, consistent with CIS Safeguard 11.4."
+    },
+    {
+      "control_id": "11.5",
+      "title": "Test Data Recovery",
+      "control_family": "CIS Control 11 — Data Recovery",
+      "requirement": "Test recovery at least quarterly on a sample of assets.",
+      "objectives": [
+        "Quarterly restore test results are available."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require tested, isolated backups, consistent with CIS Safeguard 11.5."
+    },
+    {
+      "control_id": "12.1",
+      "title": "Ensure Network Infrastructure is Up-to-Date",
+      "control_family": "CIS Control 12 — Network Infrastructure Management",
+      "requirement": "Keep network infrastructure up to date with supported software, reviewing versions at least monthly.",
+      "objectives": [
+        "Network devices run supported versions."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure network management, consistent with CIS Safeguard 12.1."
+    },
+    {
+      "control_id": "12.2",
+      "title": "Establish and Maintain a Secure Network Architecture",
+      "control_family": "CIS Control 12 — Network Infrastructure Management",
+      "requirement": "Maintain a secure network architecture that addresses segmentation, least privilege and availability.",
+      "objectives": [
+        "The design shows segmentation and redundancy."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure network management, consistent with CIS Safeguard 12.2."
+    },
+    {
+      "control_id": "12.3",
+      "title": "Securely Manage Network Infrastructure",
+      "control_family": "CIS Control 12 — Network Infrastructure Management",
+      "requirement": "Manage network infrastructure securely, using version-controlled configuration and secure protocols.",
+      "objectives": [
+        "Network changes are version-controlled."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure network management, consistent with CIS Safeguard 12.3."
+    },
+    {
+      "control_id": "12.4",
+      "title": "Establish and Maintain Architecture Diagram(s)",
+      "control_family": "CIS Control 12 — Network Infrastructure Management",
+      "requirement": "Maintain architecture diagrams, reviewed annually or after significant change.",
+      "objectives": [
+        "Diagrams match the deployed environment."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure network management, consistent with CIS Safeguard 12.4."
+    },
+    {
+      "control_id": "12.5",
+      "title": "Centralize Network Authentication, Authorization, and Auditing (AAA)",
+      "control_family": "CIS Control 12 — Network Infrastructure Management",
+      "requirement": "Centralize network authentication, authorization and auditing.",
+      "objectives": [
+        "Network devices use central AAA."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure network management, consistent with CIS Safeguard 12.5."
+    },
+    {
+      "control_id": "12.6",
+      "title": "Use of Secure Network Management and Communication Protocols",
+      "control_family": "CIS Control 12 — Network Infrastructure Management",
+      "requirement": "Use secure network management and communication protocols, such as 802.1X and WPA2 Enterprise or better.",
+      "objectives": [
+        "Insecure management protocols are disabled."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure network management, consistent with CIS Safeguard 12.6."
+    },
+    {
+      "control_id": "12.7",
+      "title": "Ensure Remote Devices Utilize a VPN and are Connecting to an Enterprise’s AAA Infrastructure",
+      "control_family": "CIS Control 12 — Network Infrastructure Management",
+      "requirement": "Require users to authenticate to enterprise-managed VPN and authentication services before reaching enterprise resources.",
+      "objectives": [
+        "Remote access passes through managed authentication."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure network management, consistent with CIS Safeguard 12.7."
+    },
+    {
+      "control_id": "12.8",
+      "title": "Establish and Maintain Dedicated Computing Resources for All Administrative Work",
+      "control_family": "CIS Control 12 — Network Infrastructure Management",
+      "requirement": "Use dedicated, separated computing resources for administrative work, without internet access.",
+      "objectives": [
+        "Privileged workstations are separated from everyday use."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure network management, consistent with CIS Safeguard 12.8."
+    },
+    {
+      "control_id": "13.1",
+      "title": "Centralize Security Event Alerting",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Centralize security event alerting for correlation and analysis, for example in a SIEM.",
+      "objectives": [
+        "Alerts from in-scope sources reach the central platform."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.1."
+    },
+    {
+      "control_id": "13.2",
+      "title": "Deploy a Host-Based Intrusion Detection Solution",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Deploy host-based intrusion detection where appropriate.",
+      "objectives": [
+        "Host detection covers critical systems."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.2."
+    },
+    {
+      "control_id": "13.3",
+      "title": "Deploy a Network Intrusion Detection Solution",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Deploy network intrusion detection, or a cloud equivalent, where appropriate.",
+      "objectives": [
+        "Network detection covers key segments."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.3."
+    },
+    {
+      "control_id": "13.4",
+      "title": "Perform Traffic Filtering Between Network Segments",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Filter traffic between network segments where appropriate.",
+      "objectives": [
+        "Rules between segments deny by default."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.4."
+    },
+    {
+      "control_id": "13.5",
+      "title": "Manage Access Control for Remote Assets",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Control access for remote assets based on anti-malware status, configuration compliance and patch level.",
+      "objectives": [
+        "Non-compliant devices are denied or limited."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.5."
+    },
+    {
+      "control_id": "13.6",
+      "title": "Collect Network Traffic Flow Logs",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Collect network flow logs or traffic for review and alerting.",
+      "objectives": [
+        "Flow logs are collected and used for alerts."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.6."
+    },
+    {
+      "control_id": "13.7",
+      "title": "Deploy a Host-Based Intrusion Prevention Solution",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Deploy host-based intrusion prevention, such as EDR, where appropriate.",
+      "objectives": [
+        "Prevention mode is active on critical hosts."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.7."
+    },
+    {
+      "control_id": "13.8",
+      "title": "Deploy a Network Intrusion Prevention Solution",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Deploy network intrusion prevention, or a cloud equivalent, where appropriate.",
+      "objectives": [
+        "Prevention mode is active at key points."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.8."
+    },
+    {
+      "control_id": "13.9",
+      "title": "Deploy Port-Level Access Control",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Deploy port-level access control, such as 802.1X or certificates.",
+      "objectives": [
+        "Unknown devices cannot join the network."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.9."
+    },
+    {
+      "control_id": "13.10",
+      "title": "Perform Application Layer Filtering",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Filter traffic at the application layer, for example with a proxy, firewall or gateway.",
+      "objectives": [
+        "A WAF or equivalent protects exposed applications."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.10."
+    },
+    {
+      "control_id": "13.11",
+      "title": "Tune Security Event Alerting Thresholds",
+      "control_family": "CIS Control 13 — Network Monitoring and Defense",
+      "requirement": "Tune alerting thresholds at least monthly.",
+      "objectives": [
+        "Monthly tuning is recorded."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require network monitoring and defense, consistent with CIS Safeguard 13.11."
+    },
+    {
+      "control_id": "14.1",
+      "title": "Establish and Maintain a Security Awareness Program",
+      "control_family": "CIS Control 14 — Security Awareness and Skills Training",
+      "requirement": "Maintain a security awareness program with training at hire and at least annually, and review its content annually.",
+      "objectives": [
+        "Completion rates and content reviews are recorded."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require security training, consistent with CIS Safeguard 14.1."
+    },
+    {
+      "control_id": "14.2",
+      "title": "Train Workforce Members to Recognize Social Engineering Attacks",
+      "control_family": "CIS Control 14 — Security Awareness and Skills Training",
+      "requirement": "Train staff to recognize social engineering such as phishing, pretexting and tailgating.",
+      "objectives": [
+        "Training and phishing simulation results are available."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require security training, consistent with CIS Safeguard 14.2."
+    },
+    {
+      "control_id": "14.3",
+      "title": "Train Workforce Members on Authentication Best Practices",
+      "control_family": "CIS Control 14 — Security Awareness and Skills Training",
+      "requirement": "Train staff on authentication practice, including MFA, passwords and credential management.",
+      "objectives": [
+        "Authentication topics appear in the training."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require security training, consistent with CIS Safeguard 14.3."
+    },
+    {
+      "control_id": "14.4",
+      "title": "Train Workforce on Data Handling Best Practices",
+      "control_family": "CIS Control 14 — Security Awareness and Skills Training",
+      "requirement": "Train staff to identify, store, transfer, archive and destroy sensitive data, and on clear desk and screen practice.",
+      "objectives": [
+        "Data handling topics appear in the training."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require security training, consistent with CIS Safeguard 14.4."
+    },
+    {
+      "control_id": "14.5",
+      "title": "Train Workforce Members on Causes of Unintentional Data Exposure",
+      "control_family": "CIS Control 14 — Security Awareness and Skills Training",
+      "requirement": "Train staff on causes of unintentional exposure, such as misdelivery, lost devices and publishing to the wrong audience.",
+      "objectives": [
+        "Exposure scenarios appear in the training."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require security training, consistent with CIS Safeguard 14.5."
+    },
+    {
+      "control_id": "14.6",
+      "title": "Train Workforce Members on Recognizing and Reporting Security Incidents",
+      "control_family": "CIS Control 14 — Security Awareness and Skills Training",
+      "requirement": "Train staff to recognize and report possible incidents.",
+      "objectives": [
+        "Staff can describe how to report an incident."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require security training, consistent with CIS Safeguard 14.6."
+    },
+    {
+      "control_id": "14.7",
+      "title": "Train Workforce on How to Identify and Report if Their Enterprise Assets are Missing Security Updates",
+      "control_family": "CIS Control 14 — Security Awareness and Skills Training",
+      "requirement": "Train staff to report missing updates and failed automated tools.",
+      "objectives": [
+        "Reporting of update failures is covered."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Low",
+      "sla_days": 180,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require security training, consistent with CIS Safeguard 14.7."
+    },
+    {
+      "control_id": "14.8",
+      "title": "Train Workforce on the Dangers of Connecting to and Transmitting Enterprise Data Over Insecure Networks",
+      "control_family": "CIS Control 14 — Security Awareness and Skills Training",
+      "requirement": "Train staff on the dangers of insecure networks, including secure home network setup for remote staff.",
+      "objectives": [
+        "Insecure network risks are covered."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require security training, consistent with CIS Safeguard 14.8."
+    },
+    {
+      "control_id": "14.9",
+      "title": "Conduct Role-Specific Security Awareness and Skills Training",
+      "control_family": "CIS Control 14 — Security Awareness and Skills Training",
+      "requirement": "Give role-specific security training, such as secure administration, secure coding and advanced social engineering awareness.",
+      "objectives": [
+        "Role-based training is completed by relevant staff."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require security training, consistent with CIS Safeguard 14.9."
+    },
+    {
+      "control_id": "15.1",
+      "title": "Establish and Maintain an Inventory of Service Providers",
+      "control_family": "CIS Control 15 — Service Provider Management",
+      "requirement": "Keep an inventory of service providers with classification and an enterprise contact, reviewed annually or after significant change.",
+      "objectives": [
+        "All providers handling client data are listed."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require service provider oversight, consistent with CIS Safeguard 15.1."
+    },
+    {
+      "control_id": "15.2",
+      "title": "Establish and Maintain a Service Provider Management Policy",
+      "control_family": "CIS Control 15 — Service Provider Management",
+      "requirement": "Maintain a service provider policy covering classification, inventory, assessment, monitoring and decommissioning, reviewed annually or after significant change.",
+      "objectives": [
+        "The policy covers the full provider life cycle."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require service provider oversight, consistent with CIS Safeguard 15.2."
+    },
+    {
+      "control_id": "15.3",
+      "title": "Classify Service Providers",
+      "control_family": "CIS Control 15 — Service Provider Management",
+      "requirement": "Classify service providers by factors such as data sensitivity, volume, availability, regulation and risk, reviewed annually.",
+      "objectives": [
+        "Each provider has a current classification."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require service provider oversight, consistent with CIS Safeguard 15.3."
+    },
+    {
+      "control_id": "15.4",
+      "title": "Ensure Service Provider Contracts Include Security Requirements",
+      "control_family": "CIS Control 15 — Service Provider Management",
+      "requirement": "Include security requirements in service provider contracts, such as minimum program, incident notification, encryption and disposal terms, and review contracts annually.",
+      "objectives": [
+        "Sampled contracts contain the required security terms."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require service provider oversight, consistent with CIS Safeguard 15.4."
+    },
+    {
+      "control_id": "15.5",
+      "title": "Assess Service Providers",
+      "control_family": "CIS Control 15 — Service Provider Management",
+      "requirement": "Assess service providers according to policy, for example using SOC 2 or PCI reports or questionnaires. Reassess at least annually and at new or renewed contracts.",
+      "objectives": [
+        "Assessments exist for critical providers within the last year."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require service provider oversight, consistent with CIS Safeguard 15.5."
+    },
+    {
+      "control_id": "15.6",
+      "title": "Monitor Service Providers",
+      "control_family": "CIS Control 15 — Service Provider Management",
+      "requirement": "Monitor service providers according to policy, for example through reassessment, release notes and dark web monitoring.",
+      "objectives": [
+        "Monitoring output and actions are recorded."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require service provider oversight, consistent with CIS Safeguard 15.6."
+    },
+    {
+      "control_id": "15.7",
+      "title": "Securely Decommission Service Providers",
+      "control_family": "CIS Control 15 — Service Provider Management",
+      "requirement": "Decommission service providers securely, including account deactivation, ending data flows and disposal of data.",
+      "objectives": [
+        "Offboarding records show access removal and data destruction."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require service provider oversight, consistent with CIS Safeguard 15.7."
+    },
+    {
+      "control_id": "16.1",
+      "title": "Establish and Maintain a Secure Application Development Process",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Maintain a secure development process covering design standards, coding practice, training, vulnerability management, third-party code and testing, reviewed annually or after significant change.",
+      "objectives": [
+        "The secure development process is documented and followed."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.1."
+    },
+    {
+      "control_id": "16.2",
+      "title": "Establish and Maintain a Process to Accept and Address Software Vulnerabilities",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Maintain a process to receive and address vulnerability reports, including from outside parties, with intake, assignment, remediation and tracking. Review it annually.",
+      "objectives": [
+        "A public reporting channel exists and reports are tracked."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.2."
+    },
+    {
+      "control_id": "16.3",
+      "title": "Perform Root Cause Analysis on Security Vulnerabilities",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Perform root cause analysis on security vulnerabilities to fix underlying issues.",
+      "objectives": [
+        "Root causes are recorded for significant vulnerabilities."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.3."
+    },
+    {
+      "control_id": "16.4",
+      "title": "Establish and Manage an Inventory of Third-Party Software Components",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Maintain an inventory of third-party components (a bill of materials) with their risks, reviewed at least monthly.",
+      "objectives": [
+        "An SBOM is generated and reviewed monthly."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.4."
+    },
+    {
+      "control_id": "16.5",
+      "title": "Use Up-to-Date and Trusted Third-Party Software Components",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Use current, trusted third-party components from trusted sources, checked for vulnerabilities before use.",
+      "objectives": [
+        "Dependency checks block known vulnerable components."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.5."
+    },
+    {
+      "control_id": "16.6",
+      "title": "Establish and Maintain a Severity Rating System and Process for Application Vulnerabilities",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Maintain a severity rating system for application vulnerabilities with a minimum acceptance level for release, reviewed annually.",
+      "objectives": [
+        "Release criteria are defined and enforced."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.6."
+    },
+    {
+      "control_id": "16.7",
+      "title": "Use Standard Hardening Configuration Templates for Application Infrastructure",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Use standard hardening templates for application infrastructure, including servers, databases, containers and cloud services.",
+      "objectives": [
+        "Templates are applied and not weakened by in-house software."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.7."
+    },
+    {
+      "control_id": "16.8",
+      "title": "Separate Production and Non-Production Systems",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Keep production and non-production environments separate.",
+      "objectives": [
+        "Environments, credentials and data are separated."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.8."
+    },
+    {
+      "control_id": "16.9",
+      "title": "Train Developers in Application Security Concepts and Secure Coding",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Train developers in secure coding for their environment at least annually.",
+      "objectives": [
+        "Developer training records are current."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.9."
+    },
+    {
+      "control_id": "16.10",
+      "title": "Apply Secure Design Principles in Application Architectures",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Apply secure design principles such as least privilege, input checking and reduced attack surface.",
+      "objectives": [
+        "Design reviews show the principles applied."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.10."
+    },
+    {
+      "control_id": "16.11",
+      "title": "Leverage Vetted Modules or Services for Application Security Components",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Use vetted modules or services for security functions such as identity, encryption and logging.",
+      "objectives": [
+        "No home-grown cryptography or authentication is used."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.11."
+    },
+    {
+      "control_id": "16.12",
+      "title": "Implement Code-Level Security Checks",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Use static and dynamic analysis in the development life cycle.",
+      "objectives": [
+        "SAST and DAST run in the pipeline and findings are triaged."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.12."
+    },
+    {
+      "control_id": "16.13",
+      "title": "Conduct Application Penetration Testing",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Conduct application penetration tests, using authenticated testing for critical applications.",
+      "objectives": [
+        "A recent application penetration test and retest are available."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.13."
+    },
+    {
+      "control_id": "16.14",
+      "title": "Conduct Threat Modeling",
+      "control_family": "CIS Control 16 — Application Software Security",
+      "requirement": "Conduct threat modeling before code is written.",
+      "objectives": [
+        "Threat models exist for significant designs."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require secure application development, consistent with CIS Safeguard 16.14."
+    },
+    {
+      "control_id": "17.1",
+      "title": "Designate Personnel to Manage Incident Handling",
+      "control_family": "CIS Control 17 — Incident Response Management",
+      "requirement": "Name one key person and at least one backup to manage incident handling, reviewed annually or after significant change. Assign an internal overseer if a third party is used.",
+      "objectives": [
+        "Primary and backup incident managers are named."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require incident response readiness, consistent with CIS Safeguard 17.1."
+    },
+    {
+      "control_id": "17.2",
+      "title": "Establish and Maintain Contact Information for Reporting Security Incidents",
+      "control_family": "CIS Control 17 — Incident Response Management",
+      "requirement": "Maintain contact details for parties to be informed of incidents, verified at least annually.",
+      "objectives": [
+        "Client, regulator, insurer and law enforcement contacts are current."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require incident response readiness, consistent with CIS Safeguard 17.2."
+    },
+    {
+      "control_id": "17.3",
+      "title": "Establish and Maintain an Enterprise Process for Reporting Incidents",
+      "control_family": "CIS Control 17 — Incident Response Management",
+      "requirement": "Maintain a process for staff to report incidents, including timing, contacts, method and minimum information, reviewed annually.",
+      "objectives": [
+        "The reporting process is published to all staff."
+      ],
+      "baseline_tags": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require incident response readiness, consistent with CIS Safeguard 17.3."
+    },
+    {
+      "control_id": "17.4",
+      "title": "Establish and Maintain an Incident Response Process",
+      "control_family": "CIS Control 17 — Incident Response Management",
+      "requirement": "Maintain an incident response process with roles, compliance requirements and a communication plan, reviewed annually or after significant change.",
+      "objectives": [
+        "The plan is approved and reviewed within the year.",
+        "Client notification timelines are included."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Critical",
+      "sla_days": 30,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require incident response readiness, consistent with CIS Safeguard 17.4."
+    },
+    {
+      "control_id": "17.5",
+      "title": "Assign Key Roles and Responsibilities",
+      "control_family": "CIS Control 17 — Incident Response Management",
+      "requirement": "Assign key incident roles across legal, IT, security, communications and HR, reviewed annually.",
+      "objectives": [
+        "A role matrix is current."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require incident response readiness, consistent with CIS Safeguard 17.5."
+    },
+    {
+      "control_id": "17.6",
+      "title": "Define Mechanisms for Communicating During Incident Response",
+      "control_family": "CIS Control 17 — Incident Response Management",
+      "requirement": "Define primary and secondary communication methods for use during incidents, reviewed annually.",
+      "objectives": [
+        "An out-of-band channel is defined."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require incident response readiness, consistent with CIS Safeguard 17.6."
+    },
+    {
+      "control_id": "17.7",
+      "title": "Conduct Routine Incident Response Exercises",
+      "control_family": "CIS Control 17 — Incident Response Management",
+      "requirement": "Run incident response exercises for key staff at least annually, testing communication, decisions and workflow.",
+      "objectives": [
+        "The latest exercise report and actions are available."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require incident response readiness, consistent with CIS Safeguard 17.7."
+    },
+    {
+      "control_id": "17.8",
+      "title": "Conduct Post-Incident Reviews",
+      "control_family": "CIS Control 17 — Incident Response Management",
+      "requirement": "Conduct post-incident reviews to capture lessons and follow-up.",
+      "objectives": [
+        "Reviews and completed actions exist for past incidents."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require incident response readiness, consistent with CIS Safeguard 17.8."
+    },
+    {
+      "control_id": "17.9",
+      "title": "Establish and Maintain Security Incident Thresholds",
+      "control_family": "CIS Control 17 — Incident Response Management",
+      "requirement": "Maintain incident thresholds that distinguish incidents from events, reviewed annually.",
+      "objectives": [
+        "Severity criteria are documented and applied."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require incident response readiness, consistent with CIS Safeguard 17.9."
+    },
+    {
+      "control_id": "18.1",
+      "title": "Establish and Maintain a Penetration Testing Program",
+      "control_family": "CIS Control 18 — Penetration Testing",
+      "requirement": "Maintain a penetration testing program suited to size and complexity, covering scope, frequency, limits, contacts, remediation and retrospectives.",
+      "objectives": [
+        "The program is documented and approved."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual penetration testing, consistent with CIS Safeguard 18.1."
+    },
+    {
+      "control_id": "18.2",
+      "title": "Perform Periodic External Penetration Tests",
+      "control_family": "CIS Control 18 — Penetration Testing",
+      "requirement": "Perform external penetration tests at least annually, including reconnaissance, by a qualified party.",
+      "objectives": [
+        "A report from the last 12 months is available."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual penetration testing, consistent with CIS Safeguard 18.2."
+    },
+    {
+      "control_id": "18.3",
+      "title": "Remediate Penetration Test Findings",
+      "control_family": "CIS Control 18 — Penetration Testing",
+      "requirement": "Fix penetration test findings according to policy.",
+      "objectives": [
+        "Findings are closed or formally accepted."
+      ],
+      "baseline_tags": [
+        "IG2",
+        "IG3"
+      ],
+      "default_severity": "High",
+      "sla_days": 60,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual penetration testing, consistent with CIS Safeguard 18.3."
+    },
+    {
+      "control_id": "18.4",
+      "title": "Validate Security Measures",
+      "control_family": "CIS Control 18 — Penetration Testing",
+      "requirement": "Validate security measures after each test and tune detection where needed.",
+      "objectives": [
+        "Detection was updated for techniques used in testing."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual penetration testing, consistent with CIS Safeguard 18.4."
+    },
+    {
+      "control_id": "18.5",
+      "title": "Perform Periodic Internal Penetration Tests",
+      "control_family": "CIS Control 18 — Penetration Testing",
+      "requirement": "Perform internal penetration tests at least annually.",
+      "objectives": [
+        "A report from the last 12 months is available."
+      ],
+      "baseline_tags": [
+        "IG3"
+      ],
+      "default_severity": "Medium",
+      "sla_days": 90,
+      "delivery_models": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "AI Application"
+      ],
+      "suggested_addendum": "Require annual penetration testing, consistent with CIS Safeguard 18.5."
+    }
+  ]
+}

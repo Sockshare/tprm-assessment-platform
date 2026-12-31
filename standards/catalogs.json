@@ -1,0 +1,274 @@
+{
+  "TPRM_BASELINE": {
+    "name": "TPRM Vendor Baseline (SIG / CAIQ-Aligned)",
+    "version": "2026.1",
+    "category": "Third-Party Risk",
+    "controls": [
+      {
+        "control_id": "TPRM-01",
+        "title": "72-Hour Breach Notification SLA",
+        "requirement": "Vendor must commit to notifying the client within 72 hours (or less) of confirming a security incident affecting client data.",
+        "default_severity": "Critical",
+        "sla_days": 30,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Insert 72-Hour Security Incident & Breach Notification SLA into MSA/Security Exhibit."
+      },
+      {
+        "control_id": "TPRM-02",
+        "title": "Subprocessor Disclosure & 30-Day Notice",
+        "requirement": "Vendor must maintain an up-to-date list of 4th-party subprocessors and provide at least 30 days advance notice before onboarding new subprocessors handling client data.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Add Subprocessor Flow-Down & 30-Day Advance Notice clause to DPA."
+      },
+      {
+        "control_id": "TPRM-03",
+        "title": "Cyber Liability Insurance & Right-to-Audit",
+        "requirement": "Vendor must maintain cyber liability insurance (minimum $5M for Tier 1) and grant annual audit rights or deliver a current SOC 2 Type II report.",
+        "default_severity": "Medium",
+        "sla_days": 90,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Add Cyber Insurance Minimum ($5M) and Annual Right-to-Audit / SOC 2 Delivery clause."
+      },
+      {
+        "control_id": "TPRM-04",
+        "title": "Offboarding & Certified Data Destruction",
+        "requirement": "Upon contract termination, vendor must securely return or purge all client data within 30 days and issue a signed Certificate of Data Destruction.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Insert 30-Day Data Return & Certificate of Destruction clause into Termination terms."
+      }
+    ]
+  },
+  "SOC2": {
+    "name": "SOC 2 Trust Services Criteria",
+    "version": "2017 (2022 Points of Focus)",
+    "category": "Security & Assurance",
+    "controls": [
+      {
+        "control_id": "CC6.1",
+        "title": "Logical Access & Phishing-Resistant MFA",
+        "requirement": "Logical access to production systems and customer data must enforce least privilege, unique user IDs, SSO, and MFA for all privileged and customer-facing accounts.",
+        "default_severity": "Critical",
+        "sla_days": 30,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Mandate SSO/MFA for all privileged and customer-facing access in Security Exhibit."
+      },
+      {
+        "control_id": "CC6.7",
+        "title": "Encryption in Transit & at Rest",
+        "requirement": "Customer data must be encrypted in transit (TLS 1.2+) and at rest (AES-256) with documented key management and rotation.",
+        "default_severity": "Critical",
+        "sla_days": 30,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Require TLS 1.2+ and AES-256 encryption standards in Security Exhibit."
+      },
+      {
+        "control_id": "CC7.4",
+        "title": "Incident Response Plan & Annual Testing",
+        "requirement": "Vendor must maintain a documented Incident Response Plan tested via tabletop exercises at least annually.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Require annual IR plan testing and summary attestation."
+      },
+      {
+        "control_id": "CC8.1",
+        "title": "Change Management & Peer Review",
+        "requirement": "Production changes must follow formal change management with peer code review, automated testing, and separation of duties.",
+        "default_severity": "Medium",
+        "sla_days": 90,
+        "delivery_models": ["SaaS", "PaaS", "AI Application"],
+        "suggested_addendum": "Require documented SDLC and change management controls in Security Exhibit."
+      }
+    ]
+  },
+  "NIST_800_53": {
+    "name": "NIST SP 800-53 Rev. 5 / 800-171",
+    "version": "Rev. 5",
+    "category": "Federal & Enterprise Security",
+    "controls": [
+      {
+        "control_id": "AC-3",
+        "title": "Access Enforcement & RBAC Reviews",
+        "requirement": "Enforce approved authorizations for logical access using RBAC with quarterly privileged access reviews.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Require quarterly RBAC access reviews for accounts touching client environments."
+      },
+      {
+        "control_id": "AU-2",
+        "title": "Immutable Audit Logging & Retention",
+        "requirement": "Generate, protect, and retain tamper-evident audit logs for authentication, privileged actions, and data access for at least 12 months.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Specify 12-month immutable audit log retention and SIEM export availability."
+      },
+      {
+        "control_id": "SR-3",
+        "title": "Supply Chain Risk Management & SBOM",
+        "requirement": "Maintain processes to identify and mitigate third-party software supply chain risks, including vulnerability monitoring and SBOM availability.",
+        "default_severity": "Medium",
+        "sla_days": 90,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Require SBOM availability and third-party vulnerability disclosure commitments."
+      }
+    ]
+  },
+  "CSA_CCM": {
+    "name": "CSA Cloud Controls Matrix (SaaS / PaaS / IaaS)",
+    "version": "v4.0",
+    "category": "Cloud Security",
+    "controls": [
+      {
+        "control_id": "CCM-AIS-04",
+        "title": "Multi-Tenant Logical Isolation (SaaS / PaaS)",
+        "requirement": "Customer data and workloads in multi-tenant SaaS/PaaS environments must be strictly isolated at the database, compute, and API layers to prevent cross-tenant leakage.",
+        "default_severity": "Critical",
+        "sla_days": 30,
+        "delivery_models": ["SaaS", "PaaS", "AI Application"],
+        "suggested_addendum": "Require explicit logical tenant isolation warranties and annual isolation pen-test verification."
+      },
+      {
+        "control_id": "CCM-IVS-03",
+        "title": "Network Segmentation & Virtualization Hardening (IaaS / PaaS)",
+        "requirement": "Production cloud networks must enforce VPC segmentation, zero-trust east-west firewalling, and hardened hypervisor/container runtimes.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["PaaS", "IaaS"],
+        "suggested_addendum": "Document IaaS/PaaS Shared Responsibility Matrix and VPC isolation guarantees."
+      },
+      {
+        "control_id": "CCM-CEK-03",
+        "title": "Key Management & BYOK / KMS Controls",
+        "requirement": "Cryptographic keys must be stored in FIPS 140-2/3 validated HSM/KMS modules separated from encrypted data, with support for customer-managed keys (BYOK) where required.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["SaaS", "PaaS", "IaaS"],
+        "suggested_addendum": "Specify FIPS 140-2/3 KMS key separation and optional BYOK support."
+      }
+    ]
+  },
+  "PRIVACY": {
+    "name": "Global Privacy Baseline (GDPR / CCPA-CPRA / ISO 27701)",
+    "version": "2026.1",
+    "category": "Privacy & Data Protection",
+    "controls": [
+      {
+        "control_id": "PRIV-01",
+        "title": "Data Processing Agreement (GDPR Art. 28 / CPRA Service Provider)",
+        "requirement": "Processing of personal data must be governed by a binding DPA defining purpose limitation, explicit 'No Sale/Sharing' CPRA terms, and cross-border transfer safeguards (SCCs).",
+        "default_severity": "Critical",
+        "sla_days": 30,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Execute Standard DPA with EU SCCs and California CPRA 'Service Provider / No Sale' addendum."
+      },
+      {
+        "control_id": "PRIV-02",
+        "title": "Data Subject Rights (DSR) & Deletion SLA",
+        "requirement": "Vendor must support access, correction, opt-out, and deletion requests for personal data within 30 days (GDPR/CCPA statutory windows).",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["SaaS", "PaaS", "AI Application"],
+        "suggested_addendum": "Add 15-day Vendor DSR Assistance SLA to DPA to meet 30/45-day statutory deadlines."
+      },
+      {
+        "control_id": "PRIV-03",
+        "title": "Data Minimization, Retention & Pseudonymization (GDPR Art. 32)",
+        "requirement": "Personal data must be minimized to stated business purposes, masked/pseudonymized in non-production environments, and purged per documented retention schedules.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Prohibit use of live production PII in staging/dev environments and set explicit retention limits."
+      }
+    ]
+  },
+  "AI_GOVERNANCE": {
+    "name": "AI Governance (NIST AI RMF 1.0 / ISO 42001 / EU AI Act)",
+    "version": "2026.1",
+    "category": "AI & LLM Security",
+    "controls": [
+      {
+        "control_id": "AI-01",
+        "title": "Zero Training on Customer Data & Zero Data Retention (ZDR)",
+        "requirement": "Vendor must contractually guarantee that client prompts, uploaded files, and outputs are never used to train or fine-tune foundation models, and support Zero Data Retention (ZDR) for sensitive inference.",
+        "default_severity": "Critical",
+        "sla_days": 30,
+        "delivery_models": ["AI Application", "SaaS"],
+        "suggested_addendum": "Insert AI Addendum prohibiting model training on customer data and mandating Zero Data Retention (ZDR)."
+      },
+      {
+        "control_id": "AI-02",
+        "title": "Model Provenance, Upstream LLM Subprocessors & PII Scrubbing",
+        "requirement": "Vendor must disclose all underlying foundation models and third-party LLM APIs (e.g., OpenAI, Anthropic, AWS Bedrock) and implement PII redaction/guardrails prior to external inference.",
+        "default_severity": "High",
+        "sla_days": 45,
+        "delivery_models": ["AI Application", "SaaS"],
+        "suggested_addendum": "Require full disclosure of upstream LLM providers and pre-inference PII scrubbing controls."
+      },
+      {
+        "control_id": "AI-03",
+        "title": "Prompt Injection Defense & Human-in-the-Loop Oversight",
+        "requirement": "AI systems must enforce input/output guardrails against prompt injection and data exfiltration, with documented human-in-the-loop (HITL) oversight for high-impact decisions.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["AI Application"],
+        "suggested_addendum": "Require adversarial AI red-teaming summary and human-oversight documentation (NIST AI RMF / EU AI Act)."
+      }
+    ]
+  },
+  "PCI_DSS": {
+    "name": "PCI DSS",
+    "version": "v4.0.1",
+    "category": "Payment Security",
+    "controls": [
+      {
+        "control_id": "PCI-REQ-3",
+        "title": "Protect Stored Account Data (PAN) & Tokenization",
+        "requirement": "Primary Account Numbers (PAN) must be rendered unreadable via strong cryptography or tokenization; sensitive authentication data must never be stored post-authorization.",
+        "default_severity": "Critical",
+        "sla_days": 30,
+        "delivery_models": ["SaaS", "PaaS", "IaaS"],
+        "suggested_addendum": "Require current PCI DSS v4.0.1 Attestation of Compliance (AoC) and PAN tokenization warranty."
+      },
+      {
+        "control_id": "PCI-REQ-11",
+        "title": "Quarterly ASV Scans & Annual Penetration Testing",
+        "requirement": "Perform quarterly Approved Scanning Vendor (ASV) external vulnerability scans and annual external/internal penetration testing with documented remediation.",
+        "default_severity": "High",
+        "sla_days": 45,
+        "delivery_models": ["SaaS", "PaaS", "IaaS"],
+        "suggested_addendum": "Require annual pen-test executive summary and 30-day Critical/High remediation SLA."
+      }
+    ]
+  },
+  "HIPAA": {
+    "name": "HIPAA Security Rule",
+    "version": "45 CFR Part 164",
+    "category": "Healthcare Privacy & Security",
+    "controls": [
+      {
+        "control_id": "HIPAA-164.308B",
+        "title": "Business Associate Agreement (BAA)",
+        "requirement": "A signed HIPAA Business Associate Agreement must be executed prior to creating, receiving, maintaining, or transmitting any ePHI.",
+        "default_severity": "Critical",
+        "sla_days": 30,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Execute HIPAA Business Associate Agreement (BAA) before onboarding or ePHI transmission."
+      },
+      {
+        "control_id": "HIPAA-164.312B",
+        "title": "ePHI Audit Controls & 6-Year Retention",
+        "requirement": "Implement mechanisms to record and examine activity in systems containing ePHI, retaining HIPAA compliance documentation for 6 years.",
+        "default_severity": "High",
+        "sla_days": 60,
+        "delivery_models": ["SaaS", "PaaS", "IaaS", "AI Application"],
+        "suggested_addendum": "Mandate ePHI access audit logging and 6-year HIPAA documentation retention."
+      }
+    ]
+  }
+}

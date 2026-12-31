@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: tprm_postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-tprm_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tprm_dev_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-tprm_workbench}
+    ports:
+      - "${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - tprm_pgdata:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tprm_admin -d tprm_workbench"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  tprm_pgdata:
