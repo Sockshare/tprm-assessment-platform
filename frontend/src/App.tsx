@@ -20,8 +20,15 @@ import {
   Search,
   Sun,
   X,
+  Settings,
+  Loader2,
+  Briefcase,
 } from 'lucide-react';
 import { api } from './api';
+import AdminPanel from './AdminPanel';
+import MarkdownView from './MarkdownView';
+import QuestionnaireBuilder from './QuestionnaireBuilder';
+import AnalystWorkbench from './AnalystWorkbench';
 import AuditVerifyPanel from './AuditVerifyPanel';
 import RiskExceptionPanel from './RiskExceptionPanel';
 import CommandPalette, { type PaletteNavItem } from './CommandPalette';
@@ -29,7 +36,6 @@ import ExecutiveCharts from './ExecutiveCharts';
 import InherentRiskScorer from './InherentRiskScorer';
 import AsyncJobProgress, { type AssessmentJobState } from './AsyncJobProgress';
 import EvidenceUploader from './EvidenceUploader';
-import QuestionnairesTab from './QuestionnairesTab';
 import StandardsLibrary from './StandardsLibrary';
 import type {
   AssessmentDetail,
@@ -40,7 +46,7 @@ import type {
   VendorDetail,
 } from './types';
 
-type TabKey = 'dashboard' | 'vendor' | 'assessment' | 'followups' | 'ai' | 'questionnaires' | 'standards' | 'audit';
+type TabKey = 'dashboard' | 'vendor' | 'assessment' | 'followups' | 'ai' | 'questionnaires' | 'workbench' | 'standards' | 'audit' | 'admin';
 
 const NAV_ITEMS: PaletteNavItem<TabKey>[] = [
   { key: 'dashboard', label: 'Executive Dashboard', group: 'Overview', icon: LayoutDashboard },
@@ -48,9 +54,11 @@ const NAV_ITEMS: PaletteNavItem<TabKey>[] = [
   { key: 'assessment', label: 'Assessment & Findings', group: 'Third-Party Risk', icon: ClipboardCheck },
   { key: 'followups', label: 'Follow-Ups & Addendums', group: 'Third-Party Risk', icon: ListChecks },
   { key: 'questionnaires', label: 'Questionnaires', group: 'Third-Party Risk', icon: FileQuestion },
+  { key: 'workbench', label: 'Analyst Workbench', group: 'Third Party Risk', icon: Briefcase },
   { key: 'ai', label: 'AI Insights', group: 'Governance & Assurance', icon: Sparkles },
   { key: 'standards', label: 'Standards Library', group: 'Governance & Assurance', icon: BookOpen },
   { key: 'audit', label: 'Audit Logs', group: 'Governance & Assurance', icon: History },
+  { key: 'admin', label: 'Admin Panel', group: 'Governance & Assurance', icon: Settings },
 ];
 const NAV_GROUPS = [...new Set(NAV_ITEMS.map((n) => n.group))];
 
@@ -443,6 +451,34 @@ export default function App() {
 
   const toggleArrayValue = (arr: string[], val: string) =>
     arr.includes(val) ? arr.filter((x) => x !== val) : [...arr, val];
+
+  const [updatingContext, setUpdatingContext] = useState(false);
+  const [contextUpdateMsg, setContextUpdateMsg] = useState<string | null>(null);
+
+  const handleUpdateContext = async () => {
+    setUpdatingContext(true);
+    setContextUpdateMsg(null);
+    try {
+      const res = await fetch('/api/living-context/update', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ model: aiModel || 'qwen3:8b' }),
+      });
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+      setLivingDoc({
+        content_md: data.content_md || '',
+        token_estimate: data.token_estimate || Math.ceil((data.content_md || '').length / 4),
+        sha256_hash: data.sha256_hash || 'updated',
+      });
+      
+      setContextUpdateMsg(`Context updated by ${data.model} (${Number(data.chars || 0).toLocaleString()} chars)`);
+    } catch (e: unknown) {
+      setContextUpdateMsg(`Update failed: ${e instanceof Error ? e.message : String(e)}`);
+    } finally {
+      setUpdatingContext(false);
+    }
+  };
 
   return (
     <div className={`app-shell ${collapsed ? 'sidebar-collapsed' : ''}`}>
@@ -875,7 +911,7 @@ export default function App() {
               </div>
               <div className="chat-box">
                 {aiMessages.length === 0 && <div className="muted">Ask anything grounded in your live TPRM data—e.g. "Which vendors have open Critical risks?"</div>}
-                {aiMessages.map((m, idx) => (<div key={idx} className={`chat-msg ${m.role}`}>{m.text}</div>))}
+                {aiMessages.map((m, idx) => (<div key={idx} className={`chat-msg ${m.role}`}><MarkdownView content={m.text} /></div>))}
               </div>
               <form onSubmit={handleAskAi} style={{ display: 'flex', gap: '0.5rem' }}>
                 <input style={{ flex: 1 }} value={aiPrompt} onChange={(e) => setAiPrompt(e.target.value)} placeholder="Ask your local Ollama TPRM copilot..." />
@@ -883,23 +919,18 @@ export default function App() {
               </form>
             </div>
             <div className="card">
-              <div className="card-header"><h3 className="card-title">Live Grounded Context Document</h3><button className="btn btn-sm" onClick={refreshLivingContext}><RefreshCw size={13} /> Rebuild</button></div>
-              {livingDoc && (<><div className="mono muted" style={{ marginBottom: '0.5rem' }}>Tokens: ~{livingDoc.token_estimate} | SHA-256: {livingDoc.sha256_hash.slice(0, 16)}…</div><div className="pre-box mono">{livingDoc.content_md}</div></>)}
+              <div className="card-header"><h3 className="card-title">Live Grounded Context Document</h3><div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>{contextUpdateMsg && <span className="muted" style={{ fontSize: "0.78rem" }}>{contextUpdateMsg}</span>}<button className="btn btn-primary btn-sm" onClick={handleUpdateContext} disabled={updatingContext}>{updatingContext ? <Loader2 size={13} /> : <Sparkles size={13} />} {updatingContext ? 'Updating Context...' : 'Update Context'}</button></div></div>
+              {livingDoc && (<><div className="context-meta-bar"><span className="meta-pill">Tokens: ~{livingDoc.token_estimate.toLocaleString()}</span><span className="meta-pill">SHA-256: {livingDoc.sha256_hash.slice(0, 16)}…</span></div><div className="context-doc-surface"><MarkdownView content={livingDoc.content_md} /></div></>)}
             </div>
           </div>
         )}
 
-        {tab === 'questionnaires' && (
-          <QuestionnairesTab
-            standards={Object.fromEntries(standardsIndex.map((s) => [s.standard_id, s]))}
-            selectedVendorId={selectedVendorId}
-            vendorName={vendors.find((v) => v.id === selectedVendorId)?.name}
-          />
-        )}
+        {tab === 'questionnaires' && <QuestionnaireBuilder vendors={vendors} selectedVendorId={selectedVendorId} />}
+        {tab === 'workbench' && <AnalystWorkbench vendors={vendors} selectedVendorId={selectedVendorId} />}
 
         {tab === 'standards' && <StandardsLibrary key={libraryTarget.visit} initialStandardId={libraryTarget.id} index={standardsIndex} badgeClass={BADGE_CLASS} />}
-
-        {tab === 'audit' && (
+        {tab === 'admin' && <AdminPanel onDataChanged={() => window.location.reload()} />}
+      {tab === 'audit' && (
           <>
             <AuditVerifyPanel />
             <div className="card">

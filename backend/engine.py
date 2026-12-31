@@ -123,12 +123,12 @@ async def evaluate_control_with_ollama(
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_prompt},
         ],
-        "stream": False,
+        "stream": False, "think": False,
         "options": {"temperature": 0, **context_options(len(system_prompt) + len(user_prompt))},
     }
 
     try:
-        async with httpx.AsyncClient(timeout=120.0) as client:
+        async with httpx.AsyncClient(timeout=300.0) as client:
             resp = await client.post(f"{OLLAMA_URL}/api/chat", json=payload)
             resp.raise_for_status()
             content = resp.json().get("message", {}).get("content", "")
@@ -222,11 +222,11 @@ async def chat_ai_insights(
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": prompt},
         ],
-        "stream": False,
+        "stream": False, "think": False,
         "options": {"temperature": 0.2},
     }
 
-    async with httpx.AsyncClient(timeout=120.0) as client:
+    async with httpx.AsyncClient(timeout=300.0) as client:
         resp = await client.post(f"{OLLAMA_URL}/api/chat", json=payload)
         resp.raise_for_status()
         content = resp.json().get("message", {}).get("content", "")

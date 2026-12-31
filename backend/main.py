@@ -22,6 +22,14 @@ load_dotenv()
 
 app = FastAPI(title="TPRM Assessment Platform API", version="1.0.0")
 
+from workbench_ext import router as workbench_ext_router
+app.include_router(workbench_ext_router)
+
+
+from questionnaires_ext import router as questionnaires_ext_router
+app.include_router(questionnaires_ext_router)
+
+
 cors_origins = [
     o.strip()
     for o in os.getenv("CORS_ORIGINS", "http://localhost:5174,http://127.0.0.1:5174").split(",")
@@ -913,7 +921,20 @@ async def run_ai_insights(payload: AIInsightsRequest):
         conn.commit()
     if not ctx or not ctx.get("content_md"):
         raise HTTPException(status_code=404, detail="Living context not found for requested scope")
-    answer = await chat_ai_insights(payload.prompt, ctx["content_md"], model=payload.model)
+    from rag_engine import hybrid_search
+    rag_vendor_id = payload.vendor_id if getattr(payload, "scope", "global") == "vendor" else None
+    rag_chunks = hybrid_search(payload.prompt, vendor_id=rag_vendor_id, top_k=6)
+    combined_context = ctx["content_md"]
+    if rag_chunks:
+        excerpts = "\n\n".join(
+            f"### File: {c['filename']} | Chunk {c['chunk_index'] + 1}\n{c['chunk_text']}"
+            for c in rag_chunks
+        )
+        combined_context += (
+            "\n\n---\n## Retrieved Evidence Document Excerpts (Cite filenames when referencing)\n\n"
+            + excerpts
+        )
+    answer = await chat_ai_insights(payload.prompt, combined_context, model=payload.model)
     return {
         "answer": answer,
         "scope": payload.scope,
@@ -951,3 +972,19 @@ app.include_router(exports_router)
 
 from audit_verify import router as audit_verify_router
 app.include_router(audit_verify_router)
+
+from admin import router as admin_router
+app.include_router(admin_router)
+
+
+@app.post("/api/living-context/update")
+def update_living_context(req: dict | None = None):
+    from admin import generate_detail_context, ContextUpdateRequest
+    model_name = (req or {}).get("model") or "qwen3:8b"
+    return generate_detail_context(req=ContextUpdateRequest(model=model_name))
+
+
+@app.post("/api/rag/reindex")
+def rag_reindex_endpoint():
+    from rag_engine import reindex_all_evidence
+    return reindex_all_evidence()

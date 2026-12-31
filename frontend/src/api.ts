@@ -80,4 +80,13 @@ export const api = {
     }),
   getAuditLogs: (vendorId?: number) =>
     req<AuditLog[]>(`/api/audit-logs${vendorId ? `?vendor_id=${vendorId}` : ''}`),
+  updateLivingContext: async (model = 'qwen3:8b') => {
+    const res = await fetch('/api/living-context/update', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model }),
+    });
+    if (!res.ok) throw new Error(await res.text());
+    return res.json();
+  },
 };

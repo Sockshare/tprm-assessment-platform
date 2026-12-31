@@ -57,7 +57,7 @@ def list_templates():
         )
         rows = cur.fetchall()
         cols = [d[0] for d in cur.description]
-        return [dict(zip(cols, r)) for r in rows]
+        return [(dict(r) if isinstance(r, dict) else dict(zip(cols, r))) for r in rows]
 
 
 @router.post("")
@@ -81,7 +81,7 @@ def create_template(payload: TemplateCreate):
         row = cur.fetchone()
         cols = [d[0] for d in cur.description]
         conn.commit()
-        result = dict(zip(cols, row))
+        result = (dict(row) if isinstance(row, dict) else dict(zip(cols, row)))
         result["question_count"] = 0
         return result
 
@@ -97,7 +97,7 @@ def get_template(template_id: int):
         if not row:
             raise HTTPException(status_code=404, detail="Questionnaire template not found")
         t_cols = [d[0] for d in cur.description]
-        template = dict(zip(t_cols, row))
+        template = (dict(row) if isinstance(row, dict) else dict(zip(t_cols, row)))
 
         cur.execute(
             """
@@ -111,7 +111,7 @@ def get_template(template_id: int):
             (template_id,),
         )
         q_cols = [d[0] for d in cur.description]
-        template["questions"] = [dict(zip(q_cols, r)) for r in cur.fetchall()]
+        template["questions"] = [(dict(r) if isinstance(r, dict) else dict(zip(q_cols, r))) for r in cur.fetchall()]
         return template
 
 
@@ -175,7 +175,7 @@ def get_vendor_responses(template_id: int, vendor_id: int):
             (template_id, vendor_id),
         )
         cols = [d[0] for d in cur.description]
-        return [dict(zip(cols, r)) for r in cur.fetchall()]
+        return [(dict(r) if isinstance(r, dict) else dict(zip(cols, r))) for r in cur.fetchall()]
 
 
 @router.put("/{template_id}/responses/{vendor_id}")

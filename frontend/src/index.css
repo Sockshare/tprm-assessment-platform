@@ -312,3 +312,51 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--a
   *, *::before, *::after { transition: none !important; }
   .lucide-loader-circle { animation: none; }
 }
+
+/* === Global Button & Grid Overflow Fix === */
+button.btn,
+a.btn,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: fit-content;
+  min-width: max-content;
+  max-width: 100%;
+  height: auto;
+  min-height: 36px;
+  padding: 0.5rem 1rem;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-align: center;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  justify-self: start;
+  align-self: start;
+}
+
+.btn-sm {
+  min-height: 32px;
+  padding: 0.4rem 0.85rem;
+}
+
+/* Prevent CSS grid tracks from squishing submit/action buttons */
+.form-grid > .btn,
+.form-grid > button[type="submit"],
+.card > .btn,
+form > .btn {
+  grid-column: 1 / -1;
+  justify-self: start;
+  width: fit-content;
+}
+
+/* Allow graceful wrapping only if a button is wider than its container on small screens */
+@media (max-width: 640px) {
+  button.btn,
+  a.btn,
+  .btn {
+    min-width: 0;
+    white-space: normal;
+  }
+}
