@@ -10,6 +10,13 @@ import {
   PrivacyWorkspace,
 } from "./InternalOpsModules";
 import {
+  AuditWorkspace,
+  BcdrWorkspace,
+  IncidentsAiWorkspace,
+  PolicyCrosswalkWorkspace,
+  RiskRegisterWorkspace,
+} from "./GovernanceModules";
+import {
   CmdbWorkspace,
   IntakeWorkspace,
   NotesWorkspace,
@@ -199,6 +206,48 @@ export const PlatformShell: React.FC = () => {
       <div className="min-h-screen flex flex-col bg-slate-950">
         {renderTopBar("IAM", "User Access & Identity (IAM)")}
         <div className="flex-1"><IamWorkspace apiBase={API_BASE} /></div>
+      </div>
+    );
+  }
+
+  // Active Layer 4: Governance, Risk, Resilience & Audit
+  if (activeModuleKey === "risk") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("RISK", "Unified Risk Register & Exceptions")}
+        <div className="flex-1"><RiskRegisterWorkspace apiBase={API_BASE} /></div>
+      </div>
+    );
+  }
+  if (activeModuleKey === "pol") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("POL", "Policy, Standards & Control Crosswalk")}
+        <div className="flex-1"><PolicyCrosswalkWorkspace apiBase={API_BASE} /></div>
+      </div>
+    );
+  }
+  if (activeModuleKey === "aud") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("AUD", "Audit & Evidence Management")}
+        <div className="flex-1"><AuditWorkspace apiBase={API_BASE} /></div>
+      </div>
+    );
+  }
+  if (activeModuleKey === "bcdr") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("BCDR", "Business Continuity & Disaster Recovery")}
+        <div className="flex-1"><BcdrWorkspace apiBase={API_BASE} /></div>
+      </div>
+    );
+  }
+  if (activeModuleKey === "inc_ai") {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        {renderTopBar("INC/AI", "Security Incidents & AI Governance")}
+        <div className="flex-1"><IncidentsAiWorkspace apiBase={API_BASE} /></div>
       </div>
     );
   }

@@ -32,6 +32,8 @@ from contracts_ext import router as contracts_router
 app.include_router(contracts_router)
 from internal_ops_ext import router as internal_ops_router
 app.include_router(internal_ops_router)
+from governance_ext import router as governance_router
+app.include_router(governance_router)
 
 
 from questionnaires_ext import router as questionnaires_ext_router

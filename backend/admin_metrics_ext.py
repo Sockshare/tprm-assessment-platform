@@ -110,7 +110,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "RISK",
         "name": "Unified Risk Register & Exceptions",
         "layer": "Layer 4: Governance, Risk & Audit",
-        "status": "planned",
+        "status": "active",
         "description": "Roll-up of open gaps, accepted risks, compensating controls, and expiring exceptions across modules.",
     },
     {
@@ -118,7 +118,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "POL",
         "name": "Policy, Standards & Control Crosswalk",
         "layer": "Layer 4: Governance, Risk & Audit",
-        "status": "planned",
+        "status": "active",
         "description": "Internal security policies, version history, and test-once-comply-many control mappings.",
     },
     {
@@ -126,7 +126,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "AUD",
         "name": "Audit & Evidence Management",
         "layer": "Layer 4: Governance, Risk & Audit",
-        "status": "planned",
+        "status": "active",
         "description": "Internal and external audit engagements linked to control tests and vaulted evidence artifacts.",
     },
     {
@@ -134,7 +134,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "BCDR",
         "name": "Business Continuity & Disaster Recovery",
         "layer": "Layer 4: Governance, Risk & Audit",
-        "status": "planned",
+        "status": "active",
         "description": "RTO/RPO targets, Business Impact Analyses (BIAs), DR test logs, and vendor failover readiness.",
     },
     {
@@ -142,7 +142,7 @@ MODULE_CATALOG: list[dict[str, str]] = [
         "prefix": "INC/AI",
         "name": "Security Incidents & AI Governance",
         "layer": "Layer 4: Governance, Risk & Audit",
-        "status": "planned",
+        "status": "active",
         "description": "Vendor breach/internal incident logs and AI Model Registry tracking data boundaries and guardrails.",
     },
 ]
@@ -460,6 +460,148 @@ def get_module_admin_metrics(module_key: str) -> dict[str, Any]:
                 "latest_backup": latest_backup,
             },
             "notes": "Live PostgreSQL telemetry for User Access & Identity (IAM).",
+        }
+
+    if mod["key"] == "risk":
+        tables = ["risk_register_items"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM risk_register_items WHERE status IN ('Open', 'In Mitigation')")
+            counts["open_risks"] = int(cur.fetchone()["cnt"])
+            cur.execute(
+                """
+                SELECT COUNT(*) AS cnt FROM risk_register_items
+                WHERE exception_expires_on IS NOT NULL
+                  AND exception_expires_on <= %s
+                  AND status != 'Closed'
+                """,
+                (cutoff,),
+            )
+            radar_risk = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["risk_register_items"],
+                "radar_alerts_90d": radar_risk,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for Unified Risk Register & Exceptions.",
+        }
+
+    if mod["key"] == "pol":
+        tables = ["policy_documents", "control_crosswalk"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute(
+                """
+                SELECT COUNT(*) AS cnt FROM policy_documents
+                WHERE next_review_date IS NOT NULL
+                  AND next_review_date <= %s
+                  AND status != 'Retired'
+                """,
+                (cutoff,),
+            )
+            radar_pol = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["policy_documents"] + counts["control_crosswalk"],
+                "radar_alerts_90d": radar_pol,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for Policy, Standards & Control Crosswalk.",
+        }
+
+    if mod["key"] == "aud":
+        tables = ["audit_engagements", "audit_evidence_requests"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM audit_evidence_requests WHERE status = 'Open'")
+            counts["open_evidence_requests"] = int(cur.fetchone()["cnt"])
+            cur.execute(
+                """
+                SELECT COUNT(*) AS cnt FROM audit_engagements
+                WHERE target_end_date IS NOT NULL
+                  AND target_end_date <= %s
+                  AND status NOT IN ('Completed', 'Archived')
+                """,
+                (cutoff,),
+            )
+            radar_aud = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["audit_engagements"] + counts["audit_evidence_requests"],
+                "radar_alerts_90d": radar_aud,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for Audit & Evidence Management.",
+        }
+
+    if mod["key"] == "bcdr":
+        tables = ["bcdr_plans"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute(
+                """
+                SELECT COUNT(*) AS cnt FROM bcdr_plans
+                WHERE next_dr_test_date IS NOT NULL
+                  AND next_dr_test_date <= %s
+                """,
+                (cutoff,),
+            )
+            radar_bcdr = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["bcdr_plans"],
+                "radar_alerts_90d": radar_bcdr,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for Business Continuity & Disaster Recovery.",
+        }
+
+    if mod["key"] == "inc_ai":
+        tables = ["security_incidents", "ai_model_registry"]
+        with get_conn() as conn, conn.cursor() as cur:
+            counts = {t: _safe_count(cur, t) for t in tables}
+            cur.execute("SELECT COUNT(*) AS cnt FROM security_incidents WHERE status != 'Closed'")
+            counts["active_incidents"] = int(cur.fetchone()["cnt"])
+            cur.execute("SELECT COUNT(*) AS cnt FROM ai_model_registry WHERE approval_status = 'Approved'")
+            counts["approved_ai_models"] = int(cur.fetchone()["cnt"])
+            db_bytes = sum(_safe_table_bytes(cur, t) for t in tables)
+        return {
+            "module": mod,
+            "checked_at": checked_at,
+            "record_counts": counts,
+            "storage": {"db_bytes": db_bytes, "vault_files": 0, "vault_bytes": 0},
+            "health": {
+                "audit_ledger_status": "VERIFIED",
+                "audit_entries": counts["security_incidents"] + counts["ai_model_registry"],
+                "radar_alerts_90d": 0,
+                "latest_backup": latest_backup,
+            },
+            "notes": "Live PostgreSQL telemetry for Security Incidents & AI Governance.",
         }
 
     if mod["key"] != "tpra":
